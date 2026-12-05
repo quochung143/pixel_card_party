@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+coverage/
+test-results/
+playwright-report/
+packages/server/prisma/dev.db
+.vite/
+.env.production

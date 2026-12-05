@@ -1,0 +1,97 @@
+# Games and design decisions
+
+The full player-facing rules, tutorials and room settings for every game live in one place, [`packages/shared/src/catalog.ts`](../packages/shared/src/catalog.ts). The Game Details screen renders them. This page summarizes each game and records the rule decisions where the brief or the source tradition was ambiguous.
+
+## Common to all games
+
+- **Turn timers.** Every game has a configurable turn timer. When it runs out, the server plays a safe default for that player (listed per game below), so a disconnected player never blocks the table.
+- **Leaving / forfeiting.** A player who leaves a running match, or whose reconnect grace runs out, is removed from it. They place last among those still playing when they left, and later leavers rank below earlier ones. If only one player is left, the match ends.
+- **Placements and ties.** Results always produce placements from 1st. Equal outcomes share a place (e.g. two Color Clash players left with the same number of cards).
+- **Randomness.** Shuffles use `crypto.randomInt` on the server.
+
+## Color Clash (2–6)
+
+A color-matching shedding game with an original deck: four colors (Ember, Moss, Tide, Sun), Skip, Reverse, +2, Prism (wild) and Prism +4.
+
+| Question               | Decision                                                                                                                |
+| ---------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Starting card          | The first flipped card is always a number card; action and Prism cards are moved to the bottom.                         |
+| Playing after drawing  | You draw one card; you may play **only that card** if it fits, otherwise pass.                                          |
+| Stacking +2 / +4       | Not allowed. The next player draws and loses their turn.                                                                |
+| Challenging Prism +4   | No challenge rule: Prism +4 is always legal. This keeps the online flow simple.                                         |
+| Reverse with 2 players | Acts as Skip.                                                                                                           |
+| "Last Card!"           | Call it while playing your second-to-last card or right after. Until you call, any opponent can Catch you for +2 cards. |
+| Empty draw pile        | The discard pile minus the top card is reshuffled. If both are empty, drawing is a no-op.                               |
+| Timeout                | Draw one card (if not drawn yet), then the turn passes.                                                                 |
+| Ranking                | The winner empties their hand; others are ranked by cards left.                                                         |
+
+## Fuse Frenzy (2–5)
+
+A bomb-drawing survival game. The original twist is the **Fuse Meter** (0–10). It rises with every draw (+1) and every Hot Potato (+2). At HOT (7+), defused bombs must go in the top half of the deck. At 10 the fuse **flares**: every bomb jumps into the top half, then the meter resets to 4. Coolant lowers it by 3.
+
+| Question                    | Decision                                                                                                       |
+| --------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Bombs in the deck           | players − 1, so the game always ends with one survivor.                                                        |
+| Extinguishers               | one per player in hand, plus 2 spares shuffled into the deck.                                                  |
+| Hot Potato stacking         | Stacks: the next player owes the remaining turns + 2.                                                          |
+| Pair / triple of Scrap      | Pair steals a random card; triple names a card kind and takes it only if the target has one.                   |
+| No "nope"-style cancel card | Deliberately left out: cancel windows need simultaneous interrupts, which are awkward with turn timers online. |
+| Timeout                     | Turn: draw. Defusing: the bomb is hidden at a random legal position.                                           |
+| Ranking                     | Last survivor wins; the rest rank in reverse order of elimination.                                             |
+
+## Mask & Bluff (3–6) — original
+
+Each player gets an equal share of 40 cards: 9 each of Fox, Owl, Bear and Frog, plus 4 wild Jesters. Leftover cards are set aside unseen. The leader picks a theme and plays 1–3 cards face down, claiming they all match. **Only the next player** may respond: challenge, play 1–3 cards on the same theme, or pass.
+
+- A challenge reveals the claimed cards. The loser of the challenge takes the stage pile. A **wrong challenge also cracks the challenger's mask**; 3 cracks (configurable 1–5) eliminate a player.
+- If a play is followed by everyone else passing, the stage is cleared and that player leads.
+- You win by emptying your hand **and** having that final claim accepted or proven honest. A caught bluff on your last cards gives you the pile back.
+
+| Question                  | Decision                                                                                                 |
+| ------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Why only the next player  | Avoids races between several challengers in an online game, and keeps every decision on one clear timer. |
+| Jester                    | Wild, so a claim containing Jesters is honest.                                                           |
+| Eliminated player's cards | Set aside face down; they are out of the game.                                                           |
+| Timeout                   | Leading: a random card is played honestly. Responding: pass.                                             |
+| Ranking                   | Winner first, then fewest cards, then fewest cracks; eliminated players last.                            |
+
+## Lucky Dig (2–5) — original
+
+A push-your-luck game. 42 cards in 7 kinds, 6 of each: Gold (worth 3–8) and Lantern, Rope, Bat, Pickaxe, Magnet and Crystal (worth 1–6). On your turn you **dig** the top card of the deck into your cart and apply its effect, then dig again or **bank** the cart into your vault. Digging a kind that is already in the cart is a **cave-in**: the whole cart is discarded and the turn ends.
+
+- Effects: Lantern (secretly see the next card), Rope (stops one cave-in this turn), Bat (dig again at once), Pickaxe (discard the top card of the deck), Magnet (pull a random discarded card into the cart, without its effect). Gold and Crystal have no effect; Crystals score double.
+- The game ends when the deck runs out. The turn in progress is banked; the highest vault score wins.
+
+| Question           | Decision                                                                                                                                                            |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Hidden information | Only the deck order and a Lantern peek are hidden. Every other card is face up, so the remaining deck composition is public and the table shows the cave-in chance. |
+| Magnet             | Picks a random card from the discard pile. The pulled card's effect does not trigger, but it can cause a cave-in (a Rope still helps).                              |
+| Bat at the end     | If the deck is empty, the forced dig does nothing.                                                                                                                  |
+| Timeout            | Empty cart: dig. Otherwise: bank.                                                                                                                                   |
+| Ranking            | By score; equal scores share a place. Players who left rank last.                                                                                                   |
+
+## Expansion packs
+
+Every game has two optional packs, switched on by boolean room settings (`expStorm`, `expSwap`, `expKeg`, `expToolbox`, `expMasquerade`, `expShop`, `expDeep`, `expCharms`). All packs are original designs. Pack data and the rules text of every card live in [`packages/shared/src/library.ts`](../packages/shared/src/library.ts), which drives the engines, the Card library page and the hover tooltips.
+
+| Game         | Pack         | Cards                                                                                                                                        |
+| ------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Color Clash  | Storm Pack   | **Echo** (2 per color): take another turn. **Burst** (1 per color): every other player draws 1.                                              |
+| Color Clash  | Swap Party   | **Prism Swap** (2): wild, swap hands with a chosen player. **Prism Spin** (2): wild, every hand moves one seat in turn order.                |
+| Fuse Frenzy  | Powder Keg   | **Aimed Potato** (3): a Hot Potato aimed at any living player. **Swap Ends** (3): swap the top and bottom cards of the deck.                 |
+| Fuse Frenzy  | Toolbox      | **Pickpocket** (3): steal a random card from a chosen player. **Scanner** (3): secretly learn how many bombs are in the top 5.               |
+| Mask & Bluff | Masquerade   | **Cat** theme (9 cards, a fifth stage theme). **Mime** (2): wild; when revealed by a challenge its owner heals one Crack.                    |
+| Mask & Bluff | Mask Shop    | **Crown** (2): wild; a wrong challenge against it costs 2 Cracks. **Veil** (3): never honest, but its challenger cracks too.                 |
+| Lucky Dig    | Deep Vein    | **Quake** (5): every other player loses their most valuable vault card. **Mirror** (5): copies the effect of the card before it in the cart. |
+| Lucky Dig    | Lucky Charms | **Clover** (5): when banked, +1 bonus point per card in the cart. **Totem** (5): goes straight into your vault, safe.                        |
+
+| Question                    | Decision                                                                                                       |
+| --------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Last card after a hand move | After Prism Swap / Spin, "last card" status is recomputed: whoever now holds one card counts as having called. |
+| Scanner result              | Private to the player who scanned; it is cleared as soon as the deck changes (draw, shuffle, defuse...).       |
+| Mime and Crown together     | Both apply: the claimant heals one Crack per Mime, and the challenger gains 1 + one per Crown.                 |
+| Veil                        | The claim is a bluff (the claimant takes the pile), and the challenger still gains one Crack.                  |
+
+## Achievements and rewards
+
+Achievements (first match, first win, a win in each game, playing every game, 10 and 25 matches finished, a match with an expansion pack) are checked when a match is saved. Some unlock cosmetics: avatars, avatar colors, card backs. They are listed in [`packages/server/src/achievements.ts`](../packages/server/src/achievements.ts). Cosmetics never affect gameplay.

@@ -1,0 +1,33 @@
+# Render Blueprint: Dashboard -> New -> Blueprint -> pick this repository.
+# Creates the game server (Docker web service) and its PostgreSQL database in Singapore,
+# the closest Render region to Vietnam. See docs/DEPLOY_RENDER.md.
+services:
+  - type: web
+    name: pixel-party
+    runtime: docker
+    dockerfilePath: ./Dockerfile.render
+    dockerContext: .
+    region: singapore
+    # free: sleeps after 15 idle minutes (about 1 minute to wake up). starter: always on.
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: pixel-party-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: RECONNECT_GRACE_SECONDS
+        value: '90'
+      - key: LOG_LEVEL
+        value: info
+
+databases:
+  - name: pixel-party-db
+    region: singapore
+    # the free database expires 30 days after creation; basic-256mb keeps it
+    plan: free
+    databaseName: pixelparty
+    user: pixel

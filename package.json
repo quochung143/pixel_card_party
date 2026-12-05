@@ -1,0 +1,37 @@
+{
+  "name": "pixel-party",
+  "private": true,
+  "version": "1.0.0",
+  "description": "PIXEL PARTY - an online multiplayer pixel-art card game collection",
+  "workspaces": [
+    "packages/shared",
+    "packages/server",
+    "packages/client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c yellow,cyan \"npm run dev -w @pixel/server\" \"npm run dev -w @pixel/client\"",
+    "build": "npm run build -w @pixel/server && npm run build -w @pixel/client",
+    "test": "npm run test -w @pixel/server",
+    "test:e2e": "playwright test",
+    "typecheck": "tsc -p packages/shared && tsc -p packages/server --noEmit && tsc -p packages/client --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "db:up": "docker compose up -d postgres redis",
+    "db:migrate": "npm run db:migrate -w @pixel/server",
+    "db:deploy": "npm run db:deploy -w @pixel/server",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.2",
+    "concurrently": "^10.1.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "typescript-eslint": "^8.74.0"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
+  }
+}

@@ -1,0 +1,112 @@
+import { expect, test, type Page } from '@playwright/test';
+import { newPlayer, startMatch } from './helpers';
+
+const status = async (p: Page) => (await p.getByTestId('turn-status').textContent()) ?? '';
+const gameOver = (p: Page) => p.getByRole('dialog').filter({ hasText: /Victory|Game over/ });
+
+/** waits until one of the pages reports a status matching `re`, returns that page */
+async function whoseTurn(pages: Page[], re: RegExp, timeout = 10_000): Promise<Page> {
+  const end = Date.now() + timeout;
+  while (Date.now() < end) {
+    for (const p of pages) if (re.test(await status(p))) return p;
+    await pages[0].waitForTimeout(100);
+  }
+  throw new Error(`no page reached ${re}`);
+}
+
+async function click(p: Page, name: string | RegExp) {
+  const before = await p.getByTestId('game-log').textContent();
+  await p.getByRole('button', { name }).first().click();
+  await expect(p.getByTestId('game-log')).not.toHaveText(before!, { timeout: 5000 });
+}
+
+test('Fuse Frenzy: two players draw until someone blows up', async ({ browser }) => {
+  const a = await newPlayer(browser);
+  const b = await newPlayer(browser);
+  const pages = [a.page, b.page];
+  await startMatch('fuse-frenzy', a.page, [b.page]);
+  await expect((await whoseTurn(pages, /Your turn/)).getByRole('button', { name: 'Draw & end turn' })).toBeVisible();
+
+  let guard = 0;
+  while (guard++ < 200) {
+    if (
+      await gameOver(a.page)
+        .isVisible()
+        .catch(() => false)
+    )
+      break;
+    const p = await whoseTurn(pages, /Your turn|Hide the bomb|Game over/, 15_000).catch(() => null);
+    if (!p || /Game over/.test(await status(p))) continue;
+    const hide = p.getByRole('button', { name: 'Hide it' });
+    if (await hide.isVisible().catch(() => false)) await click(p, 'Hide it');
+    else if (
+      await p
+        .getByRole('button', { name: 'Draw & end turn' })
+        .isVisible()
+        .catch(() => false)
+    )
+      await click(p, 'Draw & end turn');
+    else await p.waitForTimeout(100);
+  }
+  for (const p of pages) await expect(gameOver(p)).toBeVisible({ timeout: 15_000 });
+  await expect(a.page.getByTestId('game-log')).toContainText(/BOOM|last one standing/);
+  expect([...a.errors, ...b.errors]).toEqual([]);
+});
+
+test('Mask & Bluff: an honest claim is challenged, the challenger takes the pile and cracks', async ({ browser }) => {
+  const players = [await newPlayer(browser), await newPlayer(browser), await newPlayer(browser)];
+  const pages = players.map((p) => p.page);
+  await startMatch('mask-and-bluff', pages[0], pages.slice(1));
+
+  // the leader plays one card honestly: the theme picked is the mask on that card
+  const leader = await whoseTurn(pages, /You lead/);
+  const first = leader.getByRole('button', { name: /^Select / }).first();
+  const mask = (await first.textContent())!.replace('Select ', '').trim();
+  await first.dispatchEvent('click');
+  if (mask !== 'Jester') await leader.getByRole('radio', { name: mask }).click();
+  await expect(leader.getByRole('button', { name: /^Play 1 as / })).toBeEnabled();
+  await click(leader, /^Play 1 as /);
+
+  const next = await whoseTurn(pages, /Your turn/);
+  expect(next).not.toBe(leader);
+  await expect(next.getByRole('button', { name: /^Challenge / })).toBeVisible();
+  await click(next, /^Challenge /);
+  await expect(next.getByTestId('game-log')).toContainText('the claim was TRUE!');
+  await expect(next.getByTestId('game-log')).toContainText('mask cracks (1/');
+  for (const p of pages) await expect(p.getByText(/Last challenge: .* the claim was honest/)).toBeVisible();
+  expect(players.flatMap((p) => p.errors)).toEqual([]);
+});
+
+test('Lucky Dig: two players dig and bank until the mine is empty', async ({ browser }) => {
+  const a = await newPlayer(browser);
+  const b = await newPlayer(browser);
+  const pages = [a.page, b.page];
+  await startMatch('lucky-dig', a.page, [b.page]);
+  const first = await whoseTurn(pages, /Your turn/);
+  await expect(first.getByRole('button', { name: /^Bank \d+ points$/ })).toBeDisabled();
+  await click(first, /^Dig$/);
+  await expect(first.getByTestId('game-log')).toContainText(/digs /);
+
+  let guard = 0;
+  while (guard++ < 300) {
+    if (
+      await gameOver(a.page)
+        .isVisible()
+        .catch(() => false)
+    )
+      break;
+    const p = await whoseTurn(pages, /Your turn|Game over/, 15_000).catch(() => null);
+    if (!p || /Game over/.test(await status(p))) continue;
+    const bank = p.getByRole('button', { name: /^Bank \d+ points$/ });
+    const dig = p.getByRole('button', { name: 'Dig', exact: true });
+    if (!(await dig.isVisible().catch(() => false))) {
+      await p.waitForTimeout(100);
+      continue;
+    }
+    if ((await bank.isEnabled().catch(() => false)) && guard % 3 === 0) await click(p, /^Bank \d+ points$/);
+    else await click(p, /^Dig$/);
+  }
+  for (const p of pages) await expect(gameOver(p)).toBeVisible({ timeout: 15_000 });
+  await expect(a.page.getByTestId('game-log')).toContainText('The mine is empty');
+  expect([...a.errors, ...b.errors]).toEqual([]);
+});

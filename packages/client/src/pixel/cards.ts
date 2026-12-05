@@ -1,0 +1,297 @@
+/**
+ * Procedural pixel-art card faces and backs (pure canvas drawing, shared by
+ * Phaser textures and React previews). All artwork is original.
+ */
+import type { CardBack, CCCard, FFKind, LDKind, MBMask } from '@pixel/shared';
+import { AVATARS, ICONS, drawSprite, shade, type Sprite } from './sprites';
+import { drawTinyText, tinyTextWidth } from './tinyfont';
+import { currentLang } from '../i18n';
+
+/**
+ * Card-face labels use the 3x5 pixel font (A-Z only), so Vietnamese labels are written
+ * without diacritics, the way Vietnamese is often typed casually.
+ */
+const VI_CARD_LABEL: Record<string, string> = {
+  BOMB: 'BOM',
+  'EXTIN-\nGUISHER': 'CUU\nHOA',
+  DODGE: 'NE',
+  'HOT POT': 'KHOAI\nNONG',
+  SHUFFLE: 'XAO BAI',
+  PEEK: 'NHIN\nTROM',
+  BOTTOM: 'RUT DAY',
+  COOLANT: 'LAM MAT',
+  GEAR: 'BANH\nRANG',
+  SPRING: 'LO XO',
+  WIRE: 'DAY\nDIEN',
+  BOLT: 'BU LONG',
+  BATTERY: 'PIN',
+  SCRAP: 'PHE LIEU',
+  FOX: 'CAO',
+  OWL: 'CU',
+  BEAR: 'GAU',
+  FROG: 'ECH',
+  JESTER: 'HE',
+  'AIMED\nPOTATO': 'KHOAI\nNEM',
+  'SWAP\nENDS': 'DAO\nDAU DUOI',
+  'PICK-\nPOCKET': 'MOC TUI',
+  SCANNER: 'MAY DO',
+  CAT: 'MEO',
+  MIME: 'KICH CAM',
+  CROWN: 'MIEN',
+  VEIL: 'MANG CHE',
+  GOLD: 'VANG',
+  LANTERN: 'DEN MO',
+  ROPE: 'DAY',
+  BAT: 'DOI',
+  PICKAXE: 'CUOC',
+  MAGNET: 'NAM CHAM',
+  CRYSTAL: 'PHA LE',
+  QUAKE: 'DONG DAT',
+  MIRROR: 'GUONG',
+  CLOVER: 'CO 4 LA',
+  TOTEM: 'BUA',
+};
+const cardLabel = (en: string) => (currentLang() === 'vi' ? (VI_CARD_LABEL[en] ?? en) : en);
+
+export const CW = 40;
+export const CH = 56;
+
+const INK = '#2b2522';
+const CREAM = '#f6ecd9';
+
+export const CC_HEX: Record<string, string> = { ember: '#d9774f', moss: '#6f9a58', tide: '#4f86b8', sun: '#d9b34a' };
+
+function frame(ctx: CanvasRenderingContext2D, fill = CREAM) {
+  ctx.clearRect(0, 0, CW, CH);
+  ctx.fillStyle = INK;
+  ctx.fillRect(1, 0, CW - 2, CH);
+  ctx.fillRect(0, 1, CW, CH - 2);
+  ctx.fillStyle = fill;
+  ctx.fillRect(2, 1, CW - 4, CH - 2);
+  ctx.fillRect(1, 2, CW - 2, CH - 4);
+  ctx.fillStyle = 'rgba(0,0,0,0.12)';
+  ctx.fillRect(2, CH - 3, CW - 4, 1);
+}
+
+function panel(ctx: CanvasRenderingContext2D, color: string, inset = 3) {
+  ctx.fillStyle = color;
+  ctx.fillRect(inset, inset, CW - inset * 2, CH - inset * 2);
+  ctx.fillStyle = shade(color, -0.18);
+  ctx.fillRect(inset, CH - inset - 2, CW - inset * 2, 2);
+  ctx.fillStyle = shade(color, 0.18);
+  ctx.fillRect(inset, inset, CW - inset * 2, 1);
+}
+
+function centered(
+  ctx: CanvasRenderingContext2D,
+  sprite: Sprite,
+  color: string,
+  scale: number,
+  cy = CH / 2,
+  override?: Record<string, string>,
+) {
+  const w = sprite[0].length * scale;
+  const h = sprite.length * scale;
+  drawSprite(ctx, sprite, Math.round((CW - w) / 2), Math.round(cy - h / 2), scale, color, override);
+}
+
+function shadowText(
+  ctx: CanvasRenderingContext2D,
+  text: string,
+  x: number,
+  y: number,
+  scale: number,
+  align: 'left' | 'center' | 'right' = 'center',
+  color = CREAM,
+) {
+  drawTinyText(ctx, text, x + scale, y + scale, INK, scale, align);
+  drawTinyText(ctx, text, x, y, color, scale, align);
+}
+
+/* ------------------------------------------------------------- backs */
+export function drawCardBack(ctx: CanvasRenderingContext2D, back: CardBack | string) {
+  frame(ctx);
+  const x0 = 4;
+  const y0 = 4;
+  const w = CW - 8;
+  const h = CH - 8;
+  const fills: Record<string, [string, string]> = {
+    classic: ['#8a5a3b', '#a8714c'],
+    checker: ['#e8a87c', '#d98f63'],
+    stars: ['#34405c', '#ecc864'],
+    leaf: ['#5d7f4a', '#8fb573'],
+    flame: ['#b8534a', '#ecc864'],
+    gems: ['#3e3450', '#7fb2d9'],
+  };
+  const [a, b] = fills[back] ?? fills.classic;
+  ctx.fillStyle = a;
+  ctx.fillRect(x0, y0, w, h);
+  ctx.fillStyle = b;
+  for (let y = 0; y < h; y++)
+    for (let x = 0; x < w; x++) {
+      let on: boolean;
+      if (back === 'checker') on = (Math.floor(x / 4) + Math.floor(y / 4)) % 2 === 0;
+      else if (back === 'stars') on = (x * 7 + y * 13) % 29 === 0;
+      else if (back === 'leaf') on = (x + y) % 6 === 0 || (x - y + 60) % 6 === 0 ? (x + y) % 12 < 6 : false;
+      else if (back === 'gems') on = Math.abs((x % 8) - 4) + Math.abs((y % 10) - 5) === 3;
+      else if (back === 'flame') on = y > h - 10 - Math.abs(((x * 3) % 10) - 5) * 2;
+      else on = (x + y) % 6 === 0 || (x - y + 60) % 6 === 0;
+      if (on) ctx.fillRect(x0 + x, y0 + y, 1, 1);
+    }
+  ctx.fillStyle = INK;
+  ctx.fillRect(CW / 2 - 8, CH / 2 - 8, 16, 16);
+  ctx.fillStyle = CREAM;
+  ctx.fillRect(CW / 2 - 7, CH / 2 - 7, 14, 14);
+  centered(ctx, ICONS.star, back === 'stars' ? '#34405c' : a, 1);
+}
+
+/* ------------------------------------------------------- color clash */
+export function ccKey(c: Pick<CCCard, 'color' | 'kind' | 'value'>) {
+  return `cc-${c.color ?? 'prism'}-${c.kind}-${c.value ?? ''}`;
+}
+
+export function drawColorClash(ctx: CanvasRenderingContext2D, c: Pick<CCCard, 'color' | 'kind' | 'value'>) {
+  frame(ctx);
+  if (!c.color) {
+    // prism: four quadrants
+    const cols = [CC_HEX.ember, CC_HEX.sun, CC_HEX.tide, CC_HEX.moss];
+    const hw = (CW - 6) / 2;
+    const hh = (CH - 6) / 2;
+    cols.forEach((col, i) => {
+      ctx.fillStyle = col;
+      ctx.fillRect(3 + (i % 2) * hw, 3 + Math.floor(i / 2) * hh, hw, hh);
+    });
+    ctx.fillStyle = INK;
+    ctx.fillRect(CW / 2 - 11, CH / 2 - 11, 22, 22);
+    ctx.fillStyle = CREAM;
+    ctx.fillRect(CW / 2 - 10, CH / 2 - 10, 20, 20);
+    centered(ctx, c.kind === 'swap' ? ICONS.swap : c.kind === 'spin' ? ICONS.spin : ICONS.star, INK, 2);
+    if (c.kind === 'wild4') {
+      shadowText(ctx, '+4', 6, 6, 1, 'left');
+      shadowText(ctx, '+4', CW - 6, CH - 11, 1, 'right');
+    }
+    return;
+  }
+  const col = CC_HEX[c.color];
+  panel(ctx, col);
+  // central oval
+  ctx.fillStyle = CREAM;
+  ctx.fillRect(9, 13, CW - 18, CH - 26);
+  ctx.fillRect(11, 11, CW - 22, CH - 22);
+  const label = c.kind === 'number' ? String(c.value) : c.kind === 'draw2' ? '+2' : '';
+  if (label) {
+    drawTinyText(ctx, label, CW / 2 + 1, CH / 2 - 7 + 1, shade(col, -0.45), 3, 'center');
+    drawTinyText(ctx, label, CW / 2, CH / 2 - 7, col, 3, 'center');
+  } else {
+    const icon = { skip: ICONS.skip, reverse: ICONS.reverse, echo: ICONS.echo, burst: ICONS.burst }[c.kind as string] ?? ICONS.star;
+    centered(ctx, icon, col, 2);
+  }
+  const corner =
+    c.kind === 'number'
+      ? String(c.value)
+      : c.kind === 'draw2'
+        ? '+2'
+        : (({ skip: 'S', reverse: 'R', echo: 'E', burst: 'B' } as Record<string, string>)[c.kind] ?? '');
+  shadowText(ctx, corner, 5, 5, 1, 'left');
+  shadowText(ctx, corner, CW - 5, CH - 10, 1, 'right');
+}
+
+/* ------------------------------------------------------- fuse frenzy */
+const FF_STYLE: Record<FFKind, { color: string; icon: keyof typeof ICONS; label: string }> = {
+  bomb: { color: '#3b332f', icon: 'bomb', label: 'BOMB' },
+  extinguisher: { color: '#4f86b8', icon: 'shield', label: 'EXTIN-\nGUISHER' },
+  dodge: { color: '#6f9a58', icon: 'dodge', label: 'DODGE' },
+  hotpotato: { color: '#d9774f', icon: 'potato', label: 'HOT POT' },
+  shuffle: { color: '#8a6aa0', icon: 'reverse', label: 'SHUFFLE' },
+  peek: { color: '#5c8fa8', icon: 'eye', label: 'PEEK' },
+  bottom: { color: '#a8714c', icon: 'bottom', label: 'BOTTOM' },
+  coolant: { color: '#7fb2d9', icon: 'coolant', label: 'COOLANT' },
+  gear: { color: '#8a7a6a', icon: 'gear', label: 'GEAR' },
+  spring: { color: '#8a7a6a', icon: 'spring', label: 'SPRING' },
+  wire: { color: '#8a7a6a', icon: 'wire', label: 'WIRE' },
+  bolt: { color: '#8a7a6a', icon: 'bolt', label: 'BOLT' },
+  battery: { color: '#8a7a6a', icon: 'battery', label: 'BATTERY' },
+  aimedpotato: { color: '#b8534a', icon: 'target', label: 'AIMED\nPOTATO' },
+  swapends: { color: '#6a5a8a', icon: 'swapends', label: 'SWAP\nENDS' },
+  pickpocket: { color: '#5d7f4a', icon: 'hand', label: 'PICK-\nPOCKET' },
+  scanner: { color: '#4f6f84', icon: 'radar', label: 'SCANNER' },
+};
+
+export function drawFuse(ctx: CanvasRenderingContext2D, kind: FFKind) {
+  const st = FF_STYLE[kind];
+  frame(ctx);
+  panel(ctx, st.color);
+  const iconColor = kind === 'bomb' ? '#d26a5c' : CREAM;
+  const icon = ICONS[st.icon];
+  const scale = icon[0].length > 7 ? 2 : 3;
+  centered(ctx, icon, iconColor, scale, 22, kind === 'bomb' ? { c: '#5a4f49', k: '#1a1513' } : { k: INK });
+  const lines = cardLabel(st.label).split('\n');
+  lines.forEach((l, i) => shadowText(ctx, l, CW / 2, CH - 14 - (lines.length - 1 - i) * 7, 1));
+  if (kind === 'gear' || kind === 'spring' || kind === 'wire' || kind === 'bolt' || kind === 'battery') {
+    drawTinyText(ctx, cardLabel('SCRAP'), 5, 5, shade(st.color, 0.5), 1);
+  }
+}
+
+/* ---------------------------------------------------- mask & bluff */
+export const MB_HEX: Record<MBMask, string> = {
+  fox: '#d9774f',
+  owl: '#8a6a4a',
+  bear: '#a8714c',
+  frog: '#6f9a58',
+  jester: '#8a6aa0',
+  cat: '#7a7f8f',
+  mime: '#4d433d',
+  crown: '#c9a24a',
+  veil: '#6a4a6a',
+};
+
+export function drawMask(ctx: CanvasRenderingContext2D, mask: MBMask) {
+  frame(ctx);
+  panel(ctx, MB_HEX[mask]);
+  ctx.fillStyle = CREAM;
+  ctx.fillRect(7, 9, CW - 14, 30);
+  const iconColor = mask === 'jester' ? '#c9a2d6' : mask === 'crown' ? '#ecc864' : mask === 'veil' ? '#c9a2d6' : MB_HEX[mask];
+  centered(ctx, ICONS[mask], iconColor, 3, 24);
+  shadowText(ctx, cardLabel(mask.toUpperCase()), CW / 2, CH - 12, 1);
+}
+
+/* --------------------------------------------------------- lucky dig */
+export const LD_HEX: Record<LDKind, string> = {
+  gold: '#c9a24a',
+  lantern: '#d9774f',
+  rope: '#a8714c',
+  bat: '#5a4f6a',
+  pickaxe: '#6a7480',
+  magnet: '#b85a5a',
+  crystal: '#4f86b8',
+  quake: '#8a6a4a',
+  mirror: '#5f9aa0',
+  clover: '#6f9a58',
+  totem: '#8a6aa0',
+};
+
+export function drawDig(ctx: CanvasRenderingContext2D, kind: LDKind, value: number) {
+  const col = LD_HEX[kind];
+  frame(ctx);
+  panel(ctx, col);
+  ctx.fillStyle = CREAM;
+  ctx.fillRect(6, 17, CW - 12, 25);
+  const icon = ICONS[kind];
+  const iconColor = kind === 'gold' ? '#ecc864' : kind === 'lantern' ? '#8a6a4a' : col;
+  centered(ctx, icon, iconColor, icon[0].length > 7 || icon.length > 7 ? 2 : 3, 29);
+  shadowText(ctx, String(value), 5, 4, 2, 'left');
+  if (kind === 'crystal') shadowText(ctx, 'X2', CW - 5, 5, 1, 'right');
+  shadowText(ctx, cardLabel(kind.toUpperCase()), CW / 2, CH - 11, 1);
+}
+
+/* ---------------------------------------------------------- avatars */
+export function drawAvatar(ctx: CanvasRenderingContext2D, sprite: string, color: string, size: number) {
+  ctx.fillStyle = INK;
+  ctx.fillRect(0, 0, size, size);
+  ctx.fillStyle = '#efe0c4';
+  ctx.fillRect(1, 1, size - 2, size - 2);
+  const sp = AVATARS[sprite] ?? AVATARS.cat;
+  drawSprite(ctx, sp, Math.floor((size - 12) / 2), Math.floor((size - 12) / 2), 1, color);
+}
+
+export { tinyTextWidth };

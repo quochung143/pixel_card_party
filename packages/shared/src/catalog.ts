@@ -1,0 +1,263 @@
+import type { GameId, SettingValue } from './types';
+
+export interface SettingDef {
+  key: string;
+  label: string;
+  type: 'number' | 'boolean' | 'select';
+  default: SettingValue;
+  min?: number;
+  max?: number;
+  step?: number;
+  options?: { value: string; label: string }[];
+  help?: string;
+}
+
+export interface GameMeta {
+  id: GameId;
+  name: string;
+  tagline: string;
+  description: string;
+  minPlayers: number;
+  maxPlayers: number;
+  /** Approximate match length in minutes */
+  minutes: string;
+  accent: string;
+  rules: { title: string; body: string }[];
+  tutorial?: { title: string; body: string }[];
+  settings: SettingDef[];
+}
+
+export const GAME_CATALOG: Record<GameId, GameMeta> = {
+  'color-clash': {
+    id: 'color-clash',
+    name: 'Color Clash',
+    tagline: 'Match colors, dump your hand, shout "Last Card!"',
+    description:
+      'A fast card-shedding game. Match the top card by color or symbol, bend the turn order with action cards and be the first to empty your hand.',
+    minPlayers: 2,
+    maxPlayers: 6,
+    minutes: '5-15',
+    accent: '#e8a87c',
+    rules: [
+      {
+        title: 'Deck',
+        body: '108 cards in four colors (Ember, Moss, Tide, Sun): one 0 and two each of 1-9, plus two Skip, two Reverse and two +2 per color, four Prism (wild) and four Prism +4.',
+      },
+      {
+        title: 'Your turn',
+        body: 'Play one card that matches the top card by color, number or symbol, or any Prism card. If you cannot (or do not want to) play, draw one card. If the drawn card is playable you may play it, otherwise your turn passes.',
+      },
+      {
+        title: 'Action cards',
+        body: 'Skip: next player loses their turn. Reverse: turn order flips (with 2 players it acts as Skip). +2: next player draws two and loses their turn. Prism: choose the next color. Prism +4: choose the color; next player draws four and loses their turn.',
+      },
+      {
+        title: 'Last Card!',
+        body: 'When you go down to one card you must call "Last Card!" (tick the box when playing your second-to-last card, or press the button right after). Any other player can Catch you before you call it: you draw two penalty cards.',
+      },
+      {
+        title: 'Winning',
+        body: 'The first player to empty their hand wins. Everyone else is ranked by the number of cards left in hand. If the draw pile runs out, the discard pile (minus the top card) is reshuffled.',
+      },
+      {
+        title: 'Expansions',
+        body: 'The host can switch on expansion packs in the table rules. Storm Pack adds Echo (take another turn) and Burst (everyone else draws 1). Swap Party adds Prism Swap (swap hands with a player) and Prism Spin (every hand moves to the next player). After a hand swap, anyone left with one card is safe from Catch.',
+      },
+    ],
+    tutorial: [
+      {
+        title: 'Match it',
+        body: 'The big card in the middle is the top card. Click a glowing card in your hand that shares its color or symbol.',
+      },
+      { title: 'Stuck?', body: 'Press DRAW to take one card. If it fits you can play it right away.' },
+      { title: 'Prism cards', body: 'Prism cards fit on anything. After playing one, pick the color the next player must follow.' },
+      { title: 'One left!', body: 'Tick "Last Card!" when playing down to one card - or get caught and draw two.' },
+    ],
+    settings: [
+      { key: 'handSize', label: 'Starting hand', type: 'number', default: 7, min: 5, max: 10, step: 1 },
+      { key: 'turnSeconds', label: 'Turn timer (s)', type: 'number', default: 30, min: 10, max: 120, step: 5 },
+      { key: 'expStorm', label: 'Expansion: Storm Pack', type: 'boolean', default: false },
+      { key: 'expSwap', label: 'Expansion: Swap Party', type: 'boolean', default: false },
+    ],
+  },
+  'fuse-frenzy': {
+    id: 'fuse-frenzy',
+    name: 'Fuse Frenzy',
+    tagline: 'Draw carefully. The fuse is burning.',
+    description:
+      'A survival card game. Bombs hide in the draw pile and the Fuse Meter keeps heating up. Dodge, peek, shuffle and pass the danger along - the last player standing wins.',
+    minPlayers: 2,
+    maxPlayers: 5,
+    minutes: '8-15',
+    accent: '#e07b5f',
+    rules: [
+      {
+        title: 'Setup',
+        body: 'Everyone starts with one Extinguisher and 7 random cards. The deck holds (players - 1) Pixel Bombs, spare Extinguishers and action cards.',
+      },
+      {
+        title: 'Your turn',
+        body: 'Play as many cards as you like, then end your turn by drawing the top card. Draw a Pixel Bomb without an Extinguisher and you are out. With one, you use it and secretly put the bomb back anywhere in the deck.',
+      },
+      {
+        title: 'Action cards',
+        body: 'Dodge: end your turn without drawing. Hot Potato: end your turn without drawing; the next player must take 2 turns (stacks). Shuffle: shuffle the deck. Peek: secretly see the top 3 cards. Bottom Draw: end your turn by drawing from the bottom. Coolant: lower the Fuse Meter by 3.',
+      },
+      {
+        title: 'Scrap combos',
+        body: 'Scrap cards (Gear, Spring, Wire, Bolt, Battery) do nothing alone. Play a matching pair to steal a random card from a player. Play three of a kind to name a card - if the target has one, they must hand it over.',
+      },
+      {
+        title: 'The Fuse Meter',
+        body: 'The meter (0-10) rises by 1 every time a card is drawn and by 2 for every Hot Potato. At HOT (7+), defused bombs must be hidden in the top half of the deck. At 10 the fuse FLARES: every bomb in the deck jumps into the top half, then the meter drops to 4. Use Coolant to control it.',
+      },
+      { title: 'Winning', body: 'The last player not blown up wins. Eliminated players are ranked by elimination order.' },
+      {
+        title: 'Expansions',
+        body: 'The host can switch on expansion packs in the table rules. Powder Keg adds Aimed Potato (pick who takes 2 turns) and Swap Ends (swap the top and bottom cards of the deck). Toolbox adds Pickpocket (steal a random card from a player) and Scanner (secretly count the bombs in the top 5 cards).',
+      },
+    ],
+    settings: [
+      { key: 'turnSeconds', label: 'Turn timer (s)', type: 'number', default: 40, min: 15, max: 120, step: 5 },
+      { key: 'handSize', label: 'Starting cards', type: 'number', default: 7, min: 4, max: 8, step: 1 },
+      { key: 'expKeg', label: 'Expansion: Powder Keg', type: 'boolean', default: false },
+      { key: 'expToolbox', label: 'Expansion: Toolbox', type: 'boolean', default: false },
+    ],
+  },
+  'mask-and-bluff': {
+    id: 'mask-and-bluff',
+    name: 'Mask & Bluff',
+    tagline: 'Every mask hides a lie. Or does it?',
+    description:
+      'An original bluffing game. Play masks face down and claim they match the stage theme. The next player can believe you - or call your bluff. Wrong challenges crack your own mask.',
+    minPlayers: 3,
+    maxPlayers: 6,
+    minutes: '10-20',
+    accent: '#c9a2d6',
+    rules: [
+      {
+        title: 'Cards',
+        body: '40 cards: 9 each of Fox, Owl, Bear and Frog masks, plus 4 Jesters that count as any mask. All cards are dealt out; leftover cards are set aside unseen.',
+      },
+      {
+        title: 'The stage',
+        body: 'The lead player picks a theme (Fox, Owl, Bear or Frog) and plays 1-3 cards face down, claiming they all match the theme. Then play goes around the table.',
+      },
+      {
+        title: 'Responding',
+        body: 'Only the next player may respond to a claim: CHALLENGE it, or accept it by playing 1-3 cards of their own (same theme) or PASSING.',
+      },
+      {
+        title: 'Challenges',
+        body: 'The challenged cards are revealed. Caught bluffing: the bluffer takes the whole stage pile into their hand. Honest claim: the challenger takes the stage pile AND gains a Crack. Whoever won the challenge leads the next stage.',
+      },
+      {
+        title: 'Cracks',
+        body: 'A player with 3 Cracks is eliminated - their hand is set aside. Bluff boldly, but challenge wisely.',
+      },
+      {
+        title: 'Clearing the stage',
+        body: 'If everyone else passes after a play, the stage pile is set aside face down and the last player to play leads a new stage.',
+      },
+      {
+        title: 'Winning',
+        body: 'Empty your hand and have your final claim accepted (or proven honest) to win. If only one player remains un-eliminated, they win. Others are ranked by fewest cards, then fewest Cracks.',
+      },
+      {
+        title: 'Expansions',
+        body: 'The host can switch on expansion packs in the table rules. Masquerade adds Cat as a fifth theme plus the Mime, a wild mask that heals its owner one Crack when revealed. Mask Shop adds the Crown, a wild mask that makes a failed challenge cost 2 Cracks, and the Veil, which never matches but cracks whoever exposes it.',
+      },
+    ],
+    settings: [
+      { key: 'maxCracks', label: 'Cracks to be eliminated', type: 'number', default: 3, min: 1, max: 5, step: 1 },
+      { key: 'turnSeconds', label: 'Turn timer (s)', type: 'number', default: 40, min: 15, max: 120, step: 5 },
+      { key: 'expMasquerade', label: 'Expansion: Masquerade', type: 'boolean', default: false },
+      { key: 'expShop', label: 'Expansion: Mask Shop', type: 'boolean', default: false },
+    ],
+  },
+  'lucky-dig': {
+    id: 'lucky-dig',
+    name: 'Lucky Dig',
+    tagline: 'One more card... what could go wrong?',
+    description:
+      'An original push-your-luck game. Dig treasures into your mine cart one card at a time and bank them whenever you like. Dig a kind you already have in the cart and the tunnel caves in: the whole cart is lost.',
+    minPlayers: 2,
+    maxPlayers: 5,
+    minutes: '10-20',
+    accent: '#e6c86e',
+    rules: [
+      {
+        title: 'Cards',
+        body: '42 cards in 7 kinds, 6 of each: Gold (worth 3-8), and Lantern, Rope, Bat, Pickaxe, Magnet and Crystal (worth 1-6). Most kinds have an effect that triggers when you dig them.',
+      },
+      {
+        title: 'Your turn',
+        body: 'DIG: turn over the top card of the deck into your cart and apply its effect. Then dig again or BANK: move every card in your cart into your vault, where it is safe.',
+      },
+      {
+        title: 'Cave-in!',
+        body: 'If you dig a card of a kind that is already in your cart, the tunnel caves in: every card in your cart goes to the discard pile and your turn ends. A Rope in your cart stops one cave-in.',
+      },
+      {
+        title: 'Effects',
+        body: 'Lantern: secretly see the next card. Rope: stops one cave-in this turn. Bat: you must dig again right away. Pickaxe: the top card of the deck is discarded. Magnet: pull a random card from the discard pile into your cart (no effect, but it can cave you in). Gold and Crystal have no effect.',
+      },
+      {
+        title: 'Scoring and end',
+        body: 'Your score is the total value of your vault; Crystals count double. When the deck runs out, the game ends: the turn in progress is banked and the highest score wins.',
+      },
+      {
+        title: 'Odds',
+        body: 'Every card outside the deck is face up, so the table always shows how many cards of each kind are still in the deck and your chance of a cave-in.',
+      },
+      {
+        title: 'Expansions',
+        body: 'The host can switch on expansion packs in the table rules. Deep Vein adds Quake (every other player loses their most valuable vault card) and Mirror (copies the effect of the card before it). Lucky Charms adds Clover (bonus points when you bank) and Totem (goes straight to your vault, safe).',
+      },
+    ],
+    tutorial: [
+      { title: 'Dig', body: 'Press DIG (or click the deck) to turn over a card into your cart.' },
+      {
+        title: 'Watch the cart',
+        body: 'Each kind may appear only once in your cart. A second one caves the tunnel in and you lose the cart.',
+      },
+      { title: 'Bank it', body: 'Press BANK to keep everything in your cart. The table shows your chance of a cave-in on the next dig.' },
+    ],
+    settings: [
+      { key: 'turnSeconds', label: 'Turn timer (s)', type: 'number', default: 30, min: 10, max: 120, step: 5 },
+      { key: 'expDeep', label: 'Expansion: Deep Vein', type: 'boolean', default: false },
+      { key: 'expCharms', label: 'Expansion: Lucky Charms', type: 'boolean', default: false },
+    ],
+  },
+};
+
+export function defaultSettings(gameId: GameId): Record<string, SettingValue> {
+  const out: Record<string, SettingValue> = {};
+  for (const s of GAME_CATALOG[gameId].settings) out[s.key] = s.default;
+  return out;
+}
+
+/** Validates and clamps user-provided settings against the catalog definitions. */
+export function sanitizeSettings(
+  gameId: GameId,
+  input: Record<string, unknown> | undefined,
+  base: Record<string, SettingValue> = defaultSettings(gameId),
+): Record<string, SettingValue> {
+  const out = { ...base };
+  if (!input || typeof input !== 'object') return out;
+  for (const def of GAME_CATALOG[gameId].settings) {
+    const v = input[def.key];
+    if (v === undefined) continue;
+    if (def.type === 'number' && typeof v === 'number' && Number.isFinite(v)) {
+      let n = Math.round(v);
+      if (def.min !== undefined) n = Math.max(def.min, n);
+      if (def.max !== undefined) n = Math.min(def.max, n);
+      out[def.key] = n;
+    } else if (def.type === 'boolean' && typeof v === 'boolean') {
+      out[def.key] = v;
+    } else if (def.type === 'select' && typeof v === 'string' && def.options?.some((o) => o.value === v)) {
+      out[def.key] = v;
+    }
+  }
+  return out;
+}

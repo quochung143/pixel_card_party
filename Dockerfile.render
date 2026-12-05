@@ -1,0 +1,27 @@
+# syntax=docker/dockerfile:1
+# Single-service image for Render (see render.yaml): one Node process serves the built client,
+# the REST API and Socket.IO from the same origin. Database migrations run at startup, which
+# needs the Prisma CLI (a dev dependency), so the image keeps the full install.
+
+FROM node:22-alpine
+RUN apk add --no-cache openssl tini
+WORKDIR /app
+COPY package.json package-lock.json ./
+COPY packages/shared/package.json packages/shared/
+COPY packages/server/package.json packages/server/
+COPY packages/client/package.json packages/client/
+RUN npm ci --ignore-scripts && npm cache clean --force
+COPY tsconfig.base.json ./
+COPY packages ./packages
+RUN npx prisma generate --schema packages/server/prisma/schema.prisma \
+ && node packages/server/build.mjs \
+ && npm run build -w @pixel/client
+
+ENV NODE_ENV=production
+ENV STATIC_DIR=/app/packages/client/dist
+WORKDIR /app/packages/server
+USER node
+# Render sets PORT (10000 by default); the server reads it
+EXPOSE 10000
+ENTRYPOINT ["/sbin/tini", "--"]
+CMD ["sh", "-c", "npx prisma migrate deploy && exec node --enable-source-maps dist/index.js"]

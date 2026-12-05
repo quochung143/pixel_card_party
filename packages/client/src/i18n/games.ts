@@ -41,7 +41,7 @@ const VI_GAMES: Record<GameId, GameText> = {
       },
       {
         title: 'Gói mở rộng',
-        body: 'Chủ phòng có thể bật gói mở rộng trong luật bàn chơi. Gói Bão Tố thêm Vọng Âm (được đi thêm một lượt) và Bùng Nổ (mọi người khác rút 1). Gói Hoán Đổi thêm Lăng Kính Hoán Đổi (đổi cả tay bài với một người) và Lăng Kính Xoay Vòng (mọi tay bài chuyền sang người kế tiếp). Sau khi đổi tay bài, ai còn đúng một lá sẽ không bị bắt lỗi.',
+        body: 'Chủ phòng có thể bật gói mở rộng trong luật bàn chơi. Gói Bão Tố thêm Vọng Âm (được đi thêm một lượt) và Bùng Nổ (mọi người khác rút 1). Gói Hoán Đổi thêm Lăng Kính Hoán Đổi (đổi cả tay bài với một người) và Lăng Kính Xoay Vòng (mọi tay bài chuyền sang người kế tiếp). Sau khi đổi tay bài, ai còn đúng một lá sẽ không bị bắt lỗi. Gói Hỗn Loạn thêm Xả Màu (bỏ luôn mọi lá cùng màu trên tay), Lăng Kính +2 (người kế tiếp rút 2 và mất lượt) và Lăng Kính Vòng Quay (người kế tiếp rút đến khi gặp màu đã chọn, tối đa 10 lá, rồi mất lượt).',
       },
     ],
     tutorial: [
@@ -79,7 +79,7 @@ const VI_GAMES: Record<GameId, GameText> = {
       { title: 'Chiến thắng', body: 'Người cuối cùng chưa nổ tung sẽ thắng. Người bị loại xếp hạng theo thứ tự bị loại.' },
       {
         title: 'Gói mở rộng',
-        body: 'Chủ phòng có thể bật gói mở rộng trong luật bàn chơi. Gói Thùng Thuốc Súng thêm Khoai Ném Trúng (chọn người phải đi 2 lượt) và Đảo Đầu Đuôi (đổi lá trên cùng với lá dưới cùng của bộ bài). Gói Hộp Đồ Nghề thêm Móc Túi (lấy ngẫu nhiên một lá của một người) và Máy Dò (bí mật đếm số bom trong 5 lá trên cùng).',
+        body: 'Chủ phòng có thể bật gói mở rộng trong luật bàn chơi. Gói Thùng Thuốc Súng thêm Khoai Ném Trúng (chọn người phải đi 2 lượt) và Đảo Đầu Đuôi (đổi lá trên cùng với lá dưới cùng của bộ bài). Gói Hộp Đồ Nghề thêm Móc Túi (lấy ngẫu nhiên một lá của một người) và Máy Dò (bí mật đếm số bom trong 5 lá trên cùng). Gói Chập Mạch thêm Dừng Hẳn (kết thúc lượt và mọi lượt còn nợ), Quay Đầu (đảo chiều vòng chơi và kết thúc lượt) và Đèn Pha (cả bàn cùng thấy 3 lá trên cùng).',
       },
     ],
   },
@@ -153,7 +153,7 @@ const VI_GAMES: Record<GameId, GameText> = {
       },
       {
         title: 'Gói mở rộng',
-        body: 'Chủ phòng có thể bật gói mở rộng trong luật bàn chơi. Gói Mạch Sâu thêm Động Đất (mọi người khác mất lá giá trị nhất trong kho) và Gương (sao chép hiệu ứng của lá ngay trước nó). Gói Bùa May Mắn thêm Cỏ Bốn Lá (điểm thưởng khi cất kho) và Bùa Hộ Mệnh (vào thẳng kho, luôn an toàn).',
+        body: 'Chủ phòng có thể bật gói mở rộng trong luật bàn chơi. Gói Mạch Sâu thêm Động Đất (mọi người khác mất lá giá trị nhất trong kho) và Gương (sao chép hiệu ứng của lá ngay trước nó). Gói Bùa May Mắn thêm Cỏ Bốn Lá (điểm thưởng khi cất kho) và Bùa Hộ Mệnh (vào thẳng kho, luôn an toàn). Gói Tranh Mỏ thêm Móc Kéo (kéo lá giá trị nhất từ kho của người dẫn đầu vào xe của bạn), Rương Báu và Chìa Khóa (cất cả hai trong cùng một xe để lấy thêm 1 lá ngẫu nhiên từ chồng bỏ cho mỗi lá trên xe).',
       },
     ],
     tutorial: [

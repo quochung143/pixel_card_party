@@ -140,6 +140,16 @@ export class LuckyDigScene extends TableScene {
         case 'mirror':
           this.pop(mid.x, mid.y - 30, 'MIRROR!', '#7fb2d9', 14);
           break;
+        case 'grapple': {
+          const t = this.posOf(e.targetId);
+          if (t) this.pop(t.x, t.y - 30, 'GRABBED!', '#d26a5c', 14);
+          this.pop(mid.x, mid.y - 30, 'GRAPPLE!', '#e8a87c', 14);
+          break;
+        }
+        case 'chest':
+          if (p) this.pop(p.x, p.y - 62, `CHEST +${Number(e.data?.count ?? 0)}`, '#ecc864', 14);
+          this.flash(255, 220, 120);
+          break;
         case 'totem':
           if (p) this.pop(p.x, p.y - 30, 'SAFE!', '#c9a2d6', 14);
           break;

@@ -17,11 +17,15 @@ export const LD_KINDS = [
   // Lucky Charms expansion
   'clover',
   'totem',
+  // Rival Claims expansion
+  'grapple',
+  'chest',
+  'key',
 ] as const;
 export type LDKind = (typeof LD_KINDS)[number];
 export const LD_BASE_KINDS: readonly LDKind[] = ['gold', 'lantern', 'rope', 'bat', 'pickaxe', 'magnet', 'crystal'];
 /** effects a Mirror can copy (the others are passive or only act on themselves) */
-export const LD_COPYABLE: readonly LDKind[] = ['lantern', 'rope', 'bat', 'pickaxe', 'magnet', 'quake'];
+export const LD_COPYABLE: readonly LDKind[] = ['lantern', 'rope', 'bat', 'pickaxe', 'magnet', 'quake', 'grapple'];
 
 export interface LDCard {
   id: string;
@@ -84,8 +88,14 @@ export const LD_INFO: Record<LDKind, { name: string; text: string }> = {
   quake: { name: 'Quake', text: 'Every other player loses the most valuable card in their vault.' },
   mirror: {
     name: 'Mirror',
-    text: 'Copies the effect of the card just before it in your cart (Lantern, Rope, Bat, Pickaxe, Magnet or Quake).',
+    text: 'Copies the effect of the card just before it in your cart (Lantern, Rope, Bat, Pickaxe, Magnet, Quake or Grapple).',
   },
   clover: { name: 'Clover', text: 'When you bank a cart with a Clover, gain 1 bonus point per card in the cart.' },
   totem: { name: 'Totem', text: 'Goes straight into your vault, safe from cave-ins. Then keep digging or bank.' },
+  grapple: {
+    name: 'Grapple',
+    text: "Pull the most valuable card from the leading rival's vault into your cart. Its effect does not trigger, but it can cause a cave-in.",
+  },
+  chest: { name: 'Chest', text: 'Bank it together with a Key to also take 1 random discarded card per card in the cart.' },
+  key: { name: 'Key', text: 'Opens a Chest: bank both in one cart for extra treasure from the discard pile.' },
 };

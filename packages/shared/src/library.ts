@@ -50,6 +50,12 @@ export const EXPANSIONS: Record<GameId, ExpansionPack[]> = {
       name: 'Swap Party',
       description: 'Adds Prism Swap and Prism Spin: wild cards that move whole hands around the table.',
     },
+    {
+      id: 'chaos',
+      settingKey: 'expChaos',
+      name: 'Chaos Pack',
+      description: 'Adds Flush, Prism +2 and Prism Roulette: dump a whole color or make the next player dig for one.',
+    },
   ],
   'fuse-frenzy': [
     {
@@ -63,6 +69,12 @@ export const EXPANSIONS: Record<GameId, ExpansionPack[]> = {
       settingKey: 'expToolbox',
       name: 'Toolbox',
       description: 'Adds Pickpocket and Scanner: steal what you need and sense the bombs.',
+    },
+    {
+      id: 'circuit',
+      settingKey: 'expCircuit',
+      name: 'Short Circuit',
+      description: 'Adds Full Stop, Turnaround and Floodlight: shake off stacked turns, flip the order and light up the deck.',
     },
   ],
   'mask-and-bluff': [
@@ -91,6 +103,12 @@ export const EXPANSIONS: Record<GameId, ExpansionPack[]> = {
       settingKey: 'expCharms',
       name: 'Lucky Charms',
       description: 'Adds Clover and Totem: a bonus for big carts and treasure that is always safe.',
+    },
+    {
+      id: 'rivals',
+      settingKey: 'expRivals',
+      name: 'Rival Claims',
+      description: 'Adds Grapple, Chest and Key: raid the leader and unlock buried treasure.',
     },
   ],
   'night-thief': [
@@ -199,6 +217,33 @@ export const CARD_LIBRARY: Record<GameId, LibraryCard[]> = {
       'spin',
       null,
     ),
+    cc(
+      'flush',
+      'chaos',
+      'Flush',
+      'Also throw away every other card of its color from your hand. Matches its color or another Flush.',
+      'x1 per color',
+      'flush',
+      'sun',
+    ),
+    cc(
+      'wild2',
+      'chaos',
+      'Prism +2',
+      'Play on anything and choose the next color. The next player draws 2 and loses their turn.',
+      'x2',
+      'wild2',
+      null,
+    ),
+    cc(
+      'roulette',
+      'chaos',
+      'Prism Roulette',
+      'Play on anything and choose the next color. The next player draws until they get a card of that color (at most 10), then loses their turn.',
+      'x2',
+      'roulette',
+      null,
+    ),
   ],
   'fuse-frenzy': [
     ff('bomb', 'base', 'players - 1'),
@@ -218,6 +263,9 @@ export const CARD_LIBRARY: Record<GameId, LibraryCard[]> = {
     ff('swapends', 'keg', 'x3'),
     ff('pickpocket', 'toolbox', 'x3'),
     ff('scanner', 'toolbox', 'x3'),
+    ff('fullstop', 'circuit', 'x3'),
+    ff('turnaround', 'circuit', 'x3'),
+    ff('floodlight', 'circuit', 'x3'),
   ],
   'mask-and-bluff': [
     mb('fox', 'base', 'x9', 'A Fox mask. Honest when the stage theme is Fox.'),
@@ -252,6 +300,9 @@ export const CARD_LIBRARY: Record<GameId, LibraryCard[]> = {
     ld('mirror', 'deep', 'x5 (1-5)', 3),
     ld('clover', 'charms', 'x5 (1-5)', 4),
     ld('totem', 'charms', 'x5 (1-5)', 1),
+    ld('grapple', 'rivals', 'x5 (1-5)', 3),
+    ld('chest', 'rivals', 'x5 (1-5)', 5),
+    ld('key', 'rivals', 'x5 (1-5)', 2),
   ],
   'night-thief': [
     ntRole('villager', 'base', 'Villager', 'x rest', 'Find the thief: follow the clues, investigate, and vote to arrest them.'),

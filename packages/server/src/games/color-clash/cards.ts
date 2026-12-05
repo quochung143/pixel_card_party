@@ -5,6 +5,8 @@ export interface DeckOptions {
   storm?: boolean;
   /** Swap Party: Prism Swap x2, Prism Spin x2 */
   swap?: boolean;
+  /** Chaos Pack: Flush x1 per color, Prism +2 x2, Prism Roulette x2 */
+  chaos?: boolean;
 }
 
 /** Builds the Color Clash deck: 108 base cards plus any expansion packs. */
@@ -35,6 +37,10 @@ export function buildDeck(opts: DeckOptions = {}): CCCard[] {
     for (let i = 0; i < 2; i++) {
       deck.push({ id: id(), color: null, kind: 'swap' }, { id: id(), color: null, kind: 'spin' });
     }
+  if (opts.chaos) {
+    for (const color of CC_COLORS) deck.push({ id: id(), color, kind: 'flush' });
+    for (let i = 0; i < 2; i++) deck.push({ id: id(), color: null, kind: 'wild2' }, { id: id(), color: null, kind: 'roulette' });
+  }
   return deck;
 }
 
@@ -75,5 +81,11 @@ export function describeCard(card: CCCard): string {
       return 'Prism Swap';
     case 'spin':
       return 'Prism Spin';
+    case 'flush':
+      return `${color}Flush`;
+    case 'wild2':
+      return 'Prism +2';
+    case 'roulette':
+      return 'Prism Roulette';
   }
 }

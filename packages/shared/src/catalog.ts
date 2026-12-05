@@ -61,7 +61,7 @@ export const GAME_CATALOG: Record<GameId, GameMeta> = {
       },
       {
         title: 'Expansions',
-        body: 'The host can switch on expansion packs in the table rules. Storm Pack adds Echo (take another turn) and Burst (everyone else draws 1). Swap Party adds Prism Swap (swap hands with a player) and Prism Spin (every hand moves to the next player). After a hand swap, anyone left with one card is safe from Catch.',
+        body: 'The host can switch on expansion packs in the table rules. Storm Pack adds Echo (take another turn) and Burst (everyone else draws 1). Swap Party adds Prism Swap (swap hands with a player) and Prism Spin (every hand moves to the next player). After a hand swap, anyone left with one card is safe from Catch. Chaos Pack adds Flush (also throw away every other card of its color from your hand), Prism +2 (the next player draws 2 and is skipped) and Prism Roulette (the next player draws until they get the chosen color, at most 10, and is skipped).',
       },
     ],
     tutorial: [
@@ -78,6 +78,7 @@ export const GAME_CATALOG: Record<GameId, GameMeta> = {
       { key: 'turnSeconds', label: 'Turn timer (s)', type: 'number', default: 30, min: 10, max: 120, step: 5 },
       { key: 'expStorm', label: 'Expansion: Storm Pack', type: 'boolean', default: false },
       { key: 'expSwap', label: 'Expansion: Swap Party', type: 'boolean', default: false },
+      { key: 'expChaos', label: 'Expansion: Chaos Pack', type: 'boolean', default: false },
     ],
   },
   'fuse-frenzy': {
@@ -114,7 +115,7 @@ export const GAME_CATALOG: Record<GameId, GameMeta> = {
       { title: 'Winning', body: 'The last player not blown up wins. Eliminated players are ranked by elimination order.' },
       {
         title: 'Expansions',
-        body: 'The host can switch on expansion packs in the table rules. Powder Keg adds Aimed Potato (pick who takes 2 turns) and Swap Ends (swap the top and bottom cards of the deck). Toolbox adds Pickpocket (steal a random card from a player) and Scanner (secretly count the bombs in the top 5 cards).',
+        body: 'The host can switch on expansion packs in the table rules. Powder Keg adds Aimed Potato (pick who takes 2 turns) and Swap Ends (swap the top and bottom cards of the deck). Toolbox adds Pickpocket (steal a random card from a player) and Scanner (secretly count the bombs in the top 5 cards). Short Circuit adds Full Stop (end your turn and every extra turn you owe), Turnaround (reverse the turn order and end your turn) and Floodlight (show everyone the top 3 cards).',
       },
     ],
     settings: [
@@ -122,6 +123,7 @@ export const GAME_CATALOG: Record<GameId, GameMeta> = {
       { key: 'handSize', label: 'Starting cards', type: 'number', default: 7, min: 4, max: 8, step: 1 },
       { key: 'expKeg', label: 'Expansion: Powder Keg', type: 'boolean', default: false },
       { key: 'expToolbox', label: 'Expansion: Toolbox', type: 'boolean', default: false },
+      { key: 'expCircuit', label: 'Expansion: Short Circuit', type: 'boolean', default: false },
     ],
   },
   'mask-and-bluff': {
@@ -212,7 +214,7 @@ export const GAME_CATALOG: Record<GameId, GameMeta> = {
       },
       {
         title: 'Expansions',
-        body: 'The host can switch on expansion packs in the table rules. Deep Vein adds Quake (every other player loses their most valuable vault card) and Mirror (copies the effect of the card before it). Lucky Charms adds Clover (bonus points when you bank) and Totem (goes straight to your vault, safe).',
+        body: "The host can switch on expansion packs in the table rules. Deep Vein adds Quake (every other player loses their most valuable vault card) and Mirror (copies the effect of the card before it). Lucky Charms adds Clover (bonus points when you bank) and Totem (goes straight to your vault, safe). Rival Claims adds Grapple (pull the best card from the leading rival's vault into your cart) and Chest and Key (bank both in one cart to also take 1 random discarded card per card in the cart).",
       },
     ],
     tutorial: [
@@ -227,6 +229,7 @@ export const GAME_CATALOG: Record<GameId, GameMeta> = {
       { key: 'turnSeconds', label: 'Turn timer (s)', type: 'number', default: 30, min: 10, max: 120, step: 5 },
       { key: 'expDeep', label: 'Expansion: Deep Vein', type: 'boolean', default: false },
       { key: 'expCharms', label: 'Expansion: Lucky Charms', type: 'boolean', default: false },
+      { key: 'expRivals', label: 'Expansion: Rival Claims', type: 'boolean', default: false },
     ],
   },
   'night-thief': {

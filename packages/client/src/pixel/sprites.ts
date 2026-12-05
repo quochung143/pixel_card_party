@@ -231,5 +231,13 @@ export const ICONS: Record<string, Sprite> = {
   crate: ['ccccccc', 'cwdddwc', 'cdwdwdc', 'cddwddc', 'cdwdwdc', 'cwdddwc', 'ccccccc'],
   house: ['...c...', '..ccc..', '.ccccc.', 'ccccccc', '.cwcwc.', '.cwcwc.', '.ccccc.'],
   smoke: ['..cc...', '.cccc.c', 'cccccc.', '.cccccc', 'cccccc.', '.cccc..', '..c....'],
+  // Chaos Pack / Short Circuit / Rival Claims
+  flush: ['c.c.c.c', '.c.c.c.', 'ccccccc', 'c.....c', '.c...c.', '..c.c..', '...c...'],
+  roulette: ['..ccc..', '.c.c.c.', 'c..c..c', 'ccccccc', 'c..c..c', '.c.c.c.', '..ccc..'],
+  stop: ['..ccc..', '.ccccc.', 'ccccccc', 'cwwwwwc', 'ccccccc', '.ccccc.', '..ccc..'],
+  uturn: ['.cccc..', 'c....c.', 'c.....c', 'c.....c', 'c...ccc', 'c....c.', 'c......'],
+  light: ['c.....c', '.c...c.', '...c...', '..ccc..', '.ccccc.', '.ccccc.', '..ccc..'],
+  grapple: ['...c...', '...c...', '...c...', 'c..c..c', 'cc.c.cc', '.ccccc.', '..ccc..'],
+  chest: ['.ccccc.', 'ccccccc', 'kkkkkkk', 'cccyccc', 'ccckccc', 'ccccccc', 'kkkkkkk'],
   veil: ['ccccccccc', 'c.c.c.c.c', 'cc.c.c.cc', 'c.c.c.c.c', 'cc.c.c.cc', 'c.c.c.c.c', '.c.c.c.c.', '..c...c..'],
 };

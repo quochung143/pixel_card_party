@@ -33,6 +33,9 @@ export interface CCState {
   turnSeconds: number;
 }
 
+/** Prism Roulette never makes anyone draw more than this */
+export const ROULETTE_MAX = 10;
+
 type InternalAction = CCAction | { type: 'timeout'; playerId: string };
 
 const top = (s: CCState) => s.discard[s.discard.length - 1];
@@ -78,7 +81,11 @@ export const colorClash: GameModule<CCState, InternalAction, CCPublicState, CCPr
   initialize(players: PlayerSeat[], settings, rng) {
     const handSize = Number(settings.handSize ?? 7);
     const deck = shuffle(
-      buildDeck({ storm: packEnabled(settings, 'color-clash', 'storm'), swap: packEnabled(settings, 'color-clash', 'swap') }),
+      buildDeck({
+        storm: packEnabled(settings, 'color-clash', 'storm'),
+        swap: packEnabled(settings, 'color-clash', 'swap'),
+        chaos: packEnabled(settings, 'color-clash', 'chaos'),
+      }),
       rng,
     );
     const s: CCState = {
@@ -238,7 +245,17 @@ export const colorClash: GameModule<CCState, InternalAction, CCPublicState, CCPr
         );
         if (s.calledLast[pid]) events.push({ type: 'lastcard', playerId: pid });
 
-        if (hand.length === 0) {
+        if (card.kind === 'flush') {
+          // the rest of that color goes under the Flush, so the Flush stays on top
+          const dumped = hand.filter((c) => c.color === card.color);
+          s.hands[pid] = hand.filter((c) => c.color !== card.color);
+          s.discard.splice(s.discard.length - 1, 0, ...dumped);
+          settleLast(s, [pid]);
+          events.push({ type: 'flush', playerId: pid, data: { count: dumped.length } });
+          log.push(`${name(pid)} flushed ${dumped.length} more ${card.color} card${dumped.length === 1 ? '' : 's'}`);
+        }
+
+        if (s.hands[pid].length === 0) {
           s.phase = 'finished';
           s.winnerId = pid;
           events.push({ type: 'win', playerId: pid });
@@ -263,12 +280,31 @@ export const colorClash: GameModule<CCState, InternalAction, CCPublicState, CCPr
             }
             break;
           case 'draw2':
+          case 'wild2':
           case 'wild4': {
             const victim = nextId();
-            const count = card.kind === 'draw2' ? 2 : 4;
+            const count = card.kind === 'wild4' ? 4 : 2;
             giveCards(s, victim, count, rng, events);
             events.push({ type: 'skip', targetId: victim });
             log.push(`${name(victim)} draws ${count} and is skipped`);
+            advance(s, 2);
+            break;
+          }
+          case 'roulette': {
+            const victim = nextId();
+            let count = 0;
+            for (; count < ROULETTE_MAX;) {
+              const c = drawOne(s, rng, events);
+              if (!c) break;
+              s.hands[victim].push(c);
+              count++;
+              if (c.color === s.activeColor) break;
+            }
+            if (s.hands[victim].length > 1) s.calledLast[victim] = false;
+            events.push({ type: 'draw', playerId: victim, data: { count } });
+            events.push({ type: 'roulette', playerId: pid, targetId: victim, data: { count } });
+            events.push({ type: 'skip', targetId: victim });
+            log.push(`Roulette! ${name(victim)} draws ${count} card${count === 1 ? '' : 's'} and is skipped`);
             advance(s, 2);
             break;
           }

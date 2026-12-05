@@ -62,6 +62,14 @@ export const CANVAS_EXACT: Record<string, string> = {
   'MIRROR!': 'GƯƠNG!',
   'SAFE!': 'AN TOÀN!',
   'STRUCK GOLD!': 'TRÚNG MÁNH!',
+  // third expansion packs
+  'ROULETTE!': 'VÒNG QUAY!',
+  'TURNAROUND!': 'QUAY ĐẦU!',
+  'FULL STOP!': 'DỪNG HẲN!',
+  'LIGHTS ON!': 'BẬT ĐÈN!',
+  FLOODLIGHT: 'ĐÈN PHA',
+  'GRAPPLE!': 'MÓC KÉO!',
+  'GRABBED!': 'BỊ KÉO!',
   // Night Thief
   DAWN: 'BÌNH MINH',
   COLOR: 'MÀU',
@@ -129,6 +137,8 @@ const CANVAS_PATTERNS: Rule[] = [
   r('CAVE-IN (\\d+)% - ROPE X(\\d+)', (m) => `SẬP HẦM ${m[1]}% - DÂY X${m[2]}`),
   r('\\+(\\d+) LUCK', (m) => `+${m[1]} MAY MẮN`),
   r('(\\d+) ITEMS', (m) => `${m[1]} MÓN ĐỒ`),
+  r('FLUSH \\+(\\d+)', (m) => `XẢ MÀU +${m[1]}`),
+  r('CHEST \\+(\\d+)', (m) => `RƯƠNG BÁU +${m[1]}`),
   r('NIGHT (\\d+)', (m) => `ĐÊM ${m[1]}`),
   r('NIGHT (\\d+)/(\\d+) - (.+)', (m) => `ĐÊM ${m[1]}/${m[2]} - ${NT_PHASE[m[3].toUpperCase()] ?? m[3]}`),
   r('LAST NIGHT: (.+) ARRESTED', (m) => `ĐÊM QUA: ${m[1] === 'YOU' ? 'BẠN' : m[1]} BỊ BẮT`),

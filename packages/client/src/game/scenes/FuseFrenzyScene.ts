@@ -116,6 +116,22 @@ export class FuseFrenzyScene extends TableScene {
       this.card(pub.discardTop.id, this.face(pub.discardTop), { info: pub.discardTop, x: xp.x, y: xp.y, depth: 10, from });
     } else this.slot(xp.x, xp.y);
     this.text(xp.x, xp.y + this.cardH / 2 + 12, `DISCARD ${pub.discardCount}`, 8);
+    if (pub.direction === -1) this.text(xp.x, xp.y + this.cardH / 2 + 26, '<< ORDER', 8, '#c9a2d6');
+
+    // Floodlight: the top cards, face up for everyone
+    if (pub.revealed && pub.revealed.length) {
+      const fx = xp.x + this.cardW * 1.6;
+      this.text(fx, dp.y - this.cardH * 0.35 - 14, 'FLOODLIGHT', 8, '#ecc864');
+      pub.revealed.forEach((c, i) =>
+        this.card(`flood-${i}-${c.id}`, this.face(c), {
+          info: c,
+          x: fx,
+          y: dp.y - this.cardH * 0.2 + i * this.cardH * 0.28,
+          scale: 0.5,
+          depth: 80 + (3 - i),
+        }),
+      );
+    }
 
     // private peek
     if (priv.peek && priv.peek.length) {
@@ -211,6 +227,18 @@ export class FuseFrenzyScene extends TableScene {
         }
         case 'swapends':
           this.pop(this.deckPos().x, this.deckPos().y - this.cardH / 2 - 10, 'SWAP!', '#c9a2d6', 12);
+          break;
+        case 'reverse':
+          this.pop(this.W / 2, this.H * 0.3, 'TURNAROUND!', '#c9a2d6', 16);
+          break;
+        case 'fullstop': {
+          const p = at(e.playerId);
+          this.pop(p.x, p.y - 30, 'FULL STOP!', '#7fb2d9', 14);
+          break;
+        }
+        case 'floodlight':
+          this.pop(this.deckPos().x, this.deckPos().y - this.cardH / 2 - 10, 'LIGHTS ON!', '#ecc864', 14);
+          this.flash(255, 240, 180);
           break;
         case 'cool':
           this.pop(this.W / 2, this.H * 0.32, 'COOL...', '#a9d1e8', 14);

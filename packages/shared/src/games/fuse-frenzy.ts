@@ -16,6 +16,10 @@ export type FFKind =
   // Toolbox expansion
   | 'pickpocket'
   | 'scanner'
+  // Short Circuit expansion
+  | 'fullstop'
+  | 'turnaround'
+  | 'floodlight'
   | FFScrap;
 
 /** action cards that need a target player when played */
@@ -41,6 +45,10 @@ export interface FFPublicState {
   currentPlayerId: string;
   /** turns the current player must still take (Hot Potato stacks this) */
   turnsRemaining: number;
+  /** 1 = seat order, -1 = reversed by a Turnaround */
+  direction: 1 | -1;
+  /** top cards shown to everyone by a Floodlight (top first), until the deck changes */
+  revealed: FFCard[] | null;
   deckCount: number;
   bombsInDeck: number;
   discardTop: FFCard | null;
@@ -86,6 +94,9 @@ export const FF_CARD_INFO: Record<FFKind, { name: string; text: string }> = {
   swapends: { name: 'Swap Ends', text: 'Swap the top and bottom cards of the deck.' },
   pickpocket: { name: 'Pickpocket', text: 'Steal a random card from a player you choose.' },
   scanner: { name: 'Scanner', text: 'Secretly learn how many bombs are in the top 5 cards.' },
+  fullstop: { name: 'Full Stop', text: 'End your turn without drawing, and cancel every extra turn you still owe.' },
+  turnaround: { name: 'Turnaround', text: 'Reverse the turn order and end your turn without drawing.' },
+  floodlight: { name: 'Floodlight', text: 'Show everyone the top 3 cards of the deck.' },
   gear: { name: 'Gear', text: 'Scrap. Pair: steal random. Triple: name a card.' },
   spring: { name: 'Spring', text: 'Scrap. Pair: steal random. Triple: name a card.' },
   wire: { name: 'Wire', text: 'Scrap. Pair: steal random. Triple: name a card.' },

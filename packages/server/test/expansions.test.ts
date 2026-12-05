@@ -10,9 +10,9 @@ import {
   type MBCard,
   type MBMask,
 } from '@pixel/shared';
-import { colorClash as cc, type CCState } from '../src/games/color-clash/engine';
+import { colorClash as cc, ROULETTE_MAX, type CCState } from '../src/games/color-clash/engine';
 import { buildDeck } from '../src/games/color-clash/cards';
-import { fuseFrenzy as ff, FF_PACKS, FF_POOL, SCAN_DEPTH, type FFState } from '../src/games/fuse-frenzy/engine';
+import { fuseFrenzy as ff, FF_PACKS, FF_POOL, FLOODLIGHT_DEPTH, SCAN_DEPTH, type FFState } from '../src/games/fuse-frenzy/engine';
 import { maskAndBluff as mb, MB_DECK, MB_PACKS, type MBState } from '../src/games/mask-and-bluff/engine';
 import { P, act, reason, seededRng, simulate } from './helpers';
 
@@ -127,6 +127,60 @@ describe('Color Clash expansions', () => {
     expect(u.hands.p1.map((c) => c.value)).toEqual([2, 3]);
   });
 
+  it('Chaos Pack adds 8 cards', () => {
+    const d = buildDeck({ chaos: true });
+    expect(d).toHaveLength(116);
+    expect(d.filter((c) => c.kind === 'flush')).toHaveLength(4);
+    expect(d.filter((c) => c.kind === 'wild2' || c.kind === 'roulette')).toHaveLength(4);
+  });
+
+  it('Flush throws away every other card of its color', () => {
+    const s = ccSetup();
+    const flush = ccCard('ember', 'flush');
+    s.hands.p1 = [flush, ccCard('ember', 'number', 1), ccCard('ember', 'skip'), ccCard('moss', 'number', 2), ccCard('tide', 'number', 3)];
+    const discard = s.discard.length;
+    const t = act(cc, s, 'p1', { type: 'play', cardId: flush.id });
+    expect(t.hands.p1.map((c) => c.color)).toEqual(['moss', 'tide']);
+    expect(t.discard).toHaveLength(discard + 3);
+    expect(t.discard[t.discard.length - 1].kind).toBe('flush');
+    expect(t.order[t.current]).toBe('p2');
+    // it can win the game, and leaving one card counts as having called it
+    s.hands.p1 = [flush, ccCard('ember', 'number', 1), ccCard('moss', 'number', 2)];
+    const u = act(cc, s, 'p1', { type: 'play', cardId: flush.id });
+    expect(u.calledLast.p1).toBe(true);
+    s.hands.p1 = [flush, ccCard('ember', 'number', 1)];
+    expect(act(cc, s, 'p1', { type: 'play', cardId: flush.id }).winnerId).toBe('p1');
+  });
+
+  it('Prism +2 makes the next player draw 2 and skips them', () => {
+    const s = ccSetup();
+    const card = ccCard(null, 'wild2');
+    s.hands.p1 = [card, ccCard('moss', 'number', 1)];
+    const before = s.hands.p2.length;
+    expect(reason(cc, s, 'p1', { type: 'play', cardId: card.id })).toMatch(/color/);
+    const t = act(cc, s, 'p1', { type: 'play', cardId: card.id, color: 'tide' });
+    expect(t.hands.p2).toHaveLength(before + 2);
+    expect(t.activeColor).toBe('tide');
+    expect(t.order[t.current]).toBe('p3');
+  });
+
+  it('Prism Roulette: the next player draws until the chosen color, then is skipped', () => {
+    const s = ccSetup();
+    const card = ccCard(null, 'roulette');
+    s.hands.p1 = [card, ccCard('moss', 'number', 1)];
+    const before = s.hands.p2.length;
+    // top of the pile is the last element
+    s.drawPile = [ccCard('tide', 'number', 9), ccCard('sun', 'number', 1), ccCard(null, 'wild'), ccCard('moss', 'number', 4)];
+    const t = act(cc, s, 'p1', { type: 'play', cardId: card.id, color: 'sun' });
+    expect(t.hands.p2).toHaveLength(before + 3);
+    expect(t.hands.p2[t.hands.p2.length - 1].color).toBe('sun');
+    expect(t.order[t.current]).toBe('p3');
+    // never more than the cap
+    s.drawPile = Array.from({ length: 30 }, () => ccCard('moss', 'number', 2));
+    const u = act(cc, s, 'p1', { type: 'play', cardId: card.id, color: 'sun' });
+    expect(u.hands.p2).toHaveLength(before + ROULETTE_MAX);
+  });
+
   for (const seed of [1, 2, 3, 4]) {
     it(`randomized game with every pack, seed ${seed}`, () => {
       const total = (s: CCState) => s.drawPile.length + s.discard.length + Object.values(s.hands).reduce((k, h) => k + h.length, 0);
@@ -150,8 +204,8 @@ describe('Color Clash expansions', () => {
             { type: 'pass' },
           ];
         },
-        (s) => expect(total(s)).toBe(124),
-        { expStorm: true, expSwap: true },
+        (s) => expect(total(s)).toBe(132),
+        { expStorm: true, expSwap: true, expChaos: true },
       );
       expect(results.placements).toHaveLength(4);
     });
@@ -162,7 +216,7 @@ describe('Color Clash expansions', () => {
 const ffCard = (kind: FFKind): FFCard => ({ id: `f${n++}`, kind });
 
 function ffSetup(players = 3) {
-  const s = ff.initialize(P(players), { handSize: 7, expKeg: true, expToolbox: true }, seededRng(5));
+  const s = ff.initialize(P(players), { handSize: 7, expKeg: true, expToolbox: true, expCircuit: true }, seededRng(5));
   s.current = 0;
   s.turnsRemaining = 1;
   return s;
@@ -175,7 +229,7 @@ describe('Fuse Frenzy expansions', () => {
     expect(count(base, 'aimedpotato') + count(base, 'scanner')).toBe(0);
     const s = ffSetup();
     for (const pack of Object.values(FF_PACKS)) for (const [k, v] of Object.entries(pack)) expect(count(s, k as FFKind)).toBe(v);
-    const pool = Object.values(FF_POOL).reduce((a, b) => a + b!, 0) + 12;
+    const pool = Object.values(FF_POOL).reduce((a, b) => a + b!, 0) + 21;
     expect(s.deck.length + Object.values(s.hands).flat().length).toBe(pool + 3 + 2 + 2);
   });
 
@@ -231,6 +285,52 @@ describe('Fuse Frenzy expansions', () => {
     expect(ff.getPlayerPrivateState(u, 'p1').scan).toBeNull();
   });
 
+  it('Full Stop ends the turn and every extra turn owed', () => {
+    const s = ffSetup();
+    const card = ffCard('fullstop');
+    s.hands.p1.push(card);
+    s.turnsRemaining = 4;
+    const deck = s.deck.length;
+    const t = act(ff, s, 'p1', { type: 'play', cardId: card.id });
+    expect(t.order[t.current]).toBe('p2');
+    expect(t.turnsRemaining).toBe(1);
+    expect(t.deck).toHaveLength(deck);
+  });
+
+  it('Turnaround reverses the turn order and ends the turn', () => {
+    const s = ffSetup(4);
+    const card = ffCard('turnaround');
+    s.hands.p1.push(card);
+    const t = act(ff, s, 'p1', { type: 'play', cardId: card.id });
+    expect(t.order[t.current]).toBe('p4');
+    expect(ff.getPublicState(t).direction).toBe(-1);
+    // Hot Potatoes follow the new direction too
+    const potato = ffCard('hotpotato');
+    t.hands.p4.push(potato);
+    const u = act(ff, t, 'p4', { type: 'play', cardId: potato.id });
+    expect(u.order[u.current]).toBe('p3');
+  });
+
+  it('Floodlight shows everyone the top cards until the deck changes', () => {
+    const s = ffSetup();
+    const card = ffCard('floodlight');
+    s.hands.p1.push(card);
+    s.deck.push(ffCard('dodge'), ffCard('bomb'), ffCard('peek'));
+    const t = act(ff, s, 'p1', { type: 'play', cardId: card.id });
+    const shown = ff.getPublicState(t).revealed;
+    expect(shown?.map((c) => c.kind)).toEqual(['peek', 'bomb', 'dodge']);
+    expect(shown).toHaveLength(FLOODLIGHT_DEPTH);
+    expect(t.order[t.current]).toBe('p1');
+    // still shown on the next turn when nothing changed
+    const dodge = ffCard('dodge');
+    t.hands.p1.push(dodge);
+    const u = act(ff, t, 'p1', { type: 'play', cardId: dodge.id });
+    expect(ff.getPublicState(u).revealed).toHaveLength(3);
+    // a draw changes the top of the deck
+    const v = act(ff, u, 'p2', { type: 'draw' });
+    expect(ff.getPublicState(v).revealed).toBeNull();
+  });
+
   for (const seed of [21, 22, 23]) {
     it(`randomized game with every pack, seed ${seed}`, () => {
       const { results } = simulate<FFState>(
@@ -246,7 +346,7 @@ describe('Fuse Frenzy expansions', () => {
           return [...out, { type: 'draw' }];
         },
         () => {},
-        { expKeg: true, expToolbox: true },
+        { expKeg: true, expToolbox: true, expCircuit: true },
       );
       expect(results.placements).toHaveLength(4);
     });

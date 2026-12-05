@@ -17,6 +17,8 @@ export function ccCard(s: string) {
   return s
     .replace(/^Prism Swap$/i, 'Lăng Kính Hoán Đổi')
     .replace(/^Prism Spin$/i, 'Lăng Kính Xoay Vòng')
+    .replace(/^Prism Roulette$/i, 'Lăng Kính Vòng Quay')
+    .replace(/\bFlush\b/i, 'Xả Màu')
     .replace(/^Prism\b/i, 'Lăng Kính')
     .replace(/\bEcho\b/i, 'Vọng Âm')
     .replace(/\bBurst\b/i, 'Bùng Nổ')
@@ -44,6 +46,9 @@ export const FF_NAME = words({
   'swap ends': 'Đảo Đầu Đuôi',
   pickpocket: 'Móc Túi',
   scanner: 'Máy Dò',
+  'full stop': 'Dừng Hẳn',
+  turnaround: 'Quay Đầu',
+  floodlight: 'Đèn Pha',
 });
 
 export const MB_NAME = words({
@@ -69,6 +74,9 @@ export const LD_NAME = words({
   mirror: 'Gương',
   clover: 'Cỏ Bốn Lá',
   totem: 'Bùa Hộ Mệnh',
+  grapple: 'Móc Kéo',
+  chest: 'Rương Báu',
+  key: 'Chìa Khóa',
 });
 
 export const NT_ROLE = words({ villager: 'Dân Làng', thief: 'Kẻ Trộm', accomplice: 'Đồng Bọn', watchman: 'Người Gác Đêm' });
@@ -129,8 +137,13 @@ export const SERVER_PATTERNS: Rule[] = [
   r(`${N} called LAST CARD!`, (m) => `${m[1]} hô "LÁ CUỐI!"`),
   r(`${N} caught ${N}! \\+2 cards`, (m) => `${m[1]} bắt lỗi ${m[2]}! +2 lá`),
   r(`${N} draws (\\d+) and is skipped`, (m) => `${m[1]} rút ${m[2]} lá và mất lượt`),
+  r(`${N} flushed (\\d+) more (\\w+) cards?`, (m) => `${m[1]} xả thêm ${m[2]} lá màu ${CC_COLOR(m[3])}`),
+  r(`Roulette! ${N} draws (\\d+) cards? and is skipped`, (m) => `Vòng Quay! ${m[1]} rút ${m[2]} lá và mất lượt`),
+  r(`${N} played Full Stop and skipped all (\\d+) turns`, (m) => `${m[1]} chơi lá Dừng Hẳn và bỏ qua cả ${m[2]} lượt`),
+  r(`${N} played Turnaround: the turn order is reversed`, (m) => `${m[1]} chơi lá Quay Đầu: vòng chơi đảo chiều`),
+  r(`${N} lit a Floodlight: everyone sees the top of the deck`, (m) => `${m[1]} bật Đèn Pha: cả bàn thấy đầu bộ bài`),
   r(`${N} played (.+?)( and chose (\\w+))?( - LAST CARD!)?`, (m) =>
-    m[2].match(/^(Pixel Bomb|Extinguisher|Dodge|Hot Potato|Shuffle|Peek|Bottom Draw|Coolant)$/i)
+    m[2].match(/^(Pixel Bomb|Extinguisher|Dodge|Hot Potato|Shuffle|Peek|Bottom Draw|Coolant|Full Stop)$/i)
       ? `${m[1]} chơi lá ${FF_NAME(m[2])}`
       : `${m[1]} đánh ${ccCard(m[2])}${m[4] ? ` và chọn màu ${CC_COLOR(m[4])}` : ''}${m[5] ? ' - LÁ CUỐI!' : ''}`,
   ),
@@ -208,6 +221,10 @@ export const SERVER_PATTERNS: Rule[] = [
   r(`${N} breaks the top card: (.+)`, (m) => `${m[1]} đập vỡ lá trên cùng: ${ldCard(m[2])}`),
   r(`${N}'s Magnet pulls (.+) from the discard pile`, (m) => `Nam Châm của ${m[1]} hút ${ldCard(m[2])} từ chồng bài bỏ`),
   r(`The Magnet finds nothing`, () => 'Nam Châm không hút được gì'),
+  r(`${N}'s Grapple pulls (.+) from ${N}'s vault`, (m) => `Móc Kéo của ${m[1]} kéo ${ldCard(m[2])} từ kho của ${m[3]}`),
+  r(`The Grapple finds nothing to grab`, () => 'Móc Kéo không kéo được gì'),
+  r(`The Key opens the Chest! (\\d+) extra cards? from the discard pile`, (m) => `Chìa Khóa mở Rương Báu! Thêm ${m[1]} lá từ chồng bài bỏ`),
+  r(`The Key opens the Chest\\.\\.\\. it is empty`, () => 'Chìa Khóa mở Rương Báu... nhưng rương trống rỗng'),
   r(`Quake! ${N} loses (.+)`, (m) => `Động Đất! ${m[1]} mất ${ldCard(m[2])}`),
   r(`The Mirror copies the (\\w+)`, (m) => `Gương sao chép ${LD_NAME(m[1])}`),
   r(`The Mirror reflects nothing`, () => 'Gương không có gì để sao chép'),

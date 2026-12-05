@@ -12,10 +12,14 @@ export type CCKind =
   | 'burst'
   // Swap Party expansion (wild)
   | 'swap'
-  | 'spin';
+  | 'spin'
+  // Chaos Pack expansion
+  | 'flush'
+  | 'wild2'
+  | 'roulette';
 
 /** Prism (wild) kinds: playable on anything, the player picks the next color */
-export const CC_WILD_KINDS: readonly CCKind[] = ['wild', 'wild4', 'swap', 'spin'];
+export const CC_WILD_KINDS: readonly CCKind[] = ['wild', 'wild4', 'swap', 'spin', 'wild2', 'roulette'];
 
 export interface CCCard {
   id: string;

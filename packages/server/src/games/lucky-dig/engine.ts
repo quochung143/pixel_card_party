@@ -25,7 +25,17 @@ export const LD_DECK: Partial<Record<LDKind, number[]>> = {
 export const LD_PACKS: Record<string, Partial<Record<LDKind, number[]>>> = {
   deep: { quake: range(1, 5), mirror: range(1, 5) },
   charms: { clover: range(1, 5), totem: range(1, 5) },
+  rivals: { grapple: range(1, 5), chest: range(1, 5), key: range(1, 5) },
 };
+
+/** index of the most valuable card in a vault (first one on ties), -1 when empty */
+function bestIndex(v: LDCard[]) {
+  let best = -1;
+  v.forEach((x, i) => {
+    if (best < 0 || ldWorth(x) > ldWorth(v[best])) best = i;
+  });
+  return best;
+}
 
 export interface LDState {
   names: Record<string, string>;
@@ -100,12 +110,24 @@ function endTurn(s: LDState, events: GameEventView[], log: string[]) {
 
 function bank(c: Ctx) {
   const { s, pid } = c;
-  const points = s.cart.reduce((n, card) => n + ldWorth(card), 0);
   const count = s.cart.length;
+  const unlocked = s.cart.some((card) => card.kind === 'chest') && s.cart.some((card) => card.kind === 'key');
+  if (unlocked) {
+    const loot: LDCard[] = [];
+    for (let i = 0; i < count && s.discard.length; i++) loot.push(s.discard.splice(c.rng.int(s.discard.length), 1)[0]);
+    s.cart.push(...loot);
+    c.events.push({ type: 'chest', playerId: pid, data: { count: loot.length } });
+    c.log.push(
+      loot.length
+        ? `The Key opens the Chest! ${plural(loot.length, 'extra card')} from the discard pile`
+        : 'The Key opens the Chest... it is empty',
+    );
+  }
+  const points = s.cart.reduce((n, card) => n + ldWorth(card), 0);
   s.vaults[pid].push(...s.cart);
   s.lastBank = { playerId: pid, points };
-  c.events.push({ type: 'bank', playerId: pid, data: { count, points } });
-  c.log.push(`${s.names[pid]} banks ${plural(count, 'card')} for ${plural(points, 'point')}`);
+  c.events.push({ type: 'bank', playerId: pid, data: { count: s.cart.length, points } });
+  c.log.push(`${s.names[pid]} banks ${plural(s.cart.length, 'card')} for ${plural(points, 'point')}`);
   if (s.cart.some((card) => card.kind === 'clover')) {
     s.bonus[pid] += count;
     c.events.push({ type: 'clover', playerId: pid, data: { bonus: count } });
@@ -183,15 +205,28 @@ function effect(c: Ctx, kind: LDKind, self: LDCard) {
       for (const id of activeIds(s)) {
         const v = s.vaults[id];
         if (id === pid || !v.length) continue;
-        let best = 0;
-        v.forEach((x, i) => {
-          if (ldWorth(x) > ldWorth(v[best])) best = i;
-        });
-        const lost = v.splice(best, 1)[0];
+        const lost = v.splice(bestIndex(v), 1)[0];
         s.discard.push(lost);
         c.log.push(`Quake! ${s.names[id]} loses ${cardName(lost)}`);
       }
       break;
+    case 'grapple': {
+      // the leading rival: highest score, earliest seat on ties
+      let target: string | null = null;
+      for (const id of activeIds(s)) {
+        if (id === pid || !s.vaults[id].length) continue;
+        if (!target || ldScore(s, id) > ldScore(s, target)) target = id;
+      }
+      if (!target) {
+        c.log.push('The Grapple finds nothing to grab');
+        break;
+      }
+      const card = s.vaults[target].splice(bestIndex(s.vaults[target]), 1)[0];
+      c.events.push({ type: 'grapple', playerId: pid, targetId: target, data: { card } });
+      c.log.push(`${name}'s Grapple pulls ${cardName(card)} from ${s.names[target]}'s vault`);
+      addToCart(c, card);
+      break;
+    }
     case 'mirror': {
       const prev = s.cart[s.cart.indexOf(self) - 1];
       if (prev && LD_COPYABLE.includes(prev.kind)) {

@@ -51,7 +51,9 @@ export const EXTRA_EXTINGUISHERS = 2;
 export const FF_PACKS: Record<string, Partial<Record<FFKind, number>>> = {
   keg: { aimedpotato: 3, swapends: 3 },
   toolbox: { pickpocket: 3, scanner: 3 },
+  circuit: { fullstop: 3, turnaround: 3, floodlight: 3 },
 };
+export const FLOODLIGHT_DEPTH = 3;
 export const SCAN_DEPTH = 5;
 
 const PLAYABLE: FFKind[] = [
@@ -65,6 +67,9 @@ const PLAYABLE: FFKind[] = [
   'swapends',
   'pickpocket',
   'scanner',
+  'fullstop',
+  'turnaround',
+  'floodlight',
 ];
 
 export interface FFState {
@@ -77,6 +82,10 @@ export interface FFState {
   deck: FFCard[];
   discard: FFCard[];
   current: number;
+  /** 1 = seat order, -1 = reversed */
+  direction: 1 | -1;
+  /** ids of the cards a Floodlight showed (top first); shown while they are still the top cards */
+  revealedIds: string[];
   turnsRemaining: number;
   meter: number;
   phase: 'playing' | 'defusing' | 'finished';
@@ -112,7 +121,7 @@ function insertAt(s: FFState, card: FFCard, position: number) {
 function nextAlive(s: FFState) {
   let i = s.current;
   for (let k = 0; k < s.order.length; k++) {
-    i = nextIndex(i, s.order.length);
+    i = nextIndex(i, s.order.length, s.direction ?? 1);
     if (s.alive[s.order[i]]) return i;
   }
   return s.current;
@@ -195,6 +204,14 @@ function resolveDraw(s: FFState, pid: string, card: FFCard, rng: Rng, events: Ga
   maybeFlare(s, rng, events, log);
 }
 
+/** the Floodlight cards, as long as they are still the top of the deck in the same order */
+function revealed(s: FFState): FFCard[] | null {
+  const ids = s.revealedIds ?? [];
+  if (!ids.length) return null;
+  const top = s.deck.slice(-ids.length).reverse();
+  return top.length === ids.length && top.every((c, i) => c.id === ids[i]) ? top : null;
+}
+
 export const fuseFrenzy: GameModule<FFState, Internal, FFPublicState, FFPrivateState> = {
   id: 'fuse-frenzy',
 
@@ -216,6 +233,8 @@ export const fuseFrenzy: GameModule<FFState, Internal, FFPublicState, FFPrivateS
       deck: [],
       discard: [],
       current: rng.int(players.length),
+      direction: 1,
+      revealedIds: [],
       turnsRemaining: 1,
       meter: 1,
       phase: 'playing',
@@ -401,6 +420,29 @@ export const fuseFrenzy: GameModule<FFState, Internal, FFPublicState, FFPrivateS
             log.push(`${name(pid)} picked ${name(a.targetId!)}'s pocket`);
             break;
           }
+          case 'fullstop':
+            log.push(
+              s.turnsRemaining > 1
+                ? `${name(pid)} played Full Stop and skipped all ${s.turnsRemaining} turns`
+                : `${name(pid)} played Full Stop`,
+            );
+            events.push({ type: 'fullstop', playerId: pid, data: { turns: s.turnsRemaining } });
+            s.turnsRemaining = 1;
+            endOneTurn(s);
+            break;
+          case 'turnaround':
+            s.direction = s.direction === 1 ? -1 : 1;
+            events.push({ type: 'reverse', playerId: pid, data: { direction: s.direction } });
+            log.push(`${name(pid)} played Turnaround: the turn order is reversed`);
+            endOneTurn(s);
+            break;
+          case 'floodlight': {
+            const top = s.deck.slice(-FLOODLIGHT_DEPTH).reverse();
+            s.revealedIds = top.map((c) => c.id);
+            events.push({ type: 'floodlight', playerId: pid, data: { cards: top } });
+            log.push(`${name(pid)} lit a Floodlight: everyone sees the top of the deck`);
+            break;
+          }
           case 'scanner': {
             const top = s.deck.slice(-SCAN_DEPTH);
             s.scan[pid] = { depth: top.length, bombs: top.filter((c) => c.kind === 'bomb').length };
@@ -459,6 +501,8 @@ export const fuseFrenzy: GameModule<FFState, Internal, FFPublicState, FFPrivateS
       })),
       currentPlayerId: cur(s),
       turnsRemaining: s.turnsRemaining,
+      direction: s.direction ?? 1,
+      revealed: revealed(s),
       deckCount: s.deck.length,
       bombsInDeck: s.deck.filter((c) => c.kind === 'bomb').length,
       discardTop: s.discard[s.discard.length - 1] ?? null,

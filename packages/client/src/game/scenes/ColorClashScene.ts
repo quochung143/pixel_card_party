@@ -182,6 +182,17 @@ export class ColorClashScene extends TableScene {
           this.pop(p.x, p.y, 'SWAP!', '#c9a2d6', 16);
           break;
         }
+        case 'flush': {
+          const p = at(e.playerId);
+          this.pop(p.x, p.y - 26, `FLUSH +${Number(e.data?.count ?? 0)}`, '#7fb2d9', 14);
+          break;
+        }
+        case 'roulette': {
+          const p = at(e.targetId);
+          this.pop(p.x, p.y - 26, 'ROULETTE!', '#c9a2d6', 14);
+          this.shake(0.005);
+          break;
+        }
         case 'spin':
           this.pop(this.W / 2, this.H * 0.3, 'SPIN!', '#c9a2d6', 18);
           break;

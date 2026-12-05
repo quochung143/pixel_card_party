@@ -5,7 +5,7 @@ import { P, act, fireTimer, reason, seededRng, simulate } from './helpers';
 
 let n = 900;
 const c = (kind: LDKind, value = 3): LDCard => ({ id: `t${n++}`, kind, value });
-const ALL = { expDeep: true, expCharms: true };
+const ALL = { expDeep: true, expCharms: true, expRivals: true };
 
 /** a 2-player game where p1 is to move and the deck is exactly `deck` (top first) */
 function setup(deck: LDCard[], settings: Record<string, boolean> = {}) {
@@ -21,12 +21,12 @@ const size = (packs: string[] = []) =>
 const filler = (k = 3) => Array.from({ length: k }, () => c('gold', 4));
 
 describe('Lucky Dig', () => {
-  it('builds 42 cards, 52 or 62 with expansion packs', () => {
+  it('builds 42 cards, plus 10 to 15 per expansion pack', () => {
     expect(m.initialize(P(2), {}, seededRng(1)).deck).toHaveLength(42);
     expect(m.initialize(P(2), { expDeep: true }, seededRng(1)).deck).toHaveLength(52);
     const s = m.initialize(P(2), ALL, seededRng(1));
-    expect(s.deck).toHaveLength(62);
-    expect(s.kinds).toHaveLength(11);
+    expect(s.deck).toHaveLength(77);
+    expect(s.kinds).toHaveLength(14);
   });
 
   it('every catalog / library entry matches the engine', () => {
@@ -127,6 +127,43 @@ describe('Lucky Dig', () => {
     expect(ldScore(s, 'p1')).toBe(1 + 2 + 3 + 2);
   });
 
+  it('Rival Claims: Grapple raids the leader, Chest + Key loot the discard pile', () => {
+    // Grapple takes the leader's most valuable card into the cart
+    let s = m.initialize(P(3), { turnSeconds: 30, ...ALL }, seededRng(3));
+    s.current = 0;
+    s.deck = [c('grapple'), ...filler()];
+    s.vaults.p2 = [c('gold', 4)];
+    s.vaults.p3 = [c('gold', 3), c('crystal', 4), c('bat', 1)];
+    s = act(m, s, 'p1', { type: 'draw' });
+    expect(s.cart.map((x) => `${x.kind}${x.value}`)).toEqual(['grapple3', 'crystal4']);
+    expect(s.vaults.p3.map((x) => x.kind)).toEqual(['gold', 'bat']);
+    expect(s.vaults.p2).toHaveLength(1);
+    // a grabbed duplicate caves in the cart
+    s = setup([c('gold', 5), c('grapple'), ...filler()], ALL);
+    s.vaults.p2 = [c('gold', 8)];
+    s = act(m, s, 'p1', { type: 'draw' });
+    s = act(m, s, 'p1', { type: 'draw' });
+    expect(s.lastBust?.playerId).toBe('p1');
+    expect(s.vaults.p2).toHaveLength(0);
+    // no rival with treasure: nothing happens
+    s = setup([c('grapple'), ...filler()], ALL);
+    s = act(m, s, 'p1', { type: 'draw' });
+    expect(s.cart).toHaveLength(1);
+    // Chest + Key: one extra discarded card per card in the cart
+    s = setup([c('chest', 1), c('key', 2), c('gold', 3), ...filler()], ALL);
+    s.discard = [c('crystal', 2), c('bat', 1), c('rope', 2), c('lantern', 4)];
+    for (let i = 0; i < 3; i++) s = act(m, s, 'p1', { type: 'draw' });
+    s = act(m, s, 'p1', { type: 'bank' });
+    expect(s.vaults.p1).toHaveLength(6);
+    expect(s.discard).toHaveLength(1);
+    // a Chest alone gives nothing extra
+    s = setup([c('chest', 1), c('gold', 3), ...filler()], ALL);
+    s.discard = [c('crystal', 2)];
+    for (let i = 0; i < 2; i++) s = act(m, s, 'p1', { type: 'draw' });
+    s = act(m, s, 'p1', { type: 'bank' });
+    expect(s.vaults.p1).toHaveLength(2);
+  });
+
   it('the game ends when the deck runs out; the turn in progress is banked', () => {
     let s = setup([c('gold', 6), c('crystal', 2)]);
     s.vaults.p2 = [c('gold', 8)];
@@ -175,7 +212,7 @@ describe('Lucky Dig randomized games', () => {
       [63, { expDeep: true }],
     ] as const) {
       it(`${players} players seed ${seed}`, () => {
-        const packs = Object.entries({ deep: 'expDeep', charms: 'expCharms' })
+        const packs = Object.entries({ deep: 'expDeep', charms: 'expCharms', rivals: 'expRivals' })
           .filter(([, k]) => (settings as Record<string, boolean>)[k])
           .map(([p]) => p);
         const { results } = simulate<LDState>(

@@ -63,6 +63,11 @@ const VI_CARD_LABEL: Record<string, string> = {
   SM: 'NHO',
   LG: 'TO',
   KEY: 'CHIA',
+  'FULL\nSTOP': 'DUNG\nHAN',
+  'TURN-\nAROUND': 'QUAY\nDAU',
+  'FLOOD-\nLIGHT': 'DEN\nPHA',
+  GRAPPLE: 'MOC KEO',
+  CHEST: 'RUONG',
   GLOVE: 'GANG',
   FLUTE: 'SAO',
   CRATE: 'THUNG',
@@ -183,10 +188,12 @@ export function drawColorClash(ctx: CanvasRenderingContext2D, c: Pick<CCCard, 'c
     ctx.fillRect(CW / 2 - 11, CH / 2 - 11, 22, 22);
     ctx.fillStyle = CREAM;
     ctx.fillRect(CW / 2 - 10, CH / 2 - 10, 20, 20);
-    centered(ctx, c.kind === 'swap' ? ICONS.swap : c.kind === 'spin' ? ICONS.spin : ICONS.star, INK, 2);
-    if (c.kind === 'wild4') {
-      shadowText(ctx, '+4', 6, 6, 1, 'left');
-      shadowText(ctx, '+4', CW - 6, CH - 11, 1, 'right');
+    const prismIcon = { swap: ICONS.swap, spin: ICONS.spin, roulette: ICONS.roulette }[c.kind as string] ?? ICONS.star;
+    centered(ctx, prismIcon, INK, 2);
+    const plus = c.kind === 'wild4' ? '+4' : c.kind === 'wild2' ? '+2' : '';
+    if (plus) {
+      shadowText(ctx, plus, 6, 6, 1, 'left');
+      shadowText(ctx, plus, CW - 6, CH - 11, 1, 'right');
     }
     return;
   }
@@ -201,7 +208,9 @@ export function drawColorClash(ctx: CanvasRenderingContext2D, c: Pick<CCCard, 'c
     drawTinyText(ctx, label, CW / 2 + 1, CH / 2 - 7 + 1, shade(col, -0.45), 3, 'center');
     drawTinyText(ctx, label, CW / 2, CH / 2 - 7, col, 3, 'center');
   } else {
-    const icon = { skip: ICONS.skip, reverse: ICONS.reverse, echo: ICONS.echo, burst: ICONS.burst }[c.kind as string] ?? ICONS.star;
+    const icon =
+      { skip: ICONS.skip, reverse: ICONS.reverse, echo: ICONS.echo, burst: ICONS.burst, flush: ICONS.flush }[c.kind as string] ??
+      ICONS.star;
     centered(ctx, icon, col, 2);
   }
   const corner =
@@ -209,7 +218,7 @@ export function drawColorClash(ctx: CanvasRenderingContext2D, c: Pick<CCCard, 'c
       ? String(c.value)
       : c.kind === 'draw2'
         ? '+2'
-        : (({ skip: 'S', reverse: 'R', echo: 'E', burst: 'B' } as Record<string, string>)[c.kind] ?? '');
+        : (({ skip: 'S', reverse: 'R', echo: 'E', burst: 'B', flush: 'F' } as Record<string, string>)[c.kind] ?? '');
   shadowText(ctx, corner, 5, 5, 1, 'left');
   shadowText(ctx, corner, CW - 5, CH - 10, 1, 'right');
 }
@@ -233,6 +242,9 @@ const FF_STYLE: Record<FFKind, { color: string; icon: keyof typeof ICONS; label:
   swapends: { color: '#6a5a8a', icon: 'swapends', label: 'SWAP\nENDS' },
   pickpocket: { color: '#5d7f4a', icon: 'hand', label: 'PICK-\nPOCKET' },
   scanner: { color: '#4f6f84', icon: 'radar', label: 'SCANNER' },
+  fullstop: { color: '#b8534a', icon: 'stop', label: 'FULL\nSTOP' },
+  turnaround: { color: '#6a5a8a', icon: 'uturn', label: 'TURN-\nAROUND' },
+  floodlight: { color: '#c9a24a', icon: 'light', label: 'FLOOD-\nLIGHT' },
 };
 
 export function drawFuse(ctx: CanvasRenderingContext2D, kind: FFKind) {
@@ -286,6 +298,9 @@ export const LD_HEX: Record<LDKind, string> = {
   mirror: '#5f9aa0',
   clover: '#6f9a58',
   totem: '#8a6aa0',
+  grapple: '#6a7480',
+  chest: '#a8714c',
+  key: '#c9a24a',
 };
 
 export function drawDig(ctx: CanvasRenderingContext2D, kind: LDKind, value: number) {
@@ -295,7 +310,7 @@ export function drawDig(ctx: CanvasRenderingContext2D, kind: LDKind, value: numb
   ctx.fillStyle = CREAM;
   ctx.fillRect(6, 17, CW - 12, 25);
   const icon = ICONS[kind];
-  const iconColor = kind === 'gold' ? '#ecc864' : kind === 'lantern' ? '#8a6a4a' : col;
+  const iconColor = kind === 'gold' ? '#ecc864' : kind === 'lantern' || kind === 'key' ? '#8a6a4a' : col;
   centered(ctx, icon, iconColor, icon[0].length > 7 || icon.length > 7 ? 2 : 3, 29);
   shadowText(ctx, String(value), 5, 4, 2, 'left');
   if (kind === 'crystal') shadowText(ctx, 'X2', CW - 5, 5, 1, 'right');

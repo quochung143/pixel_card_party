@@ -20,6 +20,9 @@ const PLAYABLE: FFKind[] = [
   'swapends',
   'pickpocket',
   'scanner',
+  'fullstop',
+  'turnaround',
+  'floodlight',
 ];
 const NAMEABLE = Object.keys(FF_CARD_INFO).filter((k) => k !== 'bomb') as FFKind[];
 
@@ -189,6 +192,11 @@ function Controls({ ctx }: { ctx: Ctx }) {
       {priv.scan && (
         <span className="small" aria-live="polite">
           {t('Scanner: {bombs} bomb(s) in the top {n} cards (secret).', { bombs: priv.scan.bombs, n: priv.scan.depth })}
+        </span>
+      )}
+      {pub.revealed && (
+        <span className="small" aria-live="polite">
+          {t('Floodlight - top of the deck:')} {pub.revealed.map((c) => ffName(c.kind)).join(', ')}
         </span>
       )}
       {priv.peek && (

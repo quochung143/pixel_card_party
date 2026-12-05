@@ -620,14 +620,53 @@ export const VI: Record<string, string> = {
   Quake: 'Động Đất',
   'Every other player loses the most valuable card in their vault.': 'Mọi người chơi khác mất lá giá trị nhất trong kho của họ.',
   Mirror: 'Gương',
-  'Copies the effect of the card just before it in your cart (Lantern, Rope, Bat, Pickaxe, Magnet or Quake).':
-    'Sao chép hiệu ứng của lá ngay trước nó trên xe goòng (Đèn Mỏ, Dây Thừng, Dơi, Cuốc Chim, Nam Châm hoặc Động Đất).',
+  'Copies the effect of the card just before it in your cart (Lantern, Rope, Bat, Pickaxe, Magnet, Quake or Grapple).':
+    'Sao chép hiệu ứng của lá ngay trước nó trên xe goòng (Đèn Mỏ, Dây Thừng, Dơi, Cuốc Chim, Nam Châm, Động Đất hoặc Móc Kéo).',
   Clover: 'Cỏ Bốn Lá',
   'When you bank a cart with a Clover, gain 1 bonus point per card in the cart.':
     'Khi bạn cất kho một xe goòng có Cỏ Bốn Lá, nhận 1 điểm thưởng cho mỗi lá trên xe.',
   Totem: 'Bùa Hộ Mệnh',
   'Goes straight into your vault, safe from cave-ins. Then keep digging or bank.':
     'Vào thẳng kho của bạn, không sợ sập hầm. Sau đó đào tiếp hoặc cất kho.',
+
+  /* ---- third expansion packs */
+  'Chaos Pack': 'Hỗn Loạn',
+  'Expansion: Chaos Pack': 'Mở rộng: Hỗn Loạn',
+  'Adds Flush, Prism +2 and Prism Roulette: dump a whole color or make the next player dig for one.':
+    'Thêm Xả Màu, Lăng Kính +2 và Lăng Kính Vòng Quay: xả sạch một màu hoặc bắt người kế tiếp rút tìm một màu.',
+  Flush: 'Xả Màu',
+  'Also throw away every other card of its color from your hand. Matches its color or another Flush.':
+    'Bỏ luôn mọi lá khác cùng màu với nó trên tay bạn. Đánh lên lá cùng màu hoặc lên một lá Xả Màu khác.',
+  'Prism +2': 'Lăng Kính +2',
+  'Play on anything and choose the next color. The next player draws 2 and loses their turn.':
+    'Đánh lên bất kỳ lá nào và chọn màu tiếp theo. Người kế tiếp rút 2 lá và mất lượt.',
+  'Prism Roulette': 'Lăng Kính Vòng Quay',
+  'Play on anything and choose the next color. The next player draws until they get a card of that color (at most 10), then loses their turn.':
+    'Đánh lên bất kỳ lá nào và chọn màu tiếp theo. Người kế tiếp rút bài cho đến khi được một lá màu đó (tối đa 10 lá), rồi mất lượt.',
+  'Short Circuit': 'Chập Mạch',
+  'Expansion: Short Circuit': 'Mở rộng: Chập Mạch',
+  'Adds Full Stop, Turnaround and Floodlight: shake off stacked turns, flip the order and light up the deck.':
+    'Thêm Dừng Hẳn, Quay Đầu và Đèn Pha: rũ bỏ các lượt dồn, đảo chiều vòng chơi và soi sáng bộ bài.',
+  'Full Stop': 'Dừng Hẳn',
+  'End your turn without drawing, and cancel every extra turn you still owe.':
+    'Kết thúc lượt mà không rút bài, đồng thời hủy mọi lượt thêm bạn còn phải đi.',
+  Turnaround: 'Quay Đầu',
+  'Reverse the turn order and end your turn without drawing.': 'Đảo chiều vòng chơi và kết thúc lượt mà không rút bài.',
+  Floodlight: 'Đèn Pha',
+  'Show everyone the top 3 cards of the deck.': 'Cho cả bàn xem 3 lá trên cùng của bộ bài.',
+  'Floodlight - top of the deck:': 'Đèn Pha - trên cùng bộ bài:',
+  'Rival Claims': 'Tranh Mỏ',
+  'Expansion: Rival Claims': 'Mở rộng: Tranh Mỏ',
+  'Adds Grapple, Chest and Key: raid the leader and unlock buried treasure.':
+    'Thêm Móc Kéo, Rương Báu và Chìa Khóa: cướp của người dẫn đầu và mở kho báu bị chôn vùi.',
+  Grapple: 'Móc Kéo',
+  "Pull the most valuable card from the leading rival's vault into your cart. Its effect does not trigger, but it can cause a cave-in.":
+    'Kéo lá giá trị nhất từ kho của đối thủ đang dẫn đầu vào xe của bạn. Hiệu ứng của lá đó không kích hoạt, nhưng nó có thể gây sập hầm.',
+  Chest: 'Rương Báu',
+  'Bank it together with a Key to also take 1 random discarded card per card in the cart.':
+    'Cất kho cùng một Chìa Khóa để lấy thêm 1 lá ngẫu nhiên từ chồng bỏ cho mỗi lá trên xe.',
+  'Opens a Chest: bank both in one cart for extra treasure from the discard pile.':
+    'Mở Rương Báu: cất cả hai trong cùng một xe để nhận thêm kho báu từ chồng bỏ.',
 
   /* ---- phones */
   'Full screen': 'Toàn màn hình',

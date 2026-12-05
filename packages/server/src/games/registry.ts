@@ -4,6 +4,7 @@ import { colorClash } from './color-clash/engine';
 import { fuseFrenzy } from './fuse-frenzy/engine';
 import { maskAndBluff } from './mask-and-bluff/engine';
 import { luckyDig } from './lucky-dig/engine';
+import { nightThief } from './night-thief/engine';
 
 /**
  * Registry of all game modules. To add a new game: implement GameModule in
@@ -15,6 +16,7 @@ const MODULES: Record<GameId, GameModule> = {
   'fuse-frenzy': fuseFrenzy,
   'mask-and-bluff': maskAndBluff,
   'lucky-dig': luckyDig,
+  'night-thief': nightThief,
 };
 
 export function getGameModule(id: GameId): GameModule {

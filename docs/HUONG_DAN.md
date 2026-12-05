@@ -80,6 +80,7 @@ Số người chơi cần có:
 | Fuse Frenzy  | 2-5        |
 | Mask & Bluff | 3-6        |
 | Lucky Dig    | 2-5        |
+| Night Thief  | 4-8        |
 
 Luật chi tiết của từng trò nằm trong mục **Trò chơi** → **Luật** ngay trong game.
 
@@ -91,8 +92,15 @@ Luật chi tiết của từng trò nằm trong mục **Trò chơi** → **Luậ
 | Fuse Frenzy  | Thùng Thuốc Súng (Khoai Ném Trúng, Đảo Đầu Đuôi), Hộp Đồ Nghề (Móc Túi, Máy Dò) |
 | Mask & Bluff | Vũ Hội (Mèo, Kịch Câm), Tiệm Mặt Nạ (Vương Miện, Mạng Che)                      |
 | Lucky Dig    | Mạch Sâu (Động Đất, Gương), Bùa May Mắn (Cỏ Bốn Lá, Bùa Hộ Mệnh)                |
+| Night Thief  | Canh Đêm (Người Gác Đêm), Mánh Khóe (Bom Khói, Giả Dạng)                        |
 
 **Thư viện lá bài:** bấm **Thư viện lá bài** trên thanh trên cùng để xem mọi lá bài của từng trò, cả bộ cơ bản lẫn gói mở rộng. Rê chuột (hoặc dùng phím Tab) vào một lá để đọc chức năng của nó. Trong ván chơi, rê chuột vào lá bài trên bàn cũng hiện chức năng.
+
+### Chơi trên điện thoại
+
+- Nên **xoay ngang** điện thoại: bàn chơi to hơn, thanh trên cùng tự ẩn, còn Trò chuyện / Nhật ký ván / Người chơi gom vào một khung có các thẻ để chuyển qua lại. Khi cầm dọc, phòng chơi sẽ nhắc bạn xoay ngang.
+- Bấm **Toàn màn hình** (chỉ hiện trên máy cảm ứng) để ẩn thanh địa chỉ và khóa màn hình ở chiều ngang.
+- Trên điện thoại, cứ dùng các nút ở khung điều khiển bên dưới bàn để chọn người, khỏi phải chạm đúng vào chỗ ngồi.
 
 ### Chơi cùng máy khác trong mạng LAN (tùy chọn)
 
@@ -121,8 +129,8 @@ Mỗi người chơi chọn ngôn ngữ riêng, nên một bàn có thể vừa 
 
 Vài điều cần biết:
 
-- Tên 4 trò chơi (Color Clash, Fuse Frenzy...) giữ nguyên tiếng Anh vì đó là tên riêng.
-- Chữ in trên mặt lá bài Fuse Frenzy, Mask & Bluff và Lucky Dig là tiếng Việt **không dấu** (ví dụ `KHOAI NONG`, `GAU`), vì phông chữ pixel trên lá bài quá nhỏ để có dấu. Tên đầy đủ có dấu vẫn hiện ở thanh điều khiển và nhật ký ván.
+- Tên 5 trò chơi (Color Clash, Fuse Frenzy...) giữ nguyên tiếng Anh vì đó là tên riêng.
+- Chữ in trên mặt lá bài Fuse Frenzy, Mask & Bluff, Lucky Dig và Night Thief là tiếng Việt **không dấu** (ví dụ `KHOAI NONG`, `GAU`), vì phông chữ pixel trên lá bài quá nhỏ để có dấu. Tên đầy đủ có dấu vẫn hiện ở thanh điều khiển và nhật ký ván.
 - Tên người chơi và tin nhắn trò chuyện được giữ nguyên như người gõ.
 
 ## 6. Các lệnh hay dùng

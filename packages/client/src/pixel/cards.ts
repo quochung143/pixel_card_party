@@ -2,7 +2,8 @@
  * Procedural pixel-art card faces and backs (pure canvas drawing, shared by
  * Phaser textures and React previews). All artwork is original.
  */
-import type { CardBack, CCCard, FFKind, LDKind, MBMask } from '@pixel/shared';
+import type { CardBack, CCCard, FFKind, LDKind, MBMask, NTColor, NTKind } from '@pixel/shared';
+import { NT_KIND_ATTRS } from '@pixel/shared';
 import { AVATARS, ICONS, drawSprite, shade, type Sprite } from './sprites';
 import { drawTinyText, tinyTextWidth } from './tinyfont';
 import { currentLang } from '../i18n';
@@ -50,6 +51,21 @@ const VI_CARD_LABEL: Record<string, string> = {
   MIRROR: 'GUONG',
   CLOVER: 'CO 4 LA',
   TOTEM: 'BUA',
+  VILLAGER: 'DAN LANG',
+  THIEF: 'KE TROM',
+  'ACCOMP.': 'DONG BON',
+  WATCHMAN: 'GAC DEM',
+  SMOKE: 'BOM KHOI',
+  DISGUISE: 'GIA DANG',
+  METAL: 'KIM',
+  CLOTH: 'VAI',
+  WOOD: 'GO',
+  SM: 'NHO',
+  LG: 'TO',
+  KEY: 'CHIA',
+  GLOVE: 'GANG',
+  FLUTE: 'SAO',
+  CRATE: 'THUNG',
 };
 const cardLabel = (en: string) => (currentLang() === 'vi' ? (VI_CARD_LABEL[en] ?? en) : en);
 
@@ -122,6 +138,7 @@ export function drawCardBack(ctx: CanvasRenderingContext2D, back: CardBack | str
     leaf: ['#5d7f4a', '#8fb573'],
     flame: ['#b8534a', '#ecc864'],
     gems: ['#3e3450', '#7fb2d9'],
+    moon: ['#232a40', '#e6dcb0'],
   };
   const [a, b] = fills[back] ?? fills.classic;
   ctx.fillStyle = a;
@@ -133,6 +150,7 @@ export function drawCardBack(ctx: CanvasRenderingContext2D, back: CardBack | str
       if (back === 'checker') on = (Math.floor(x / 4) + Math.floor(y / 4)) % 2 === 0;
       else if (back === 'stars') on = (x * 7 + y * 13) % 29 === 0;
       else if (back === 'leaf') on = (x + y) % 6 === 0 || (x - y + 60) % 6 === 0 ? (x + y) % 12 < 6 : false;
+      else if (back === 'moon') on = (x * 5 + y * 11) % 23 === 0 || (x - w / 2) ** 2 + (y - 9) ** 2 < 10;
       else if (back === 'gems') on = Math.abs((x % 8) - 4) + Math.abs((y % 10) - 5) === 3;
       else if (back === 'flame') on = y > h - 10 - Math.abs(((x * 3) % 10) - 5) * 2;
       else on = (x + y) % 6 === 0 || (x - y + 60) % 6 === 0;
@@ -281,6 +299,41 @@ export function drawDig(ctx: CanvasRenderingContext2D, kind: LDKind, value: numb
   centered(ctx, icon, iconColor, icon[0].length > 7 || icon.length > 7 ? 2 : 3, 29);
   shadowText(ctx, String(value), 5, 4, 2, 'left');
   if (kind === 'crystal') shadowText(ctx, 'X2', CW - 5, 5, 1, 'right');
+  shadowText(ctx, cardLabel(kind.toUpperCase()), CW / 2, CH - 11, 1);
+}
+
+/* -------------------------------------------------------- night thief */
+export const NT_HEX: Record<NTColor, string> = { red: '#d26a5c', blue: '#4f86b8', green: '#6f9a58', yellow: '#d9b34a' };
+const NT_ROLE_STYLE: Record<string, { color: string; icon: keyof typeof ICONS; label: string }> = {
+  villager: { color: '#6f9a58', icon: 'house', label: 'VILLAGER' },
+  thief: { color: '#4d433d', icon: 'mask', label: 'THIEF' },
+  accomplice: { color: '#6a4a6a', icon: 'hand', label: 'ACCOMP.' },
+  watchman: { color: '#4f86b8', icon: 'eye', label: 'WATCHMAN' },
+  smoke: { color: '#7a7f8f', icon: 'smoke', label: 'SMOKE' },
+  disguise: { color: '#8a6aa0', icon: 'mask', label: 'DISGUISE' },
+};
+
+/** an item card (kind + color) or a role / ability card */
+export function drawNight(ctx: CanvasRenderingContext2D, kind: string, color?: NTColor | null) {
+  frame(ctx);
+  const role = NT_ROLE_STYLE[kind];
+  if (role) {
+    panel(ctx, role.color);
+    ctx.fillStyle = CREAM;
+    ctx.fillRect(7, 9, CW - 14, 30);
+    centered(ctx, ICONS[role.icon], role.color, 3, 24);
+    shadowText(ctx, cardLabel(role.label), CW / 2, CH - 12, 1);
+    return;
+  }
+  const col = NT_HEX[color ?? 'red'];
+  const attrs = NT_KIND_ATTRS[kind as NTKind];
+  panel(ctx, col);
+  ctx.fillStyle = CREAM;
+  ctx.fillRect(6, 13, CW - 12, 28);
+  const icon = ICONS[kind];
+  centered(ctx, icon, kind === 'lantern' ? '#8a6a4a' : col, icon[0].length > 7 || icon.length > 7 ? 2 : 3, 27);
+  shadowText(ctx, cardLabel(attrs.material.toUpperCase()), 5, 5, 1, 'left');
+  shadowText(ctx, cardLabel(attrs.size === 'small' ? 'SM' : 'LG'), CW - 5, 5, 1, 'right');
   shadowText(ctx, cardLabel(kind.toUpperCase()), CW / 2, CH - 11, 1);
 }
 

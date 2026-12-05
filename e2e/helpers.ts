@@ -15,8 +15,12 @@ export async function register(page: Page, name = uniqueName('p')) {
   return name;
 }
 
-export async function newPlayer(browser: Browser, viewport = { width: 1360, height: 860 }) {
-  const ctx = await browser.newContext({ viewport });
+export async function newPlayer(
+  browser: Browser,
+  viewport = { width: 1360, height: 860 },
+  opts: { isMobile?: boolean; hasTouch?: boolean } = {},
+) {
+  const ctx = await browser.newContext({ viewport, ...opts });
   const page = await ctx.newPage();
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));

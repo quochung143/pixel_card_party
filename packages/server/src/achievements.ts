@@ -43,9 +43,15 @@ export const ACHIEVEMENTS: AchievementDef[] = [
     reward: { kind: 'cardBack', itemId: 'gems' },
   },
   {
+    key: 'win-night-thief',
+    name: 'Case Closed',
+    description: 'Win a game of Night Thief.',
+    reward: { kind: 'cardBack', itemId: 'moon' },
+  },
+  {
     key: 'collector',
     name: 'Party Animal',
-    description: 'Play all four games.',
+    description: 'Play all five games.',
     reward: { kind: 'cardBack', itemId: 'leaf' },
   },
   {

@@ -62,6 +62,44 @@ export const CANVAS_EXACT: Record<string, string> = {
   'MIRROR!': 'GƯƠNG!',
   'SAFE!': 'AN TOÀN!',
   'STRUCK GOLD!': 'TRÚNG MÁNH!',
+  // Night Thief
+  DAWN: 'BÌNH MINH',
+  COLOR: 'MÀU',
+  MATERIAL: 'CHẤT LIỆU',
+  SIZE: 'KÍCH CỠ',
+  RED: 'ĐỎ',
+  BLUE: 'XANH DƯƠNG',
+  GREEN: 'XANH LÁ',
+  YELLOW: 'VÀNG',
+  METAL: 'KIM LOẠI',
+  CLOTH: 'VẢI',
+  WOOD: 'GỖ',
+  SMALL: 'NHỎ',
+  BIG: 'LỚN',
+  READY: 'XONG',
+  PARTNER: 'ĐỒNG BỌN',
+  VILLAGER: 'DÂN LÀNG',
+  THIEF: 'KẺ TRỘM',
+  ACCOMPLICE: 'ĐỒNG BỌN',
+  WATCHMAN: 'GÁC ĐÊM',
+  ARRESTED: 'bị bắt',
+  'LAST NIGHT: NO ARREST': 'ĐÊM QUA: KHÔNG AI BỊ BẮT',
+  'THE VILLAGE WINS!': 'DÂN LÀNG THẮNG!',
+  'THE THIEVES WIN!': 'PHE TRỘM THẮNG!',
+  'CLUE!': 'MANH MỐI!',
+  'SMOKE BOMB!': 'BOM KHÓI!',
+  'DISGUISE!': 'GIẢ DẠNG!',
+  'GOTCHA!': 'TÓM ĐƯỢC!',
+  'INNOCENT!': 'VÔ TỘI!',
+  'CASE CLOSED!': 'PHÁ ÁN!',
+  'THEY GOT AWAY!': 'CHÚNG TRỐN RỒI!',
+};
+
+const NT_PHASE: Record<string, string> = {
+  'THE THIEF IS CHOOSING': 'KẺ TRỘM ĐANG CHỌN',
+  'A CLUE IS COMING': 'MANH MỐI SẮP LỘ',
+  INVESTIGATE: 'ĐIỀU TRA',
+  'VOTE TO ARREST': 'BỎ PHIẾU BẮT',
 };
 
 const FUSE_LEVEL: Record<string, string> = { CALM: 'ÊM', WARM: 'ẤM', HOT: 'NÓNG', CRITICAL: 'NGUY KỊCH' };
@@ -90,6 +128,10 @@ const CANVAS_PATTERNS: Rule[] = [
   r('CAVE-IN (\\d+)%', (m) => `SẬP HẦM ${m[1]}%`),
   r('CAVE-IN (\\d+)% - ROPE X(\\d+)', (m) => `SẬP HẦM ${m[1]}% - DÂY X${m[2]}`),
   r('\\+(\\d+) LUCK', (m) => `+${m[1]} MAY MẮN`),
+  r('(\\d+) ITEMS', (m) => `${m[1]} MÓN ĐỒ`),
+  r('NIGHT (\\d+)', (m) => `ĐÊM ${m[1]}`),
+  r('NIGHT (\\d+)/(\\d+) - (.+)', (m) => `ĐÊM ${m[1]}/${m[2]} - ${NT_PHASE[m[3].toUpperCase()] ?? m[3]}`),
+  r('LAST NIGHT: (.+) ARRESTED', (m) => `ĐÊM QUA: ${m[1] === 'YOU' ? 'BẠN' : m[1]} BỊ BẮT`),
 ];
 
 /** returns the Vietnamese label, or null if there is no rule for it */

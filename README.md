@@ -1,6 +1,6 @@
 # PIXEL PARTY
 
-An online multiplayer card game collection with a cozy pixel-art look. Four games share one platform: accounts, friends, lobbies, private rooms, chat, reconnects, match history, statistics and achievements.
+An online multiplayer card game collection with a cozy pixel-art look. Five games share one platform: accounts, friends, lobbies, private rooms, chat, reconnects, match history, statistics and achievements.
 
 | Game         | Players | Inspired by                                    |
 | ------------ | ------- | ---------------------------------------------- |
@@ -8,10 +8,13 @@ An online multiplayer card game collection with a cozy pixel-art look. Four game
 | Fuse Frenzy  | 2–5     | bomb-drawing survival games, plus a Fuse Meter |
 | Mask & Bluff | 3–6     | original bluffing game                         |
 | Lucky Dig    | 2–5     | original push-your-luck game                   |
+| Night Thief  | 4–8     | original social deduction game                 |
 
 All names, card designs, artwork and sounds are original and drawn procedurally in code.
 
 Each game has two optional **expansion packs** with extra cards; the host switches them on in the table rules when creating a room. The **Card library** (`/library`) shows every card of every game, base set and expansions; hover over (or focus) a card to read what it does. The same hover tooltip works on cards at the game table.
+
+The table also works on phones held sideways: in landscape the top bar hides, chat / game log / players share one tabbed side panel, and a **Full screen** button (touch devices) locks the screen to landscape. In portrait the room shows a hint to turn the phone.
 
 The interface is available in **English** and **Tiếng Việt** (button in the top bar, or Settings → Language).
 

@@ -229,6 +229,54 @@ export const GAME_CATALOG: Record<GameId, GameMeta> = {
       { key: 'expCharms', label: 'Expansion: Lucky Charms', type: 'boolean', default: false },
     ],
   },
+  'night-thief': {
+    id: 'night-thief',
+    name: 'Night Thief',
+    tagline: 'Someone at this table is lying. Find them before dawn.',
+    description:
+      'An original social deduction game. A thief hides among the villagers and used one of their own items for the crime. Follow the clues, investigate each other, argue in the chat and vote to arrest the culprit before the third night ends.',
+    minPlayers: 4,
+    maxPlayers: 8,
+    minutes: '10-20',
+    accent: '#7fb2d9',
+    rules: [
+      {
+        title: 'Roles and items',
+        body: 'Everyone gets a secret role: one Thief (plus an Accomplice with 7-8 players; the two know each other), everyone else is a Villager. Every player also shows three items. Each item has a color (red, blue, green, yellow), a material (metal, cloth, wood) and a size (small, big).',
+      },
+      {
+        title: 'The crime',
+        body: 'Before the first night the Thief secretly picks one of their own three items: the stolen item. The village wins by arresting every thief; the thieves win if they are still free after three nights, or once they are as many as the villagers left.',
+      },
+      {
+        title: 'Clues',
+        body: 'On nights 1 and 2 the Thief is offered two kinds of clue (color, material or size) and must reveal one of them, truthfully, about the stolen item. The third night has no clue.',
+      },
+      {
+        title: 'Investigate',
+        body: 'Every night each player secretly investigates another player and learns one of their items that is NOT the stolen one. Only you see the result: share it in the chat, or keep it quiet. The thieves investigate too, and can lie about what they found.',
+      },
+      {
+        title: 'Vote',
+        body: 'Then everyone votes to arrest a player, or votes for nobody. A player with more than half of the votes is arrested and their role is revealed; arrested players are out. Talk it over in the chat before the vote timer runs out.',
+      },
+      {
+        title: 'Expansions',
+        body: "Night Watch adds the Watchman, a villager who can once per game learn whether a player is a thief. Dirty Tricks gives the Thief a Smoke Bomb (cancel one night's clue) and a Disguise (once, switch the stolen item to another of their items that still matches every clue: earlier findings may become wrong).",
+      },
+    ],
+    tutorial: [
+      { title: 'Your role', body: 'Your role card sits next to your items at the bottom. Keep it secret!' },
+      { title: 'Clues', body: 'Clues about the stolen item appear in the middle of the table. Find the items that match them.' },
+      { title: 'Investigate and vote', body: 'Click a player to investigate them, then talk in the chat and vote to arrest the thief.' },
+    ],
+    settings: [
+      { key: 'nightSeconds', label: 'Investigation timer (s)', type: 'number', default: 45, min: 20, max: 120, step: 5 },
+      { key: 'voteSeconds', label: 'Discussion and vote timer (s)', type: 'number', default: 90, min: 30, max: 300, step: 10 },
+      { key: 'expWatch', label: 'Expansion: Night Watch', type: 'boolean', default: false },
+      { key: 'expTricks', label: 'Expansion: Dirty Tricks', type: 'boolean', default: false },
+    ],
+  },
 };
 
 export function defaultSettings(gameId: GameId): Record<string, SettingValue> {

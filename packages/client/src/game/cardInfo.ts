@@ -2,7 +2,18 @@
  * Name and rules text for any card, translated, from the shared card library.
  * Used by the card library page, in-game hover tooltips and accessible button labels.
  */
-import { CARD_LIBRARY, CC_COLOR_NAMES, EXPANSIONS, type CCCard, type FFKind, type GameId, type LDKind, type MBMask } from '@pixel/shared';
+import {
+  CARD_LIBRARY,
+  CC_COLOR_NAMES,
+  EXPANSIONS,
+  type CCCard,
+  type FFKind,
+  type GameId,
+  type LDKind,
+  type MBMask,
+  type NTColor,
+  NT_COLOR_NAMES,
+} from '@pixel/shared';
 import { t } from '../i18n';
 
 export interface CardInfo {
@@ -38,12 +49,22 @@ export function ldInfo(kind: LDKind): CardInfo {
   return lookup('lucky-dig', kind) ?? { name: kind, text: '', pack: null };
 }
 
+/** a Night Thief item (with its color) or role / ability card */
+export function ntInfo(kind: string, color?: NTColor | null): CardInfo {
+  const base = lookup('night-thief', kind) ?? { name: kind, text: '', pack: null };
+  return color ? { ...base, name: t('{color} {kind}', { color: t(NT_COLOR_NAMES[color]), kind: base.name }) } : base;
+}
+
 /** hover text for a card id in the current game snapshot (hand, discard, peek...) */
 export function describeCardFor(gameId: GameId, card: unknown): CardInfo | null {
   if (!card || typeof card !== 'object') return null;
   if (gameId === 'color-clash' && 'kind' in card) return ccInfo(card as CCCard);
   if (gameId === 'fuse-frenzy' && 'kind' in card) return ffInfo((card as { kind: FFKind }).kind);
   if (gameId === 'mask-and-bluff' && 'mask' in card) return mbInfo((card as { mask: MBMask }).mask);
+  if (gameId === 'night-thief' && 'kind' in card) {
+    const c = card as { kind: string; color?: NTColor };
+    return ntInfo(c.kind, c.color);
+  }
   if (gameId === 'lucky-dig' && 'kind' in card) {
     const c = card as { kind: LDKind; value: number };
     const i = ldInfo(c.kind);

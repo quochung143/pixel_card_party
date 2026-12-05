@@ -56,6 +56,8 @@ interface MatchRuntime {
   startedAt: number;
   timer: NodeJS.Timeout | null;
   deadline: number | null;
+  /** key of the scheduled timer (see TimerSpec.key) */
+  timerKey: string | null;
   /** recently executed action ids per user (duplicate protection) */
   seen: Map<string, string[]>;
   participants: string[];
@@ -459,6 +461,7 @@ export class RoomManager {
       startedAt: Date.now(),
       timer: null,
       deadline: null,
+      timerKey: null,
       seen: new Map(),
       participants: players.map((p) => p.id),
       names: Object.fromEntries(players.map((p) => [p.id, p.name])),
@@ -527,12 +530,18 @@ export class RoomManager {
     const m = room.match!;
     if (m.timer) clearTimeout(m.timer);
     m.timer = null;
+    const prevDeadline = m.deadline;
+    const prevKey = m.timerKey;
     m.deadline = null;
+    m.timerKey = null;
     const spec = m.module.getTimer(m.state);
     if (!spec) return;
-    const delay = Math.max(50, spec.delayMs * (this.opts.turnTimeScale ?? 1));
+    // same phase (simultaneous actions): keep the clock running instead of restarting it
+    const keep = !!spec.key && spec.key === prevKey && prevDeadline !== null;
+    const delay = keep ? Math.max(50, prevDeadline - Date.now()) : Math.max(50, spec.delayMs * (this.opts.turnTimeScale ?? 1));
     const version = m.version;
-    m.deadline = Date.now() + delay;
+    m.deadline = keep ? prevDeadline : Date.now() + delay;
+    m.timerKey = spec.key ?? null;
     m.timer = setTimeout(() => {
       m.timer = null;
       if (room.match !== m || m.version !== version || room.status !== 'PLAYING') return;

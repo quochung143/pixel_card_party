@@ -1,4 +1,5 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { GAME_CATALOG } from '@pixel/shared';
 import { io as connect, type Socket } from 'socket.io-client';
 import type {
   AckResult,
@@ -392,8 +393,9 @@ describe('online match', () => {
   });
 
   it('every game module can start a match online', async () => {
-    for (const gameId of ['fuse-frenzy', 'mask-and-bluff', 'lucky-dig'] as const) {
-      const users = await Promise.all([register(), register(), register()]);
+    for (const gameId of ['fuse-frenzy', 'mask-and-bluff', 'lucky-dig', 'night-thief'] as const) {
+      const n = Math.max(3, GAME_CATALOG[gameId].minPlayers);
+      const users = await Promise.all(Array.from({ length: n }, () => register()));
       const socks = await Promise.all(users.map((u) => client(u.token)));
       const { room } = await emitOk<JoinedRoomPayload>(socks[0], 'room:create', { gameId, isPrivate: true });
       for (const s of socks.slice(1)) await emitOk(s, 'room:join', { code: room.code });

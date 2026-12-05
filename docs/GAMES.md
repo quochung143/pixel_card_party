@@ -70,20 +70,39 @@ A push-your-luck game. 42 cards in 7 kinds, 6 of each: Gold (worth 3–8) and La
 | Timeout            | Empty cart: dig. Otherwise: bank.                                                                                                                                   |
 | Ranking            | By score; equal scores share a place. Players who left rank last.                                                                                                   |
 
+## Night Thief (4–8) — original
+
+A social deduction game. Every player holds three items, each a mix of **color** (red, blue, green, yellow), **material** (metal, cloth, wood) and **size** (small, big). One player is secretly the **Thief** (from 7 players also an **Accomplice** who knows the Thief); everyone else is a villager. At the start the Thief picks one of their own items as the stolen item.
+
+- Each of the 3 nights: on nights 1 and 2 the Thief must reveal one attribute of the stolen item (chosen from two offered), so the item gets narrower. Then every living player **investigates** another player and is privately shown one of their items that is _not_ the stolen one (or nothing, if all have been shown).
+- Then everyone votes. A strict majority of living players arrests one player, whose role is revealed.
+- The village wins when every thief is arrested. The thieves win when they equal the rest, or when night 3 ends without the Thief caught.
+
+| Question     | Decision                                                                                                                       |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| Items        | Each item kind has a fixed material and size (key = metal/small, crate = wood/big…); all 24 combinations are unique in a game. |
+| Simultaneous | Investigate and vote phases are simultaneous; the shared timer keeps its deadline while players act.                           |
+| Investigate  | The shown item is chosen at random among the target's items you have not seen and that are not the stolen one.                 |
+| Timeout      | Choose: a random item. Clue: a random offered attribute. Investigate: skipped. Vote: abstain.                                  |
+| Leaving      | A player who leaves is out, like an arrested player; if no thief is left the village wins.                                     |
+| Ranking      | The winning side shares first place; the others share second.                                                                  |
+
 ## Expansion packs
 
-Every game has two optional packs, switched on by boolean room settings (`expStorm`, `expSwap`, `expKeg`, `expToolbox`, `expMasquerade`, `expShop`, `expDeep`, `expCharms`). All packs are original designs. Pack data and the rules text of every card live in [`packages/shared/src/library.ts`](../packages/shared/src/library.ts), which drives the engines, the Card library page and the hover tooltips.
+Every game has two optional packs, switched on by boolean room settings (`expStorm`, `expSwap`, `expKeg`, `expToolbox`, `expMasquerade`, `expShop`, `expDeep`, `expCharms`, `expWatch`, `expTricks`). All packs are original designs. Pack data and the rules text of every card live in [`packages/shared/src/library.ts`](../packages/shared/src/library.ts), which drives the engines, the Card library page and the hover tooltips.
 
-| Game         | Pack         | Cards                                                                                                                                        |
-| ------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Color Clash  | Storm Pack   | **Echo** (2 per color): take another turn. **Burst** (1 per color): every other player draws 1.                                              |
-| Color Clash  | Swap Party   | **Prism Swap** (2): wild, swap hands with a chosen player. **Prism Spin** (2): wild, every hand moves one seat in turn order.                |
-| Fuse Frenzy  | Powder Keg   | **Aimed Potato** (3): a Hot Potato aimed at any living player. **Swap Ends** (3): swap the top and bottom cards of the deck.                 |
-| Fuse Frenzy  | Toolbox      | **Pickpocket** (3): steal a random card from a chosen player. **Scanner** (3): secretly learn how many bombs are in the top 5.               |
-| Mask & Bluff | Masquerade   | **Cat** theme (9 cards, a fifth stage theme). **Mime** (2): wild; when revealed by a challenge its owner heals one Crack.                    |
-| Mask & Bluff | Mask Shop    | **Crown** (2): wild; a wrong challenge against it costs 2 Cracks. **Veil** (3): never honest, but its challenger cracks too.                 |
-| Lucky Dig    | Deep Vein    | **Quake** (5): every other player loses their most valuable vault card. **Mirror** (5): copies the effect of the card before it in the cart. |
-| Lucky Dig    | Lucky Charms | **Clover** (5): when banked, +1 bonus point per card in the cart. **Totem** (5): goes straight into your vault, safe.                        |
+| Game         | Pack         | Cards                                                                                                                                          |
+| ------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Color Clash  | Storm Pack   | **Echo** (2 per color): take another turn. **Burst** (1 per color): every other player draws 1.                                                |
+| Color Clash  | Swap Party   | **Prism Swap** (2): wild, swap hands with a chosen player. **Prism Spin** (2): wild, every hand moves one seat in turn order.                  |
+| Fuse Frenzy  | Powder Keg   | **Aimed Potato** (3): a Hot Potato aimed at any living player. **Swap Ends** (3): swap the top and bottom cards of the deck.                   |
+| Fuse Frenzy  | Toolbox      | **Pickpocket** (3): steal a random card from a chosen player. **Scanner** (3): secretly learn how many bombs are in the top 5.                 |
+| Mask & Bluff | Masquerade   | **Cat** theme (9 cards, a fifth stage theme). **Mime** (2): wild; when revealed by a challenge its owner heals one Crack.                      |
+| Mask & Bluff | Mask Shop    | **Crown** (2): wild; a wrong challenge against it costs 2 Cracks. **Veil** (3): never honest, but its challenger cracks too.                   |
+| Lucky Dig    | Deep Vein    | **Quake** (5): every other player loses their most valuable vault card. **Mirror** (5): copies the effect of the card before it in the cart.   |
+| Lucky Dig    | Lucky Charms | **Clover** (5): when banked, +1 bonus point per card in the cart. **Totem** (5): goes straight into your vault, safe.                          |
+| Night Thief  | Night Watch  | **Watchman**: a villager who, once per game, can watch a player instead of investigating and learn whether they are a thief.                   |
+| Night Thief  | Dirty Tricks | **Smoke Bomb** (once): the Thief cancels a night's clue. **Disguise** (once): switch the stolen item to another own item that fits every clue. |
 
 | Question                    | Decision                                                                                                       |
 | --------------------------- | -------------------------------------------------------------------------------------------------------------- |

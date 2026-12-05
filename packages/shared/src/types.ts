@@ -1,4 +1,4 @@
-export const GAME_IDS = ['color-clash', 'fuse-frenzy', 'mask-and-bluff', 'lucky-dig'] as const;
+export const GAME_IDS = ['color-clash', 'fuse-frenzy', 'mask-and-bluff', 'lucky-dig', 'night-thief'] as const;
 export type GameId = (typeof GAME_IDS)[number];
 
 export function isGameId(v: unknown): v is GameId {
@@ -13,7 +13,7 @@ export type AvatarSprite = (typeof AVATAR_SPRITES)[number];
 
 export const AVATAR_COLORS = ['#e8a87c', '#8fb573', '#7fb2d9', '#d98f8f', '#c9a2d6', '#e6c86e'] as const;
 
-export const CARD_BACKS = ['classic', 'checker', 'stars', 'leaf', 'flame', 'gems'] as const;
+export const CARD_BACKS = ['classic', 'checker', 'stars', 'leaf', 'flame', 'gems', 'moon'] as const;
 export type CardBack = (typeof CARD_BACKS)[number];
 
 export interface AvatarSpec {

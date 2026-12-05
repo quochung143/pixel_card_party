@@ -110,3 +110,44 @@ test('Lucky Dig: two players dig and bank until the mine is empty', async ({ bro
   await expect(a.page.getByTestId('game-log')).toContainText('The mine is empty');
   expect([...a.errors, ...b.errors]).toEqual([]);
 });
+
+test('Night Thief: a night of clues, investigations and a vote, with one player on a phone held sideways', async ({ browser }) => {
+  const players = [
+    await newPlayer(browser),
+    await newPlayer(browser),
+    await newPlayer(browser),
+    await newPlayer(browser, { width: 844, height: 390 }, { isMobile: true, hasTouch: true }),
+  ];
+  const pages = players.map((p) => p.page);
+  const phone = pages[3];
+  await startMatch('night-thief', pages[0], pages.slice(1));
+
+  // phone held sideways: no top bar, the table fills the screen, the side panel is tabbed
+  await expect(phone.locator('.topbar')).toBeHidden();
+  await expect(phone.getByRole('tab', { name: 'Chat' })).toBeVisible();
+  const stage = await phone.locator('.game-stage').boundingBox();
+  expect(stage!.height).toBeGreaterThan(200);
+  expect(await phone.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
+  await phone.getByRole('tab', { name: 'Game log' }).click();
+  await expect(phone.getByTestId('game-log')).toBeVisible();
+
+  const thief = await whoseTurn(pages, /Choose the stolen item!/);
+  await click(thief, /^Steal with the /);
+  await expect((await whoseTurn(pages, /Pick a clue!/)) === thief).toBe(true);
+  await click(thief, /^Reveal its /);
+  await expect(pages[0].getByTestId('game-log')).toContainText('Clue: the stolen item is');
+
+  for (const p of pages) {
+    await expect(p.getByRole('button', { name: /^Investigate / }).first()).toBeVisible();
+    await p
+      .getByRole('button', { name: /^Investigate / })
+      .first()
+      .click();
+  }
+  for (const p of pages) await expect(p.getByText(/Your findings: .*(is clean|nothing new)/)).toBeVisible();
+  await expect(pages[0].getByTestId('game-log')).toContainText('Time to vote');
+  for (const p of pages) await p.getByRole('button', { name: 'Nobody', exact: true }).click();
+  await expect(pages[0].getByTestId('game-log')).toContainText('nobody is arrested');
+  await expect(pages[0].getByTestId('game-log')).toContainText('Night 2 falls');
+  expect(players.flatMap((p) => p.errors)).toEqual([]);
+});

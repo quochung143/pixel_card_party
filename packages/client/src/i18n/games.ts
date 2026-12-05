@@ -162,6 +162,42 @@ const VI_GAMES: Record<GameId, GameText> = {
       { title: 'Cất kho', body: 'Bấm CẤT KHO để giữ mọi lá trên xe. Bàn chơi hiện khả năng sập hầm nếu bạn đào tiếp.' },
     ],
   },
+  'night-thief': {
+    tagline: 'Có kẻ đang nói dối ở bàn này. Tìm ra hắn trước bình minh.',
+    description:
+      'Trò chơi suy luận ẩn vai nguyên bản. Một kẻ trộm trà trộn giữa dân làng và đã dùng một món đồ của chính mình để gây án. Lần theo manh mối, điều tra lẫn nhau, tranh luận trong khung chat và bỏ phiếu bắt thủ phạm trước khi đêm thứ ba kết thúc.',
+    rules: [
+      {
+        title: 'Vai trò và đồ vật',
+        body: 'Mỗi người nhận một vai bí mật: một Kẻ Trộm (thêm một Đồng Bọn khi có 7-8 người; hai kẻ này biết nhau), những người còn lại là Dân Làng. Mỗi người cũng có ba món đồ lật ngửa. Mỗi món có một màu (đỏ, xanh dương, xanh lá, vàng), một chất liệu (kim loại, vải, gỗ) và một kích cỡ (nhỏ, lớn).',
+      },
+      {
+        title: 'Vụ trộm',
+        body: 'Trước đêm đầu tiên, Kẻ Trộm bí mật chọn một trong ba món đồ của mình làm tang vật. Dân làng thắng khi bắt được mọi kẻ trộm; phe trộm thắng nếu vẫn còn tự do sau ba đêm, hoặc khi số kẻ trộm bằng số dân làng còn lại.',
+      },
+      {
+        title: 'Manh mối',
+        body: 'Ở đêm 1 và đêm 2, Kẻ Trộm được đưa ra hai loại manh mối (màu, chất liệu hoặc kích cỡ) và phải công bố một loại, đúng sự thật, về tang vật. Đêm thứ ba không có manh mối.',
+      },
+      {
+        title: 'Điều tra',
+        body: 'Mỗi đêm, mỗi người bí mật điều tra một người khác và biết được một món đồ của họ KHÔNG phải tang vật. Chỉ mình bạn thấy kết quả: hãy chia sẻ trong khung chat hoặc giữ kín. Phe trộm cũng điều tra, và có thể nói dối về điều mình tìm thấy.',
+      },
+      {
+        title: 'Bỏ phiếu',
+        body: 'Sau đó mọi người bỏ phiếu bắt một người, hoặc không bắt ai. Ai nhận hơn một nửa số phiếu sẽ bị bắt và lộ vai trò; người bị bắt bị loại. Hãy bàn bạc trong khung chat trước khi hết giờ bỏ phiếu.',
+      },
+      {
+        title: 'Gói mở rộng',
+        body: 'Gói Canh Đêm thêm Người Gác Đêm: một dân làng, một lần mỗi ván, biết được một người có phải kẻ trộm hay không. Gói Mánh Khóe cho Kẻ Trộm một Bom Khói (hủy manh mối của một đêm) và một lần Giả Dạng (đổi tang vật sang một món đồ khác của mình vẫn khớp mọi manh mối: kết quả điều tra trước đó có thể thành sai).',
+      },
+    ],
+    tutorial: [
+      { title: 'Vai của bạn', body: 'Lá vai trò của bạn nằm cạnh các món đồ ở dưới cùng. Giữ bí mật nhé!' },
+      { title: 'Manh mối', body: 'Manh mối về tang vật hiện ở giữa bàn. Món đồ nào khớp với tất cả manh mối sẽ phát sáng.' },
+      { title: 'Điều tra và bỏ phiếu', body: 'Bấm vào một người để điều tra, rồi bàn bạc trong khung chat và bỏ phiếu bắt kẻ trộm.' },
+    ],
+  },
 };
 
 export function gameText(id: GameId): GameText {

@@ -67,7 +67,9 @@ export class FuseFrenzyScene extends TableScene {
     const mw = Math.min(W * 0.26, 260);
     const mx = W / 2 - mw / 2;
     const my = H * 0.46 - this.cardH / 2 - 34;
-    const g = this.track(this.add.graphics().setDepth(30));
+    // phones: seats can crowd the middle, so keep the meter on top of them
+    const z = this.S === 1 ? 46 : 30;
+    const g = this.track(this.add.graphics().setDepth(z));
     const seg = mw / pub.meterMax;
     g.fillStyle(COLORS.ink, 1).fillRect(mx - 4, my - 4, mw + 8, 20);
     for (let i = 0; i < pub.meterMax; i++) {
@@ -81,16 +83,13 @@ export class FuseFrenzyScene extends TableScene {
       this.add
         .image(mx + Math.max(0, pub.meter) * seg, my + 6, flameKey)
         .setScale(3)
-        .setDepth(31),
+        .setDepth(z + 1),
     );
     if (this.motion && pub.meterLevel !== 'calm') this.tweens.add({ targets: flame, scaleY: 3.6, duration: 180, yoyo: true, repeat: -1 });
-    this.text(
-      W / 2,
-      my - 14,
-      `FUSE ${pub.meter}/${pub.meterMax} - ${pub.meterLevel.toUpperCase()}`,
-      8,
-      pub.meterLevel === 'hot' || pub.meterLevel === 'critical' ? '#e8a87c' : '#f6ecd9',
-    );
+    const fuseLabel = `FUSE ${pub.meter}/${pub.meterMax} - ${pub.meterLevel.toUpperCase()}`;
+    const fuseColor = pub.meterLevel === 'hot' || pub.meterLevel === 'critical' ? '#e8a87c' : '#f6ecd9';
+    if (this.S === 1) this.banner(W / 2, my - 16, fuseLabel, COLORS.charcoal, fuseColor, 8);
+    else this.text(W / 2, my - 14, fuseLabel, 8, fuseColor);
 
     // deck
     const dp = this.deckPos();

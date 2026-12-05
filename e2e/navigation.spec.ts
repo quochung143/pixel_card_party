@@ -6,7 +6,7 @@ test('public pages: landing, collection, details and tutorial', async ({ page })
   await expect(page.getByRole('heading', { name: 'PIXEL PARTY' })).toBeVisible();
   await page.getByRole('navigation').getByRole('link', { name: 'Games' }).click();
   await expect(page.getByRole('heading', { name: 'Game Collection' })).toBeVisible();
-  for (const name of ['Color Clash', 'Fuse Frenzy', 'Mask & Bluff', 'Lucky Dig']) {
+  for (const name of ['Color Clash', 'Fuse Frenzy', 'Mask & Bluff', 'Lucky Dig', 'Night Thief']) {
     await expect(page.getByRole('heading', { name })).toBeVisible();
   }
   await page.getByRole('heading', { name: 'Color Clash' }).click();
@@ -83,6 +83,7 @@ test('card library: every game has its cards, hovering a card shows what it does
     ['Fuse Frenzy', 'Scanner'],
     ['Mask & Bluff', 'Veil'],
     ['Lucky Dig', 'Totem'],
+    ['Night Thief', 'Watchman'],
   ]) {
     await page.getByRole('link', { name: game, exact: true }).click();
     await expect(page.locator('.lib-card', { hasText: card })).toBeVisible();

@@ -224,5 +224,12 @@ export const ICONS: Record<string, Sprite> = {
   mirror: ['.ccccc.', 'cwwwwbc', 'cwwwbbc', 'cwwbbbc', 'cwbbbbc', '.ccccc.', '...c...', '..ccc..'],
   clover: ['.cc.cc.', 'ccc.ccc', '.ccccc.', 'ccc.ccc', '.cc.cc.', '...c...', '....c..'],
   totem: ['.ccccc.', 'cwkckwc', 'ccccccc', '.ckkkc.', '.ccccc.', 'cwkckwc', 'ccccccc', '.ckkkc.'],
+  // Night Thief
+  key: ['.ccc...', 'c...c..', 'c...c..', '.ccc...', '..c....', '..cc...', '..c....', '..cc...'],
+  glove: ['.c.c.c.', '.c.c.c.', 'cc.c.c.', 'ccccccc', '.cccccc', '.ccccc.', '..cccc.', '..cccc.'],
+  flute: ['......c', '.....c.', '....w..', '...c...', '..w....', '.c.....', 'c......'],
+  crate: ['ccccccc', 'cwdddwc', 'cdwdwdc', 'cddwddc', 'cdwdwdc', 'cwdddwc', 'ccccccc'],
+  house: ['...c...', '..ccc..', '.ccccc.', 'ccccccc', '.cwcwc.', '.cwcwc.', '.ccccc.'],
+  smoke: ['..cc...', '.cccc.c', 'cccccc.', '.cccccc', 'cccccc.', '.cccc..', '..c....'],
   veil: ['ccccccccc', 'c.c.c.c.c', 'cc.c.c.cc', 'c.c.c.c.c', 'cc.c.c.cc', 'c.c.c.c.c', '.c.c.c.c.', '..c...c..'],
 };

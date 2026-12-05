@@ -24,6 +24,11 @@ export interface TimerSpec {
   /** player id, or SYSTEM */
   actor: string;
   action: unknown;
+  /**
+   * Phase key for simultaneous phases: while consecutive timers share a key the room keeps the
+   * original deadline instead of restarting the clock after every action.
+   */
+  key?: string;
 }
 
 export interface GameResultsRaw {

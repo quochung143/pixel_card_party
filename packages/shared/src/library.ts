@@ -7,6 +7,7 @@ import type { CCCard, CCColor } from './games/color-clash';
 import { FF_CARD_INFO, type FFKind } from './games/fuse-frenzy';
 import { MB_NAMES, type MBMask } from './games/mask-and-bluff';
 import { LD_INFO, type LDKind } from './games/lucky-dig';
+import { NT_KIND_ATTRS, NT_KIND_NAMES, type NTColor, type NTKind, type NTRole } from './games/night-thief';
 import type { GameId, SettingValue } from './types';
 
 export interface ExpansionPack {
@@ -21,7 +22,8 @@ export type CardFace =
   | { game: 'color-clash'; card: Pick<CCCard, 'color' | 'kind' | 'value'> }
   | { game: 'fuse-frenzy'; kind: FFKind }
   | { game: 'mask-and-bluff'; mask: MBMask }
-  | { game: 'lucky-dig'; kind: LDKind; value: number };
+  | { game: 'lucky-dig'; kind: LDKind; value: number }
+  | { game: 'night-thief'; kind: NTRole | NTKind | 'smoke' | 'disguise'; color?: NTColor };
 
 export interface LibraryCard {
   id: string;
@@ -91,6 +93,20 @@ export const EXPANSIONS: Record<GameId, ExpansionPack[]> = {
       description: 'Adds Clover and Totem: a bonus for big carts and treasure that is always safe.',
     },
   ],
+  'night-thief': [
+    {
+      id: 'watch',
+      settingKey: 'expWatch',
+      name: 'Night Watch',
+      description: 'Adds the Watchman, a villager who can find out the truth about one player.',
+    },
+    {
+      id: 'tricks',
+      settingKey: 'expTricks',
+      name: 'Dirty Tricks',
+      description: 'Gives the Thief a Smoke Bomb and a Disguise to throw the village off the trail.',
+    },
+  ],
 };
 
 /** true when the pack is switched on in the given room settings */
@@ -126,6 +142,24 @@ const ld = (kind: LDKind, pack: string, count: string, value: number): LibraryCa
   text: LD_INFO[kind].text,
   count,
   face: { game: 'lucky-dig', kind, value },
+});
+
+const ntRole = (kind: NTRole | 'smoke' | 'disguise', pack: string, name: string, count: string, text: string): LibraryCard => ({
+  id: kind,
+  pack,
+  name,
+  text,
+  count,
+  face: { game: 'night-thief', kind },
+});
+
+const ntItem = (kind: NTKind, color: NTColor): LibraryCard => ({
+  id: kind,
+  pack: 'base',
+  name: NT_KIND_NAMES[kind],
+  text: `An item. ${NT_KIND_ATTRS[kind].material === 'metal' ? 'Metal' : NT_KIND_ATTRS[kind].material === 'cloth' ? 'Cloth' : 'Wood'}, ${NT_KIND_ATTRS[kind].size}. Comes in red, blue, green and yellow.`,
+  count: 'x4 colors',
+  face: { game: 'night-thief', kind, color },
 });
 
 const mb = (mask: MBMask, pack: string, count: string, text: string): LibraryCard => ({
@@ -218,5 +252,37 @@ export const CARD_LIBRARY: Record<GameId, LibraryCard[]> = {
     ld('mirror', 'deep', 'x5 (1-5)', 3),
     ld('clover', 'charms', 'x5 (1-5)', 4),
     ld('totem', 'charms', 'x5 (1-5)', 1),
+  ],
+  'night-thief': [
+    ntRole('villager', 'base', 'Villager', 'x rest', 'Find the thief: follow the clues, investigate, and vote to arrest them.'),
+    ntRole(
+      'thief',
+      'base',
+      'Thief',
+      'x1',
+      'Picks the stolen item among their own and chooses which clue comes out each night. Stay free for three nights.',
+    ),
+    ntRole('accomplice', 'base', 'Accomplice', 'x1 (7-8 players)', 'Knows the Thief and wins with them. Their own items are innocent.'),
+    ntItem('key', 'yellow'),
+    ntItem('lantern', 'red'),
+    ntItem('glove', 'blue'),
+    ntItem('rope', 'green'),
+    ntItem('flute', 'yellow'),
+    ntItem('crate', 'red'),
+    ntRole(
+      'watchman',
+      'watch',
+      'Watchman',
+      'x1',
+      'A villager. Once per game, instead of investigating, learn whether a player is a thief.',
+    ),
+    ntRole('smoke', 'tricks', 'Smoke Bomb', 'once per game', "The Thief cancels one night's clue: nothing is revealed that night."),
+    ntRole(
+      'disguise',
+      'tricks',
+      'Disguise',
+      'once per game',
+      'The Thief switches the stolen item to another of their items that matches every clue so far. Earlier findings may now be wrong.',
+    ),
   ],
 };

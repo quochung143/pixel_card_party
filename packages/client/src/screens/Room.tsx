@@ -300,14 +300,41 @@ function TurnTimer({ deadline, offset, total }: { deadline: number | null; offse
     const t = setInterval(() => setNow(Date.now()), 250);
     return () => clearInterval(t);
   }, []);
+  const longest = useRef({ deadline, max: total });
   if (!deadline) return null;
   const left = Math.max(0, (deadline - (now + offset)) / 1000);
+  if (longest.current.deadline !== deadline) longest.current = { deadline, max: Math.max(total, left) };
   const tone = left < 5 ? 'danger' : left < 10 ? 'warn' : undefined;
   return (
-    <div style={{ width: 160 }}>
-      <PixelProgressBar value={left} max={Math.max(total, left)} tone={tone} label={`${Math.ceil(left)}s`} />
+    <div className="turn-timer">
+      <PixelProgressBar value={left} max={Math.max(longest.current.max, left)} tone={tone} label={`${Math.ceil(left)}s`} />
     </div>
   );
+}
+
+/* ------------------------------------------------------------ full screen */
+/** Full screen (and, where the browser allows, a landscape lock) for touch devices. */
+function useFullscreen() {
+  const [active, setActive] = useState(() => !!document.fullscreenElement);
+  useEffect(() => {
+    const on = () => setActive(!!document.fullscreenElement);
+    document.addEventListener('fullscreenchange', on);
+    return () => document.removeEventListener('fullscreenchange', on);
+  }, []);
+  const available = !!document.fullscreenEnabled && window.matchMedia('(pointer: coarse)').matches;
+  const toggle = useCallback(async () => {
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else {
+        await document.documentElement.requestFullscreen({ navigationUI: 'hide' });
+        const orientation = screen.orientation as ScreenOrientation & { lock?: (o: string) => Promise<void> };
+        await orientation.lock?.('landscape').catch(() => {});
+      }
+    } catch {
+      /* not allowed here (e.g. iPhone Safari): nothing to do */
+    }
+  }, []);
+  return { available, active, toggle };
 }
 
 /* -------------------------------------------------------------- game view */
@@ -395,6 +422,15 @@ function GameView() {
   const ctxRef = useRef(ctx);
   ctxRef.current = ctx;
   const hoverInfo = hover ? describeCardFor(room.gameId, hover.card) : null;
+  const stageRef = useRef<HTMLDivElement>(null);
+  const [sideTab, setSideTab] = useState<'chat' | 'log' | 'players'>('chat');
+  const fullscreen = useFullscreen();
+
+  // phones: the game view takes the whole screen (CSS hides the top bar while this class is set)
+  useEffect(() => {
+    document.body.classList.add('in-game');
+    return () => document.body.classList.remove('in-game');
+  }, []);
 
   if (!client) return <ErrorState message={t('This game cannot be displayed.')} />;
   const turnSeconds = Number(room.settings.turnSeconds ?? 30);
@@ -411,11 +447,17 @@ function GameView() {
             {client.status(ctx)}
           </strong>
           <TurnTimer deadline={snap.deadline} offset={offset} total={snap.activePlayerIds.length ? turnSeconds : 6} />
+          {fullscreen.available && (
+            <PixelButton size="sm" variant="cream" onClick={fullscreen.toggle} aria-pressed={fullscreen.active}>
+              {fullscreen.active ? t('Exit full screen') : t('Full screen')}
+            </PixelButton>
+          )}
           <PixelButton size="sm" variant="red" onClick={() => (results ? void leave().then(() => nav('/lobby')) : setConfirmLeave(true))}>
             {t('Leave')}
           </PixelButton>
         </div>
-        <div className="game-stage">
+        <p className="rotate-hint small">{t('Tip: turn your phone sideways for a bigger table.')}</p>
+        <div className="game-stage" ref={stageRef}>
           <PhaserStage SceneClass={client.Scene} bridge={bridge} />
           {hover && hoverInfo && (
             <CardTip
@@ -425,7 +467,9 @@ function GameView() {
                 left: hover.x,
                 top: hover.y,
                 // keep the box on the stage: flip left / up near the right and bottom edges
-                transform: `translate(${hover.x > 420 ? 'calc(-100% - 14px)' : '14px'}, ${hover.y > 260 ? 'calc(-100% - 10px)' : '10px'})`,
+                transform: `translate(${hover.x > (stageRef.current?.clientWidth ?? 840) / 2 ? 'calc(-100% - 14px)' : '14px'}, ${
+                  hover.y > (stageRef.current?.clientHeight ?? 520) / 2 ? 'calc(-100% - 10px)' : '10px'
+                })`,
                 pointerEvents: 'none',
                 zIndex: 5,
               }}
@@ -446,7 +490,27 @@ function GameView() {
         </div>
       </div>
       <aside className="game-side">
-        <PixelPanel dark title={t('Players')}>
+        <div className="side-tabs" role="tablist" aria-label={t('Side panel')}>
+          {(
+            [
+              ['chat', t('Chat')],
+              ['log', t('Game log')],
+              ['players', t('Players')],
+            ] as const
+          ).map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              role="tab"
+              aria-selected={sideTab === id}
+              className={`px-btn sm ${sideTab === id ? 'green' : 'dark'}`}
+              onClick={() => setSideTab(id)}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+        <PixelPanel dark title={t('Players')} className="side-pane" data-active={sideTab === 'players'}>
           <ul className="px-list">
             {room.players.map((p) => (
               <li key={p.userId} style={{ padding: '6px 2px' }}>
@@ -461,14 +525,26 @@ function GameView() {
             ))}
           </ul>
         </PixelPanel>
-        <PixelPanel dark title={t('Game log')} style={{ display: 'flex', flexDirection: 'column' }}>
+        <PixelPanel
+          dark
+          title={t('Game log')}
+          className="side-pane"
+          data-active={sideTab === 'log'}
+          style={{ display: 'flex', flexDirection: 'column' }}
+        >
           <div className="log-box" ref={logRef} aria-live="polite" aria-label={t('Game log')} data-testid="game-log">
             {snap.log.map((l) => (
               <p key={l.id}>{tx(l.text)}</p>
             ))}
           </div>
         </PixelPanel>
-        <PixelPanel dark title={t('Chat')} style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
+        <PixelPanel
+          dark
+          title={t('Chat')}
+          className="side-pane"
+          data-active={sideTab === 'chat'}
+          style={{ flex: 1, display: 'flex', flexDirection: 'column' }}
+        >
           <Chat dark />
         </PixelPanel>
       </aside>

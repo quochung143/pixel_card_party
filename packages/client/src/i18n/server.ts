@@ -71,6 +71,26 @@ export const LD_NAME = words({
   totem: 'Bùa Hộ Mệnh',
 });
 
+export const NT_ROLE = words({ villager: 'Dân Làng', thief: 'Kẻ Trộm', accomplice: 'Đồng Bọn', watchman: 'Người Gác Đêm' });
+/** colors, materials, sizes and item kinds of Night Thief */
+export const NT_WORD = words({
+  red: 'Đỏ',
+  blue: 'Xanh Dương',
+  green: 'Xanh Lá',
+  yellow: 'Vàng',
+  metal: 'Kim Loại',
+  cloth: 'Vải',
+  wood: 'Gỗ',
+  small: 'Nhỏ',
+  big: 'Lớn',
+  key: 'Chìa Khóa',
+  lantern: 'Đèn Mỏ',
+  glove: 'Găng Tay',
+  rope: 'Dây Thừng',
+  flute: 'Sáo',
+  crate: 'Thùng Gỗ',
+});
+
 /** "Gold 5" */
 export function ldCard(s: string) {
   return s.replace(/^(\w+)/, (k) => LD_NAME(k));
@@ -197,4 +217,24 @@ export const SERVER_PATTERNS: Rule[] = [
   r(`${N} struck it rich with (\\d+) points?`, (m) => `${m[1]} phát tài với ${m[2]} điểm`),
   r(`(.+) tie with (\\d+) points?`, (m) => `${m[1]} hòa nhau với ${m[2]} điểm`),
   r(`(\\d+) points?`, (m) => `${m[1]} điểm`),
+
+  /* ---- Night Thief */
+  r(`Night (\\d+) falls`, (m) => `Đêm ${m[1]} buông xuống`),
+  r(`The thief has struck!`, () => 'Kẻ trộm đã ra tay!'),
+  r(`Clue: the stolen item is (\\w+)`, (m) => `Manh mối: tang vật là món ${NT_WORD(m[1]).toLowerCase()}`),
+  r(`A Smoke Bomb! No clue tonight`, () => 'Bom Khói! Đêm nay không có manh mối'),
+  r(`The thief used a Disguise: earlier findings may be wrong!`, () => 'Kẻ trộm đã Giả Dạng: kết quả điều tra trước đó có thể sai!'),
+  r(`The village wakes up\\. Time to vote`, () => 'Dân làng thức dậy. Đến giờ bỏ phiếu'),
+  r(`${N} is arrested\\.\\.\\. and was (?:a|the) (\\w+)!`, (m) => `${m[1]} bị bắt... và là ${NT_ROLE(m[2])}!`),
+  r(`No majority: nobody is arrested`, () => 'Không đủ đa số: không ai bị bắt'),
+  r(`The village caught every thief!`, () => 'Dân làng đã bắt được mọi kẻ trộm!'),
+  r(`The thieves got away!`, () => 'Phe trộm đã trốn thoát!'),
+  r(`The stolen item was ${N}'s (\\w+) (\\w+)`, (m) => `Tang vật là ${NT_WORD(m[3])} ${NT_WORD(m[2]).toLowerCase()} của ${m[1]}`),
+  r(`${N} was (?:a|the) (\\w+)`, (m) => `${m[1]} là ${NT_ROLE(m[2])}`),
+  r(`The village caught the thief`, () => 'Dân làng đã bắt được kẻ trộm'),
+  r(`The thief got away`, () => 'Kẻ trộm đã trốn thoát'),
+  r(
+    `(Villager|Thief|Accomplice|Watchman)( \\((arrested|left)\\))?`,
+    (m) => `${NT_ROLE(m[1])}${m[3] ? (m[3] === 'left' ? ' (đã rời)' : ' (bị bắt)') : ''}`,
+  ),
 ];

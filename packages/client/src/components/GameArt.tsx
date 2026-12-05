@@ -35,6 +35,14 @@ const ART: Record<GameId, { bg: string; cards: { color: string; icon?: keyof typ
       { color: '#6a7480', icon: 'pickaxe' },
     ],
   },
+  'night-thief': {
+    bg: '#232a40',
+    cards: [
+      { color: '#d9b34a', icon: 'key' },
+      { color: '#4d433d', icon: 'mask' },
+      { color: '#4f86b8', icon: 'eye' },
+    ],
+  },
 };
 
 export function GameArt({ gameId, height = 120, scale = 1 }: { gameId: GameId; height?: number; scale?: number }) {

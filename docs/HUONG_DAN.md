@@ -84,15 +84,15 @@ Số người chơi cần có:
 
 Luật chi tiết của từng trò nằm trong mục **Trò chơi** → **Luật** ngay trong game.
 
-**Gói mở rộng:** Color Clash, Fuse Frenzy và Lucky Dig có 3 gói mở rộng, các trò còn lại có 2 gói, mỗi gói thêm lá bài mới. Khi tạo phòng, chủ phòng bật chúng trong phần luật bàn (các ô "Mở rộng: ...").
+**Gói mở rộng:** Fuse Frenzy có 7 gói mở rộng, Color Clash và Lucky Dig có 3 gói, các trò còn lại có 2 gói, mỗi gói thêm lá bài mới. Khi tạo phòng, chủ phòng bật chúng trong phần luật bàn (các ô "Mở rộng: ...").
 
-| Trò chơi     | Gói mở rộng                                                                                                                         |
-| ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Color Clash  | Bão Tố (Vọng Âm, Bùng Nổ), Hoán Đổi (Lăng Kính Hoán Đổi, Lăng Kính Xoay Vòng), Hỗn Loạn (Xả Màu, Lăng Kính +2, Lăng Kính Vòng Quay) |
-| Fuse Frenzy  | Thùng Thuốc Súng (Khoai Ném Trúng, Đảo Đầu Đuôi), Hộp Đồ Nghề (Móc Túi, Máy Dò), Chập Mạch (Dừng Hẳn, Quay Đầu, Đèn Pha)            |
-| Mask & Bluff | Vũ Hội (Mèo, Kịch Câm), Tiệm Mặt Nạ (Vương Miện, Mạng Che)                                                                          |
-| Lucky Dig    | Mạch Sâu (Động Đất, Gương), Bùa May Mắn (Cỏ Bốn Lá, Bùa Hộ Mệnh), Tranh Mỏ (Móc Kéo, Rương Báu, Chìa Khóa)                          |
-| Night Thief  | Canh Đêm (Người Gác Đêm), Mánh Khóe (Bom Khói, Giả Dạng)                                                                            |
+| Trò chơi     | Gói mở rộng                                                                                                                                                                                                                                                                                                                                           |
+| ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Color Clash  | Bão Tố (Vọng Âm, Bùng Nổ), Hoán Đổi (Lăng Kính Hoán Đổi, Lăng Kính Xoay Vòng), Hỗn Loạn (Xả Màu, Lăng Kính +2, Lăng Kính Vòng Quay)                                                                                                                                                                                                                   |
+| Fuse Frenzy  | Thùng Thuốc Súng (Khoai Ném Trúng, Đảo Đầu Đuôi), Hộp Đồ Nghề (Móc Túi, Máy Dò), Chập Mạch (Dừng Hẳn, Quay Đầu, Đèn Pha), Phá Hoại (Mất Điện, Vung Vãi, Đèn Rọi, Gom Bom), Bãi Phế Liệu (Nối Lại, Lượm Lặt, Tái Chế, Đồ Bỏ, Lõi Bất Ổn), Đếm Ngược (Bom Hẹn Giờ, Kìm Cắt Dây, Bắt Chước, Kẹt Máy), Liều Mạng (Áo Chống Nổ, Bịt Mắt, Dồn Dập, Tăng Ca) |
+| Mask & Bluff | Vũ Hội (Mèo, Kịch Câm), Tiệm Mặt Nạ (Vương Miện, Mạng Che)                                                                                                                                                                                                                                                                                            |
+| Lucky Dig    | Mạch Sâu (Động Đất, Gương), Bùa May Mắn (Cỏ Bốn Lá, Bùa Hộ Mệnh), Tranh Mỏ (Móc Kéo, Rương Báu, Chìa Khóa)                                                                                                                                                                                                                                            |
+| Night Thief  | Canh Đêm (Người Gác Đêm), Mánh Khóe (Bom Khói, Giả Dạng)                                                                                                                                                                                                                                                                                              |
 
 **Thư viện lá bài:** bấm **Thư viện lá bài** trên thanh trên cùng để xem mọi lá bài của từng trò, cả bộ cơ bản lẫn gói mở rộng. Rê chuột (hoặc dùng phím Tab) vào một lá để đọc chức năng của nó. Trong ván chơi, rê chuột vào lá bài trên bàn cũng hiện chức năng.
 

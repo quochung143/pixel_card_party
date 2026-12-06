@@ -20,6 +20,15 @@ export class FuseFrenzyScene extends TableScene {
   private face(c: FFCard) {
     return this.tex(`ff-${c.kind}-${this.bridge.lang}`, (ctx) => drawFuse(ctx, c.kind));
   }
+  /** Time Bombs, kept bombs, jams and blindfolds shown on a seat */
+  private statusBadges(p: FFPublicState['players'][number]) {
+    const badges = [];
+    if (p.timebombs.length) badges.push({ text: `TIME ${Math.min(...p.timebombs)}`, color: COLORS.red });
+    if (p.heldBombs) badges.push({ text: `HELD BOMB ${p.heldBombs}`, color: COLORS.orange });
+    if (p.jammed) badges.push({ text: 'JAMMED', color: COLORS.yellow });
+    if (p.blind) badges.push({ text: 'BLIND', color: COLORS.purple });
+    return badges;
+  }
   private deckPos() {
     return { x: this.W / 2 - this.cardW * 0.9, y: this.H * 0.46 };
   }
@@ -42,6 +51,8 @@ export class FuseFrenzyScene extends TableScene {
       const pos = seats.get(p.id)!;
       const badges = [];
       if (!p.alive) badges.push({ text: 'BOOM', color: COLORS.red });
+      if (p.blackedOut) badges.push({ text: 'BLACKOUT', color: COLORS.purple });
+      badges.push(...this.statusBadges(p));
       if (pub.currentPlayerId === p.id && pub.turnsRemaining > 1)
         badges.push({ text: `x${pub.turnsRemaining} TURNS`, color: COLORS.orange });
       this.seat(p.id, pos.x, pos.y, {
@@ -50,6 +61,16 @@ export class FuseFrenzyScene extends TableScene {
         out: !p.alive,
         badges,
       });
+      // Spotlight: cards of this player everyone can see
+      p.marked.forEach((c, i) =>
+        this.card(`mark-${c.id}`, this.face(c), {
+          info: c,
+          x: pos.x + 74 + i * 12,
+          y: pos.y - 4,
+          scale: 0.4,
+          depth: 46 + i,
+        }),
+      );
       const shown = p.alive ? Math.min(p.handCount, 7) : 0;
       this.fan(shown, pos.x, 100, 0.5).forEach((x, i) =>
         this.card(`${p.id}-h${i}`, this.backTex(), {
@@ -107,6 +128,7 @@ export class FuseFrenzyScene extends TableScene {
     }
     this.text(dp.x, dp.y + this.cardH / 2 + 12, `DECK ${pub.deckCount}`, 8);
     this.text(dp.x, dp.y + this.cardH / 2 + 26, `BOMBS ${pub.bombsInDeck}`, 8, '#d26a5c');
+    if (pub.coreFromTop !== null) this.text(dp.x, dp.y + this.cardH / 2 + 40, `CORE ${pub.coreFromTop}`, 8, '#c9a2d6');
 
     // discard
     const xp = { x: W / 2 + this.cardW * 0.9, y: dp.y };
@@ -148,7 +170,16 @@ export class FuseFrenzyScene extends TableScene {
       );
     }
 
-    // my hand
+    // my hand (blindfolded: only the backs)
+    const meP = pub.players.find((p) => p.id === this.me);
+    if (priv.blind && meP) {
+      const n = meP.handCount;
+      const bx = this.fan(n, W / 2, Math.min(W * 0.92, n * (this.cardW + 6)));
+      bx.forEach((x, i) =>
+        this.card(`blind-${i}`, this.backTex(), { x, y: H - this.cardH / 2 - 12, depth: 100 + i, from: this.deckPos() }),
+      );
+      this.banner(W / 2, H - this.cardH - 30, 'BLINDFOLDED', COLORS.purple, '#f6ecd9', 8);
+    }
     const hand = priv.hand;
     const y = H - this.cardH / 2 - 12;
     const xs = this.fan(hand.length, W / 2, Math.min(W * 0.92, hand.length * (this.cardW + 6)));
@@ -164,14 +195,15 @@ export class FuseFrenzyScene extends TableScene {
         state: sel ? 'selected' : null,
         from: dp,
       });
+      if (c.id === priv.jammedId) this.text(xs[i], y - this.cardH / 2 - 8, 'JAMMED', 8, '#ecc864', 0.5, 140);
     });
-    const meP = pub.players.find((p) => p.id === this.me);
     if (meP) {
       const badges = [];
       if (!meAlive) badges.push({ text: 'BOOM', color: COLORS.red });
+      badges.push(...this.statusBadges({ ...meP, jammed: false, blind: false }));
       if (myTurn && pub.turnsRemaining > 1) badges.push({ text: `x${pub.turnsRemaining} TURNS`, color: COLORS.orange });
       this.seat(this.me, 80, H - this.cardH - 44, {
-        sub: meAlive ? `${hand.length} cards` : 'spectating',
+        sub: meAlive ? `${meP.handCount} cards` : 'spectating',
         active: myTurn,
         compact: true,
         out: !meAlive,
@@ -180,6 +212,9 @@ export class FuseFrenzyScene extends TableScene {
     }
     if (pub.phase === 'defusing') {
       this.banner(W / 2, H * 0.46 + this.cardH / 2 + 46, myTurn ? 'HIDE THE BOMB!' : 'DEFUSING...', COLORS.red, '#f6ecd9', 10);
+    }
+    if (pub.phase === 'choosing') {
+      this.banner(W / 2, H * 0.46 + this.cardH / 2 + 46, myTurn ? 'CHOOSE!' : 'WORKING ON THE DECK...', COLORS.purple, '#f6ecd9', 10);
     }
   }
 
@@ -240,6 +275,88 @@ export class FuseFrenzyScene extends TableScene {
           this.pop(this.deckPos().x, this.deckPos().y - this.cardH / 2 - 10, 'LIGHTS ON!', '#ecc864', 14);
           this.flash(255, 240, 180);
           break;
+        case 'blackout': {
+          const p = at(e.targetId);
+          this.pop(p.x, p.y, 'BLACKOUT!', '#c9a2d6', 14);
+          break;
+        }
+        case 'scatter': {
+          const p = at(e.targetId);
+          this.pop(p.x, p.y, `-${Number(e.data?.count ?? 0)} CARDS`, '#e8a87c', 14);
+          break;
+        }
+        case 'spotlight': {
+          const p = at(e.targetId);
+          this.pop(p.x, p.y - 20, 'SPOTTED!', '#ecc864', 14);
+          break;
+        }
+        case 'roundup':
+          this.pop(this.deckPos().x, this.deckPos().y - this.cardH / 2 - 10, 'ROUNDUP!', '#d26a5c', 16);
+          this.shuffleAnim(this.deckPos().x, this.deckPos().y);
+          this.shake(0.008);
+          break;
+        case 'core': {
+          const p = at(e.playerId);
+          this.pop(p.x, p.y - 20, 'UNSTABLE!', '#c9a2d6', 16);
+          this.shake(0.006);
+          break;
+        }
+        case 'timebomb': {
+          const p = at(e.playerId);
+          this.pop(p.x, p.y - 20, 'TICK TOCK!', '#d26a5c', 16);
+          this.shake(0.006);
+          break;
+        }
+        case 'tick': {
+          const p = at(e.playerId);
+          this.pop(p.x, p.y - 30, `TIME ${Number(e.data?.left ?? 0)}`, '#d26a5c', 12);
+          break;
+        }
+        case 'cut': {
+          const p = at(e.playerId);
+          this.pop(p.x, p.y - 30, 'CUT!', '#7fb2d9', 16);
+          break;
+        }
+        case 'vest': {
+          const p = at(e.playerId);
+          this.pop(p.x, p.y - 40, 'VEST!', '#8fb573', 14);
+          break;
+        }
+        case 'jam': {
+          const p = at(e.targetId);
+          this.pop(p.x, p.y, 'JAMMED!', '#ecc864', 14);
+          break;
+        }
+        case 'blindfold': {
+          const p = at(e.targetId);
+          this.pop(p.x, p.y, 'BLINDFOLD!', '#c9a2d6', 14);
+          break;
+        }
+        case 'unblind': {
+          const p = at(e.playerId);
+          this.pop(p.x, p.y - 40, 'I CAN SEE!', '#ecc864', 12);
+          break;
+        }
+        case 'pileup': {
+          const p = at(e.targetId);
+          this.pop(p.x, p.y, 'PILE-UP!', '#e8a87c', 14);
+          break;
+        }
+        case 'overtime': {
+          const p = at(e.playerId);
+          this.pop(p.x, p.y - 30, 'OVERTIME!', '#ecc864', 14);
+          break;
+        }
+        case 'echo': {
+          const p = at(e.playerId);
+          this.pop(p.x, p.y - 30, 'MIMIC!', '#c9a2d6', 14);
+          break;
+        }
+        case 'fizzle': {
+          const p = at(e.playerId);
+          this.pop(p.x, p.y - 30, 'FIZZLE...', '#a9d1e8', 12);
+          break;
+        }
         case 'cool':
           this.pop(this.W / 2, this.H * 0.32, 'COOL...', '#a9d1e8', 14);
           break;

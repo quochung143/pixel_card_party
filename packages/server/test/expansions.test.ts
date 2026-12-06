@@ -14,7 +14,7 @@ import { colorClash as cc, ROULETTE_MAX, type CCState } from '../src/games/color
 import { buildDeck } from '../src/games/color-clash/cards';
 import { fuseFrenzy as ff, FF_PACKS, FF_POOL, FLOODLIGHT_DEPTH, SCAN_DEPTH, type FFState } from '../src/games/fuse-frenzy/engine';
 import { maskAndBluff as mb, MB_DECK, MB_PACKS, type MBState } from '../src/games/mask-and-bluff/engine';
-import { P, act, reason, seededRng, simulate } from './helpers';
+import { P, act, fireTimer, reason, seededRng, simulate } from './helpers';
 
 let n = 9000;
 
@@ -216,7 +216,11 @@ describe('Color Clash expansions', () => {
 const ffCard = (kind: FFKind): FFCard => ({ id: `f${n++}`, kind });
 
 function ffSetup(players = 3) {
-  const s = ff.initialize(P(players), { handSize: 7, expKeg: true, expToolbox: true, expCircuit: true }, seededRng(5));
+  const s = ff.initialize(
+    P(players),
+    { handSize: 7, expKeg: true, expToolbox: true, expCircuit: true, expSabotage: true, expYard: true, expTimer: true, expDaredevil: true },
+    seededRng(5),
+  );
   s.current = 0;
   s.turnsRemaining = 1;
   return s;
@@ -229,7 +233,7 @@ describe('Fuse Frenzy expansions', () => {
     expect(count(base, 'aimedpotato') + count(base, 'scanner')).toBe(0);
     const s = ffSetup();
     for (const pack of Object.values(FF_PACKS)) for (const [k, v] of Object.entries(pack)) expect(count(s, k as FFKind)).toBe(v);
-    const pool = Object.values(FF_POOL).reduce((a, b) => a + b!, 0) + 21;
+    const pool = Object.values(FF_POOL).reduce((a, b) => a + b!, 0) + 21 + 10 + 13 + 10 + 8;
     expect(s.deck.length + Object.values(s.hands).flat().length).toBe(pool + 3 + 2 + 2);
   });
 
@@ -331,6 +335,304 @@ describe('Fuse Frenzy expansions', () => {
     expect(ff.getPublicState(v).revealed).toBeNull();
   });
 
+  it('Blackout stops the target from playing cards on their next turn only', () => {
+    const s = ffSetup();
+    const card = ffCard('blackout');
+    s.hands.p1.push(card);
+    const t = act(ff, s, 'p1', { type: 'play', cardId: card.id, targetId: 'p2' });
+    expect(ff.getPublicState(t).players.find((p) => p.id === 'p2')?.blackedOut).toBe(true);
+    const u = act(ff, t, 'p1', { type: 'draw' });
+    expect(u.order[u.current]).toBe('p2');
+    const dodge = ffCard('dodge');
+    u.hands.p2.push(dodge);
+    expect(reason(ff, u, 'p2', { type: 'play', cardId: dodge.id })).toMatch(/blacked out/);
+    u.deck.push(ffCard('peek'));
+    const v = act(ff, u, 'p2', { type: 'draw' });
+    expect(v.blackedOut.p2).toBe(false);
+  });
+
+  it('Scatter discards 2 random cards of the target, Spotlight shows one to everyone', () => {
+    const s = ffSetup();
+    const scatter = ffCard('scatter');
+    const spot = ffCard('spotlight');
+    s.hands.p1.push(scatter, spot);
+    const before = s.hands.p2.length;
+    const t = act(ff, s, 'p1', { type: 'play', cardId: scatter.id, targetId: 'p2' });
+    expect(t.hands.p2).toHaveLength(before - 2);
+    expect(t.discard[t.discard.length - 1].kind).toBe('scatter');
+    t.hands.p3 = [ffCard('dodge'), ffCard('peek')];
+    const u = act(ff, t, 'p1', { type: 'play', cardId: spot.id, targetId: 'p3' });
+    const marked = ff.getPublicState(u).players.find((p) => p.id === 'p3')!.marked;
+    expect(marked).toHaveLength(1);
+    // once every card is shown there is nothing left to spotlight
+    u.marked.p3 = u.hands.p3.map((c) => c.id);
+    u.hands.p1.push(spot);
+    expect(reason(ff, u, 'p1', { type: 'play', cardId: spot.id, targetId: 'p3' })).toMatch(/spotlight/);
+  });
+
+  it('Roundup puts every bomb on top and ends the turn', () => {
+    const s = ffSetup();
+    const card = ffCard('roundup');
+    s.hands.p1.push(card);
+    const bombs = s.deck.filter((c) => c.kind === 'bomb').length;
+    const t = act(ff, s, 'p1', { type: 'play', cardId: card.id });
+    expect(t.deck.slice(-bombs).every((c) => c.kind === 'bomb')).toBe(true);
+    expect(t.order[t.current]).toBe('p2');
+  });
+
+  it('Rewire lets you reorder the top 3 cards', () => {
+    const s = ffSetup();
+    const card = ffCard('rewire');
+    s.hands.p1.push(card);
+    const [a, b, c] = [ffCard('dodge'), ffCard('bomb'), ffCard('peek')];
+    s.deck.push(a, b, c); // c is on top
+    const t = act(ff, s, 'p1', { type: 'play', cardId: card.id });
+    expect(t.phase).toBe('choosing');
+    expect(ff.getPlayerPrivateState(t, 'p1').choice?.cards.map((x) => x.id)).toEqual([c.id, b.id, a.id]);
+    expect(ff.getPlayerPrivateState(t, 'p2').choice).toBeNull();
+    expect(reason(ff, t, 'p1', { type: 'draw' })).toMatch(/order/);
+    expect(reason(ff, t, 'p1', { type: 'arrange', cardIds: [a.id, a.id, c.id] })).toMatch(/once/);
+    const u = act(ff, t, 'p1', { type: 'arrange', cardIds: [b.id, a.id, c.id] });
+    expect(u.deck.slice(-3).map((x) => x.id)).toEqual([c.id, a.id, b.id]);
+    expect(u.phase).toBe('playing');
+    expect(u.order[u.current]).toBe('p1');
+  });
+
+  it('Salvage takes a non-bomb card from the top 5, then shuffles', () => {
+    const s = ffSetup();
+    const card = ffCard('salvage');
+    s.hands.p1.push(card);
+    const bomb = ffCard('bomb');
+    const want = ffCard('extinguisher');
+    s.deck.push(want, bomb);
+    const t = act(ff, s, 'p1', { type: 'play', cardId: card.id });
+    expect(reason(ff, t, 'p1', { type: 'pick', cardId: bomb.id })).toMatch(/bomb/);
+    const hand = t.hands.p1.length;
+    const u = act(ff, t, 'p1', { type: 'pick', cardId: want.id });
+    expect(u.hands.p1).toHaveLength(hand + 1);
+    expect(u.deck.some((x) => x.id === want.id)).toBe(false);
+    // the timer picks for you
+    const v = fireTimer(ff, t);
+    expect(v.phase).toBe('playing');
+    expect(v.hands.p1).toHaveLength(hand + 1);
+  });
+
+  it('Recycle sends one card from every hand back into the deck', () => {
+    const s = ffSetup();
+    const card = ffCard('recycle');
+    s.hands.p1.push(card);
+    const deck = s.deck.length;
+    const t = act(ff, s, 'p1', { type: 'play', cardId: card.id });
+    expect(t.deck).toHaveLength(deck + 3);
+  });
+
+  it('Junk is a wild Scrap but needs a real one', () => {
+    const s = ffSetup();
+    const [j1, j2, gear] = [ffCard('junk'), ffCard('junk'), ffCard('gear')];
+    s.hands.p1.push(j1, j2, gear);
+    expect(reason(ff, s, 'p1', { type: 'combo', cardIds: [j1.id, j2.id], targetId: 'p2' })).toMatch(/real Scrap/);
+    const theirs = s.hands.p2.length;
+    const t = act(ff, s, 'p1', { type: 'combo', cardIds: [j1.id, gear.id], targetId: 'p2' });
+    expect(t.hands.p2).toHaveLength(theirs - 1);
+  });
+
+  it('Unstable Core: face down it goes back face up, face up it knocks you out', () => {
+    const s = ffSetup();
+    const core = ffCard('core');
+    s.hands.p1 = s.hands.p1.filter((c) => c.kind !== 'extinguisher');
+    s.deck = s.deck.filter((c) => c.kind !== 'core');
+    for (const id of s.order) s.hands[id] = s.hands[id].filter((c) => c.kind !== 'core');
+    s.deck.push(core);
+    const t = act(ff, s, 'p1', { type: 'draw' });
+    expect(t.phase).toBe('defusing');
+    expect(ff.getPlayerPrivateState(t, 'p1').defuse?.maxPosition).toBe(t.deck.length);
+    const u = act(ff, t, 'p1', { type: 'defuse', position: 0 });
+    expect(ff.getPublicState(u).coreFromTop).toBe(0);
+    expect(u.order[u.current]).toBe('p2');
+    // an Extinguisher does not help against a face-up core
+    expect(u.hands.p2.some((c) => c.kind === 'extinguisher')).toBe(true);
+    const v = act(ff, u, 'p2', { type: 'draw' });
+    expect(v.alive.p2).toBe(false);
+    expect(ff.getPublicState(v).coreFromTop).toBeNull();
+  });
+
+  it('Time Bomb ticks after each draw and goes off unless you hold a Wire Cutter', () => {
+    const s = ffSetup();
+    s.deck = s.deck.filter((c) => !['bomb', 'core', 'timebomb', 'cutter'].includes(c.kind));
+    for (const id of s.order) s.hands[id] = s.hands[id].filter((c) => c.kind !== 'cutter');
+    const tb = ffCard('timebomb');
+    s.deck.push(tb);
+    let t = act(ff, s, 'p1', { type: 'draw' });
+    expect(ff.getPublicState(t).players[0].timebombs).toEqual([3]);
+    expect(t.order[t.current]).toBe('p2');
+    // an Extinguisher cannot stop it: p1 still holds one
+    expect(t.hands.p1.some((c) => c.kind === 'extinguisher')).toBe(true);
+    for (let i = 0; i < 2; i++) {
+      t.current = 0;
+      t.turnsRemaining = 1;
+      t = act(ff, t, 'p1', { type: 'draw' });
+    }
+    expect(ff.getPublicState(t).players[0].timebombs).toEqual([1]);
+    t.current = 0;
+    t.turnsRemaining = 1;
+    t = act(ff, t, 'p1', { type: 'draw' });
+    expect(t.alive.p1).toBe(false);
+  });
+
+  it('Wire Cutter disarms a Time Bomb (a Pixel Bomb replaces it) and works as an Extinguisher', () => {
+    const s = ffSetup();
+    const tb = ffCard('timebomb');
+    s.timebombs.p1.push({ card: tb, ticks: 2 });
+    const [c1, c2] = [ffCard('cutter'), ffCard('cutter')];
+    s.hands.p1 = [c1, c2];
+    expect(reason(ff, s, 'p2', { type: 'play', cardId: c1.id })).toMatch(/turn/);
+    const bombs = s.deck.filter((c) => c.kind === 'bomb').length;
+    const t = act(ff, s, 'p1', { type: 'play', cardId: c1.id });
+    expect(t.timebombs.p1).toHaveLength(0);
+    expect(t.deck.filter((c) => c.kind === 'bomb')).toHaveLength(bombs + 1);
+    expect(reason(ff, t, 'p1', { type: 'play', cardId: c2.id })).toMatch(/Time Bomb/);
+    t.deck.push(ffCard('bomb'));
+    const u = act(ff, t, 'p1', { type: 'draw' });
+    expect(u.phase).toBe('defusing');
+    expect(u.hands.p1).toHaveLength(0);
+  });
+
+  it('a Time Bomb that hits zero uses a Wire Cutter from the hand by itself', () => {
+    const s = ffSetup();
+    s.timebombs.p1.push({ card: ffCard('timebomb'), ticks: 1 });
+    s.hands.p1.push(ffCard('cutter'));
+    s.deck.push(ffCard('dodge'));
+    const t = act(ff, s, 'p1', { type: 'draw' });
+    expect(t.alive.p1).toBe(true);
+    expect(t.timebombs.p1).toHaveLength(0);
+    expect(t.hands.p1.some((c) => c.kind === 'cutter')).toBe(false);
+  });
+
+  it('Mimic copies the last action card played', () => {
+    const s = ffSetup();
+    const echo = ffCard('echo');
+    s.hands.p1.push(echo);
+    s.lastAction = null;
+    expect(reason(ff, s, 'p1', { type: 'play', cardId: echo.id })).toMatch(/mimic/);
+    s.lastAction = 'aimedpotato';
+    expect(reason(ff, s, 'p1', { type: 'play', cardId: echo.id })).toMatch(/player/);
+    const t = act(ff, s, 'p1', { type: 'play', cardId: echo.id, targetId: 'p3' });
+    expect(t.order[t.current]).toBe('p3');
+    expect(t.turnsRemaining).toBe(2);
+    expect(ff.getPublicState(t).lastAction).toBe('aimedpotato');
+  });
+
+  it("Jam blocks one card until the end of the jammed player's next turn", () => {
+    const s = ffSetup();
+    const jam = ffCard('jam');
+    s.hands.p1.push(jam);
+    const dodge = ffCard('dodge');
+    s.hands.p2 = [dodge];
+    const t = act(ff, s, 'p1', { type: 'play', cardId: jam.id, targetId: 'p2' });
+    expect(t.jammed.p2).toBe(dodge.id);
+    expect(ff.getPlayerPrivateState(t, 'p2').jammedId).toBe(dodge.id);
+    expect(ff.getPublicState(t).players[1].jammed).toBe(true);
+    t.deck.push(ffCard('dodge'));
+    const u = act(ff, t, 'p1', { type: 'draw' });
+    expect(reason(ff, u, 'p2', { type: 'play', cardId: dodge.id })).toMatch(/jammed/);
+    // a jammed Extinguisher does not save you
+    const ext = ffCard('extinguisher');
+    u.hands.p2.push(ext);
+    u.jammed.p2 = ext.id;
+    u.deck.push(ffCard('bomb'));
+    const v = act(ff, u, 'p2', { type: 'draw' });
+    expect(v.alive.p2).toBe(false);
+  });
+
+  it("the Jam wears off when the jammed player's turn ends", () => {
+    const s = ffSetup();
+    s.jammed.p2 = s.hands.p2[0].id;
+    s.deck.push(ffCard('dodge'), ffCard('dodge'));
+    const t = act(ff, act(ff, s, 'p1', { type: 'draw' }), 'p2', { type: 'draw' });
+    expect(t.jammed.p2).toBeNull();
+  });
+
+  it('Blast Vest keeps a drawn bomb; losing the vest sets it off', () => {
+    const s = ffSetup();
+    const vest = ffCard('vest');
+    s.hands.p1 = [vest];
+    s.deck.push(ffCard('bomb'));
+    const t = act(ff, s, 'p1', { type: 'draw' });
+    expect(t.alive.p1).toBe(true);
+    expect(ff.getPublicState(t).players[0].heldBombs).toBe(1);
+    expect(t.order[t.current]).toBe('p2');
+    const pick = ffCard('pickpocket');
+    t.hands.p2.push(pick);
+    const u = act(ff, t, 'p2', { type: 'play', cardId: pick.id, targetId: 'p1' });
+    expect(u.hands.p2.some((c) => c.id === vest.id)).toBe(true);
+    expect(u.alive.p1).toBe(false);
+    expect(u.order[u.current]).toBe('p2'); // still p2's turn
+  });
+
+  it('losing the Blast Vest with an Extinguisher in hand hides the bomb again', () => {
+    const s = ffSetup();
+    // the vest is gone (stolen) while a bomb is still kept: the next hand change sets it off
+    s.hands.p2 = [ffCard('extinguisher'), ffCard('extinguisher')];
+    s.held.p2 = [ffCard('bomb')];
+    const pick = ffCard('pickpocket');
+    s.hands.p1.push(pick);
+    const deck = s.deck.length;
+    const t = act(ff, s, 'p1', { type: 'play', cardId: pick.id, targetId: 'p2' });
+    expect(t.alive.p2).toBe(true);
+    expect(t.held.p2).toHaveLength(0);
+    expect(t.hands.p2).toHaveLength(0);
+    expect(t.deck).toHaveLength(deck + 1);
+  });
+
+  it('Blindfold hides the hand until a safe draw; blind plays pick a random card', () => {
+    const s = ffSetup();
+    const bf = ffCard('blindfold');
+    s.hands.p1.push(bf);
+    const t = act(ff, s, 'p1', { type: 'play', cardId: bf.id, targetId: 'p2' });
+    expect(t.blind.p2).toBe(true);
+    expect(reason(ff, t, 'p1', { type: 'blindplay' })).toMatch(/not blindfolded/);
+    t.deck.push(ffCard('dodge'));
+    const u = act(ff, t, 'p1', { type: 'draw' });
+    expect(ff.getPlayerPrivateState(u, 'p2').hand).toEqual([]);
+    expect(ff.getPlayerPrivateState(u, 'p2').blind).toBe(true);
+    const own = u.hands.p2[0];
+    expect(reason(ff, u, 'p2', { type: 'play', cardId: own.id })).toMatch(/blindfolded/);
+    const count = u.hands.p2.length;
+    const v = act(ff, u, 'p2', { type: 'blindplay' });
+    expect(v.hands.p2.length).toBeLessThan(count + 1);
+    const w = structuredClone(u);
+    w.hands.p2 = [ffCard('gear')];
+    w.deck.push(ffCard('dodge'));
+    const x = act(ff, act(ff, w, 'p2', { type: 'blindplay' }), 'p2', { type: 'draw' });
+    expect(x.hands.p2).toHaveLength(1);
+    expect(x.blind.p2).toBe(false);
+  });
+
+  it('Pile-Up hands the next player 3 more turns; Overtime adds 2 to yours', () => {
+    const s = ffSetup();
+    const [pile, over] = [ffCard('pileup'), ffCard('overtime')];
+    s.hands.p1.push(pile, over);
+    s.meter = 5;
+    const t = act(ff, s, 'p1', { type: 'play', cardId: over.id });
+    expect(t.turnsRemaining).toBe(3);
+    expect(t.meter).toBe(3);
+    const u = act(ff, t, 'p1', { type: 'play', cardId: pile.id });
+    expect(u.order[u.current]).toBe('p2');
+    expect(u.turnsRemaining).toBe(5);
+    expect(u.meter).toBe(6);
+  });
+
+  it('Time Bombs and the Unstable Core never start in a hand', () => {
+    for (const seed of [1, 2, 3, 4, 5, 6]) {
+      const s = ff.initialize(P(5), { handSize: 8, expYard: true, expTimer: true }, seededRng(seed));
+      expect(
+        Object.values(s.hands)
+          .flat()
+          .some((c) => c.kind === 'core' || c.kind === 'timebomb'),
+      ).toBe(false);
+    }
+  });
+
   for (const seed of [21, 22, 23]) {
     it(`randomized game with every pack, seed ${seed}`, () => {
       const { results } = simulate<FFState>(
@@ -341,12 +643,17 @@ describe('Fuse Frenzy expansions', () => {
         (s, pid, rng) => {
           const priv = ff.getPlayerPrivateState(s, pid);
           if (priv.defuse) return [{ type: 'defuse', position: rng.int(priv.defuse.maxPosition + 1) }];
+          if (priv.choice?.kind === 'rewire') return [{ type: 'arrange', cardIds: priv.choice.cards.map((c) => c.id).reverse() }];
+          if (priv.choice) return priv.choice.cards.map((c) => ({ type: 'pick', cardId: c.id }));
+          if (priv.blind) return [{ type: 'blindplay' }, { type: 'draw' }];
+          const junk = priv.hand.filter((c) => c.kind === 'junk' || c.kind === 'gear').map((c) => c.id);
           const others = s.order.filter((x) => x !== pid && s.alive[x]);
           const out: unknown[] = priv.hand.filter(() => rng.int(3) === 0).map((c) => ({ type: 'play', cardId: c.id, targetId: others[0] }));
-          return [...out, { type: 'draw' }];
+          const combo = junk.length >= 2 ? [{ type: 'combo', cardIds: junk.slice(0, 2), targetId: others[0] }] : [];
+          return [...combo, ...out, { type: 'draw' }];
         },
         () => {},
-        { expKeg: true, expToolbox: true, expCircuit: true },
+        { expKeg: true, expToolbox: true, expCircuit: true, expSabotage: true, expYard: true, expTimer: true, expDaredevil: true },
       );
       expect(results.placements).toHaveLength(4);
     });

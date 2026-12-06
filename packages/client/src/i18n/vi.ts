@@ -655,6 +655,106 @@ export const VI: Record<string, string> = {
   Floodlight: 'Đèn Pha',
   'Show everyone the top 3 cards of the deck.': 'Cho cả bàn xem 3 lá trên cùng của bộ bài.',
   'Floodlight - top of the deck:': 'Đèn Pha - trên cùng bộ bài:',
+  Sabotage: 'Phá Hoại',
+  'Expansion: Sabotage': 'Mở rộng: Phá Hoại',
+  'Adds Blackout, Scatter, Spotlight and Roundup: jam, rob and expose your rivals.':
+    'Thêm Mất Điện, Vung Vãi, Đèn Rọi và Gom Bom: chặn tay, phá bài và phơi bài đối thủ.',
+  Blackout: 'Mất Điện',
+  'Pick a player: on their next turn they cannot play any cards, only draw.':
+    'Chọn một người: ở lượt kế tiếp của họ, họ không được đánh lá nào, chỉ được rút bài.',
+  Scatter: 'Vung Vãi',
+  'Pick a player: they discard 2 random cards from their hand.': 'Chọn một người: họ phải bỏ 2 lá ngẫu nhiên trên tay.',
+  Spotlight: 'Đèn Rọi',
+  'Pick a player: one random card in their hand is shown to everyone until it leaves their hand.':
+    'Chọn một người: một lá ngẫu nhiên trên tay họ bị lộ cho cả bàn thấy cho đến khi nó rời khỏi tay họ.',
+  Roundup: 'Gom Bom',
+  'Shuffle the deck and put every Pixel Bomb on top of it. End your turn without drawing.':
+    'Xáo bộ bài rồi đặt mọi Bom Pixel lên trên cùng. Kết thúc lượt mà không rút bài.',
+  'Salvage Yard': 'Bãi Phế Liệu',
+  'Expansion: Salvage Yard': 'Mở rộng: Bãi Phế Liệu',
+  'Adds Rewire, Salvage, Recycle, Junk and the Unstable Core: rebuild the deck and beware the core.':
+    'Thêm Nối Lại, Lượm Lặt, Tái Chế, Đồ Bỏ và Lõi Bất Ổn: sắp xếp lại bộ bài và coi chừng cái lõi.',
+  Rewire: 'Nối Lại',
+  'Look at the top 3 cards and put them back in any order.': 'Xem 3 lá trên cùng rồi đặt lại theo thứ tự tùy ý.',
+  Salvage: 'Lượm Lặt',
+  'Look at the top 5 cards, take one that is not a bomb into your hand, then shuffle the deck.':
+    'Xem 5 lá trên cùng, lấy một lá không phải bom lên tay, rồi xáo bộ bài.',
+  Recycle: 'Tái Chế',
+  'Every living player shuffles one random card from their hand into the deck.':
+    'Mỗi người còn sống trộn một lá ngẫu nhiên trên tay vào lại bộ bài.',
+  Junk: 'Đồ Bỏ',
+  'Wild Scrap: counts as any Scrap card in a pair or triple (with at least one real Scrap).':
+    'Phế liệu đa năng: tính là bất kỳ lá Phế Liệu nào khi ghép đôi hoặc bộ ba (cần ít nhất một lá Phế Liệu thật).',
+  'Unstable Core': 'Lõi Bất Ổn',
+  'Drawn face down: put it back anywhere, face up, no Extinguisher needed. Drawn face up: you are out, no Extinguisher can help.':
+    'Rút lúc úp: đặt lại vào bất kỳ đâu trong bộ bài, để ngửa, không cần Bình Cứu Hỏa. Rút lúc ngửa: bạn bị loại, Bình Cứu Hỏa cũng không cứu được.',
+  'Salvage: take one card': 'Lượm Lặt: lấy một lá',
+  'Rewire: click the cards from top to bottom': 'Nối Lại: bấm các lá theo thứ tự từ trên xuống',
+  'New order (top first):': 'Thứ tự mới (trên cùng trước):',
+  Reset: 'Làm lại',
+  'Put them back': 'Đặt lại',
+  '{name} is working on the deck...': '{name} đang sắp xếp bộ bài...',
+  'Blackout! You cannot play cards this turn - draw to end it.': 'Mất Điện! Lượt này bạn không được đánh bài - hãy rút để kết thúc lượt.',
+  'The Unstable Core is face up, {n} cards from the top.': 'Lõi Bất Ổn đang để ngửa, cách đỉnh bộ bài {n} lá.',
+  'Spotlight:': 'Đèn Rọi:',
+  'Choose the cards!': 'Chọn lá đi!',
+  'Put the cards back in order first': 'Hãy đặt lại các lá theo thứ tự trước',
+  'Use each shown card exactly once': 'Mỗi lá được xem phải dùng đúng một lần',
+  'Pick a card first': 'Hãy chọn một lá trước',
+  'Pick one of the shown cards': 'Hãy chọn một trong các lá đang xem',
+  'You cannot take a bomb': 'Bạn không được lấy bom',
+  'You are blacked out: you can only draw this turn': 'Bạn đang bị Mất Điện: lượt này chỉ được rút bài',
+  'There is nothing to choose': 'Không có gì để chọn',
+  'Every card of that player is already in the spotlight': 'Mọi lá của người đó đều đã bị lộ',
+  'Junk needs at least one real Scrap card': 'Đồ Bỏ cần ít nhất một lá Phế Liệu thật',
+  Countdown: 'Đếm Ngược',
+  'Expansion: Countdown': 'Mở rộng: Đếm Ngược',
+  'Adds the Time Bomb, Wire Cutter, Mimic and Jam: a bomb that ticks in front of you, and tricks to copy and block.':
+    'Thêm Bom Hẹn Giờ, Kìm Cắt Dây, Bắt Chước và Kẹt Máy: quả bom đếm ngược trước mặt bạn, cùng các mẹo sao chép và chặn bài.',
+  'Time Bomb': 'Bom Hẹn Giờ',
+  'Drawn: it ticks in front of you. After your next 3 draws it goes off and you are out, unless you hold a Wire Cutter. An Extinguisher cannot stop it.':
+    'Khi rút: nó đếm ngược trước mặt bạn. Sau 3 lần rút bài tiếp theo của bạn, nó phát nổ và bạn bị loại, trừ khi bạn có Kìm Cắt Dây. Bình Cứu Hỏa không chặn được nó.',
+  'Wire Cutter': 'Kìm Cắt Dây',
+  'Play it to disarm a Time Bomb in front of you (a Pixel Bomb is hidden in the deck instead). Also saves you from a drawn Pixel Bomb.':
+    'Đánh ra để gỡ một Bom Hẹn Giờ trước mặt bạn (thay vào đó một Bom Pixel được giấu vào bộ bài). Cũng cứu bạn khi rút phải Bom Pixel.',
+  Mimic: 'Bắt Chước',
+  'Copy the last action card anyone played (not a Mimic or a Wire Cutter).':
+    'Sao chép lá chức năng gần nhất mà bất kỳ ai đã đánh (trừ Bắt Chước và Kìm Cắt Dây).',
+  Jam: 'Kẹt Máy',
+  'Pick a player: one random card in their hand is jammed until the end of their next turn. It cannot be played or used to defuse.':
+    'Chọn một người: một lá ngẫu nhiên trên tay họ bị kẹt đến hết lượt kế tiếp của họ. Lá đó không được đánh ra hay dùng để gỡ bom.',
+  Daredevil: 'Liều Mạng',
+  'Expansion: Daredevil': 'Mở rộng: Liều Mạng',
+  'Adds the Blast Vest, Blindfold, Pile-Up and Overtime: hold a live bomb, play blind and stack the turns.':
+    'Thêm Áo Chống Nổ, Bịt Mắt, Dồn Dập và Tăng Ca: giữ bom sống trong người, đánh bài mù và dồn lượt.',
+  'Blast Vest': 'Áo Chống Nổ',
+  'Keep it in your hand: when you draw a Pixel Bomb, keep it in front of you instead (one bomb per vest). Lose the vest and that bomb goes off.':
+    'Giữ trên tay: khi rút phải Bom Pixel, bạn được giữ quả bom trước mặt thay vì nổ (mỗi áo giữ một quả). Mất áo thì quả bom đó phát nổ.',
+  Blindfold: 'Bịt Mắt',
+  'Pick a player: they cannot see their hand until they draw a safe card. Meanwhile they can only play a random card.':
+    'Chọn một người: họ không thấy bài trên tay cho đến khi rút được một lá an toàn. Trong lúc đó họ chỉ có thể đánh bừa một lá ngẫu nhiên.',
+  'Pile-Up': 'Dồn Dập',
+  'End your turn without drawing. The next player takes your remaining turns + 3. Fuse +3.':
+    'Kết thúc lượt mà không rút bài. Người kế tiếp phải đi số lượt bạn còn nợ + 3. Ngòi nổ +3.',
+  Overtime: 'Tăng Ca',
+  'You must take 2 more turns. The fuse cools by 2.': 'Bạn phải đi thêm 2 lượt. Ngòi nổ hạ 2.',
+  'That card is jammed until the end of your next turn.': 'Lá này đang bị kẹt đến hết lượt kế tiếp của bạn.',
+  'Mimic: there is nothing to copy yet.': 'Bắt Chước: chưa có lá nào để sao chép.',
+  'No Time Bomb is ticking in front of you.': 'Trước mặt bạn không có Bom Hẹn Giờ nào.',
+  'Play a random card': 'Đánh bừa một lá',
+  'Blindfolded! You cannot see your hand until you draw a safe card.':
+    'Bị Bịt Mắt! Bạn không thấy bài trên tay cho đến khi rút được một lá an toàn.',
+  'Time Bomb: it goes off after {n} more draw(s) unless you hold a Wire Cutter.':
+    'Bom Hẹn Giờ: nó sẽ nổ sau {n} lần rút nữa, trừ khi bạn có Kìm Cắt Dây.',
+  'Blast Vest: you keep {n} bomb(s). Lose the vest and it goes off!': 'Áo Chống Nổ: bạn đang giữ {n} quả bom. Mất áo là bom nổ!',
+  'One of your cards is jammed until the end of your next turn.': 'Một lá trên tay bạn đang bị kẹt đến hết lượt kế tiếp của bạn.',
+  'Mimic copies: {card}': 'Bắt Chước sẽ sao chép: {card}',
+  'That card is jammed': 'Lá này đang bị kẹt',
+  'There is nothing to mimic yet': 'Chưa có lá nào để Bắt Chước',
+  'No Time Bomb is ticking in front of you': 'Trước mặt bạn không có Bom Hẹn Giờ nào',
+  'You are blindfolded: play a random card or draw': 'Bạn đang bị Bịt Mắt: hãy đánh bừa một lá hoặc rút bài',
+  'You are not blindfolded': 'Bạn không bị Bịt Mắt',
+  'You have no cards': 'Bạn không còn lá nào',
   'Rival Claims': 'Tranh Mỏ',
   'Expansion: Rival Claims': 'Mở rộng: Tranh Mỏ',
   'Adds Grapple, Chest and Key: raid the leader and unlock buried treasure.':

@@ -12,7 +12,7 @@ An online multiplayer card game collection with a cozy pixel-art look. Five game
 
 All names, card designs, artwork and sounds are original and drawn procedurally in code.
 
-Each game has optional **expansion packs** with extra cards (three for Color Clash, Fuse Frenzy and Lucky Dig, two for the others); the host switches them on in the table rules when creating a room. The **Card library** (`/library`) shows every card of every game, base set and expansions; hover over (or focus) a card to read what it does. The same hover tooltip works on cards at the game table.
+Each game has optional **expansion packs** with extra cards (seven for Fuse Frenzy, three for Color Clash and Lucky Dig, two for the others); the host switches them on in the table rules when creating a room. The **Card library** (`/library`) shows every card of every game, base set and expansions; hover over (or focus) a card to read what it does. The same hover tooltip works on cards at the game table.
 
 The table also works on phones held sideways: in landscape the top bar hides, chat / game log / players share one tabbed side panel, and a **Full screen** button (touch devices) locks the screen to landscape. In portrait the room shows a hint to turn the phone.
 

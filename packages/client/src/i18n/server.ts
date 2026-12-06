@@ -49,7 +49,31 @@ export const FF_NAME = words({
   'full stop': 'Dừng Hẳn',
   turnaround: 'Quay Đầu',
   floodlight: 'Đèn Pha',
+  blackout: 'Mất Điện',
+  scatter: 'Vung Vãi',
+  spotlight: 'Đèn Rọi',
+  roundup: 'Gom Bom',
+  rewire: 'Nối Lại',
+  salvage: 'Lượm Lặt',
+  recycle: 'Tái Chế',
+  junk: 'Đồ Bỏ',
+  'unstable core': 'Lõi Bất Ổn',
+  'time bomb': 'Bom Hẹn Giờ',
+  'wire cutter': 'Kìm Cắt Dây',
+  mimic: 'Bắt Chước',
+  jam: 'Kẹt Máy',
+  'blast vest': 'Áo Chống Nổ',
+  blindfold: 'Bịt Mắt',
+  'pile-up': 'Dồn Dập',
+  overtime: 'Tăng Ca',
 });
+
+/** "Dodge, Peek" */
+const ffList = (s: string) =>
+  s
+    .split(', ')
+    .map((x) => FF_NAME(x))
+    .join(', ');
 
 export const MB_NAME = words({
   fox: 'Cáo',
@@ -142,6 +166,47 @@ export const SERVER_PATTERNS: Rule[] = [
   r(`${N} played Full Stop and skipped all (\\d+) turns`, (m) => `${m[1]} chơi lá Dừng Hẳn và bỏ qua cả ${m[2]} lượt`),
   r(`${N} played Turnaround: the turn order is reversed`, (m) => `${m[1]} chơi lá Quay Đầu: vòng chơi đảo chiều`),
   r(`${N} lit a Floodlight: everyone sees the top of the deck`, (m) => `${m[1]} bật Đèn Pha: cả bàn thấy đầu bộ bài`),
+  r(`${N} blacked out ${N}: no cards on their next turn`, (m) => `${m[1]} làm ${m[2]} Mất Điện: lượt tới không được đánh bài`),
+  r(`${N} scattered ${N}'s hand: (.+) discarded`, (m) => `${m[1]} làm bài của ${m[2]} vung vãi: mất ${ffList(m[3])}`),
+  r(`${N} put ${N} in the Spotlight: they hold (.+)`, (m) => `${m[1]} rọi đèn vào ${m[2]}: họ đang cầm ${FF_NAME(m[3])}`),
+  r(`${N} played Roundup: (\\d+) bombs? on top of the deck`, (m) => `${m[1]} chơi lá Gom Bom: ${m[2]} quả bom lên đầu bộ bài`),
+  r(`${N} is rewiring the top of the deck`, (m) => `${m[1]} đang nối lại đầu bộ bài`),
+  r(`${N} rewired the top of the deck`, (m) => `${m[1]} đã sắp lại đầu bộ bài`),
+  r(`${N} is searching the top of the deck`, (m) => `${m[1]} đang lục tìm đầu bộ bài`),
+  r(`${N} salvaged a card and shuffled the deck`, (m) => `${m[1]} lượm được một lá và xáo bộ bài`),
+  r(`${N} found nothing to salvage and shuffled the deck`, (m) => `${m[1]} không lượm được gì và xáo bộ bài`),
+  r(`${N} played Recycle: (\\d+) cards? went back into the deck`, (m) => `${m[1]} chơi lá Tái Chế: ${m[2]} lá quay lại bộ bài`),
+  r(
+    `${N} drew the Unstable Core face up\\.\\.\\. BOOM! .+ is out`,
+    (m) => `${m[1]} rút trúng Lõi Bất Ổn đang ngửa... BÙM! ${m[1]} bị loại`,
+  ),
+  r(`${N} drew the Unstable Core and must put it back face up`, (m) => `${m[1]} rút trúng Lõi Bất Ổn và phải đặt lại, để ngửa`),
+  r(`${N} put the Unstable Core back, face up, (\\d+) from the top`, (m) => `${m[1]} đặt lại Lõi Bất Ổn, để ngửa, cách đỉnh ${m[2]} lá`),
+  r(`${N}'s Time Bomb hit zero - a Wire Cutter disarmed it just in time!`, (m) => `Bom Hẹn Giờ của ${m[1]} về 0 - Kìm Cắt Dây gỡ kịp lúc!`),
+  r(`${N}'s Time Bomb went off! .+ is out`, (m) => `Bom Hẹn Giờ của ${m[1]} phát nổ! ${m[1]} bị loại`),
+  r(
+    `${N} lost the Blast Vest! A (.+) saved them and the bomb went back into the deck`,
+    (m) => `${m[1]} mất Áo Chống Nổ! ${FF_NAME(m[2])} đã cứu họ và quả bom quay lại bộ bài`,
+  ),
+  r(`${N} lost the Blast Vest\\.\\.\\. BOOM! .+ is out`, (m) => `${m[1]} mất Áo Chống Nổ... BÙM! ${m[1]} bị loại`),
+  r(`${N} drew a Time Bomb! It goes off after (\\d+) more draws`, (m) => `${m[1]} rút trúng Bom Hẹn Giờ! Nó sẽ nổ sau ${m[2]} lần rút nữa`),
+  r(`${N} drew a Pixel Bomb and kept it under the Blast Vest`, (m) => `${m[1]} rút trúng Bom Pixel và giữ nó dưới Áo Chống Nổ`),
+  r(`${N} drew a Pixel Bomb and used a Wire Cutter!`, (m) => `${m[1]} rút trúng Bom Pixel và dùng Kìm Cắt Dây!`),
+  r(`${N} can see their hand again`, (m) => `${m[1]} đã nhìn thấy bài trở lại`),
+  r(`${N} played Mimic, copying (.+)`, (m) => `${m[1]} chơi lá Bắt Chước, sao chép ${FF_NAME(m[2])}`),
+  r(
+    `${N} cut the wires of a Time Bomb! A Pixel Bomb was hidden in the deck instead`,
+    (m) => `${m[1]} cắt dây Bom Hẹn Giờ! Thay vào đó một Bom Pixel được giấu vào bộ bài`,
+  ),
+  r(`${N} jammed one of ${N}'s cards`, (m) => `${m[1]} làm kẹt một lá của ${m[2]}`),
+  r(
+    `${N} blindfolded ${N}: they cannot see their hand until they draw a safe card`,
+    (m) => `${m[1]} bịt mắt ${m[2]}: họ không thấy bài cho đến khi rút được một lá an toàn`,
+  ),
+  r(`${N} started a Pile-Up! ${N} must take (\\d+) turns`, (m) => `${m[1]} tạo Dồn Dập! ${m[2]} phải đi ${m[3]} lượt`),
+  r(`${N} works Overtime: (\\d+) turns to go`, (m) => `${m[1]} Tăng Ca: còn ${m[2]} lượt`),
+  r(`${N} played a card blind: (.+)`, (m) => `${m[1]} đánh bừa một lá: ${FF_NAME(m[2])}`),
+  r(`${N}'s (.+) did nothing`, (m) => `Lá ${FF_NAME(m[2])} của ${m[1]} không có tác dụng`),
   r(`${N} played (.+?)( and chose (\\w+))?( - LAST CARD!)?`, (m) =>
     m[2].match(/^(Pixel Bomb|Extinguisher|Dodge|Hot Potato|Shuffle|Peek|Bottom Draw|Coolant|Full Stop)$/i)
       ? `${m[1]} chơi lá ${FF_NAME(m[2])}`

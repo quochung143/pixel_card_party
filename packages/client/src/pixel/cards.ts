@@ -67,6 +67,24 @@ const VI_CARD_LABEL: Record<string, string> = {
   'TURN-\nAROUND': 'QUAY\nDAU',
   'FLOOD-\nLIGHT': 'DEN\nPHA',
   GRAPPLE: 'MOC KEO',
+  BLACKOUT: 'MAT DIEN',
+  SCATTER: 'VUNG\nVAI',
+  'SPOT-\nLIGHT': 'DEN\nROI',
+  ROUNDUP: 'GOM BOM',
+  REWIRE: 'NOI LAI',
+  SALVAGE: 'LUOM\nLAT',
+  RECYCLE: 'TAI CHE',
+  JUNK: 'DO BO',
+  WILD: 'TU DO',
+  'UNSTABLE\nCORE': 'LOI\nBAT ON',
+  'TIME\nBOMB': 'BOM\nHEN GIO',
+  'WIRE\nCUTTER': 'KIM\nCAT DAY',
+  MIMIC: 'BAT\nCHUOC',
+  JAM: 'KET MAY',
+  'BLAST\nVEST': 'AO CHONG\nNO',
+  'BLIND-\nFOLD': 'BIT MAT',
+  'PILE-UP': 'DON DAP',
+  'OVER-\nTIME': 'TANG CA',
   CHEST: 'RUONG',
   GLOVE: 'GANG',
   FLUTE: 'SAO',
@@ -245,13 +263,30 @@ const FF_STYLE: Record<FFKind, { color: string; icon: keyof typeof ICONS; label:
   fullstop: { color: '#b8534a', icon: 'stop', label: 'FULL\nSTOP' },
   turnaround: { color: '#6a5a8a', icon: 'uturn', label: 'TURN-\nAROUND' },
   floodlight: { color: '#c9a24a', icon: 'light', label: 'FLOOD-\nLIGHT' },
+  blackout: { color: '#3f3a52', icon: 'blackout', label: 'BLACKOUT' },
+  scatter: { color: '#b8734a', icon: 'scatter', label: 'SCATTER' },
+  spotlight: { color: '#a8873a', icon: 'spot', label: 'SPOT-\nLIGHT' },
+  roundup: { color: '#8a3f3a', icon: 'roundup', label: 'ROUNDUP' },
+  rewire: { color: '#4f6f84', icon: 'rewire', label: 'REWIRE' },
+  salvage: { color: '#6f7f5a', icon: 'salvage', label: 'SALVAGE' },
+  recycle: { color: '#5d7f4a', icon: 'recycle', label: 'RECYCLE' },
+  junk: { color: '#7a6a5a', icon: 'junk', label: 'JUNK' },
+  core: { color: '#3b332f', icon: 'core', label: 'UNSTABLE\nCORE' },
+  timebomb: { color: '#3b332f', icon: 'clock', label: 'TIME\nBOMB' },
+  cutter: { color: '#4f86b8', icon: 'cutter', label: 'WIRE\nCUTTER' },
+  echo: { color: '#6a5a8a', icon: 'mimic', label: 'MIMIC' },
+  jam: { color: '#7a5a4a', icon: 'padlock', label: 'JAM' },
+  vest: { color: '#5d6f4a', icon: 'vest', label: 'BLAST\nVEST' },
+  blindfold: { color: '#3f3a52', icon: 'blindfold', label: 'BLIND-\nFOLD' },
+  pileup: { color: '#b8534a', icon: 'pileup', label: 'PILE-UP' },
+  overtime: { color: '#a8873a', icon: 'hourglass', label: 'OVER-\nTIME' },
 };
 
 export function drawFuse(ctx: CanvasRenderingContext2D, kind: FFKind) {
   const st = FF_STYLE[kind];
   frame(ctx);
   panel(ctx, st.color);
-  const iconColor = kind === 'bomb' ? '#d26a5c' : CREAM;
+  const iconColor = kind === 'bomb' || kind === 'timebomb' ? '#d26a5c' : kind === 'core' ? '#c9a2d6' : CREAM;
   const icon = ICONS[st.icon];
   const scale = icon[0].length > 7 ? 2 : 3;
   centered(ctx, icon, iconColor, scale, 22, kind === 'bomb' ? { c: '#5a4f49', k: '#1a1513' } : { k: INK });
@@ -260,6 +295,7 @@ export function drawFuse(ctx: CanvasRenderingContext2D, kind: FFKind) {
   if (kind === 'gear' || kind === 'spring' || kind === 'wire' || kind === 'bolt' || kind === 'battery') {
     drawTinyText(ctx, cardLabel('SCRAP'), 5, 5, shade(st.color, 0.5), 1);
   }
+  if (kind === 'junk') drawTinyText(ctx, cardLabel('WILD'), 5, 5, shade(st.color, 0.5), 1);
 }
 
 /* ---------------------------------------------------- mask & bluff */

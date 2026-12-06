@@ -57,13 +57,13 @@ type AckResult<T> = { ok: true; data: T } | { ok: false; error: string; code?: E
 
 `action` is game specific and validated on the server. Examples:
 
-| Game         | Actions                                                                                                                                 |
-| ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Color Clash  | `play {cardId, color?, targetId?, callLast?}`, `draw`, `pass`, `callLast`, `catch {targetId}`                                           |
-| Fuse Frenzy  | `draw`, `play {cardId, targetId?}`, `combo {cardIds, targetId, namedKind?}`, `defuse {position}`                                        |
-| Mask & Bluff | `play {cardIds, theme?}` (theme only when leading), `pass`, `challenge`                                                                 |
-| Lucky Dig    | `draw` (dig one card), `bank`                                                                                                           |
-| Night Thief  | `choose {itemId}`, `clue {attr}`, `smoke`, `disguise {itemId}`, `investigate {targetId}`, `watch {targetId}`, `vote {targetId \| null}` |
+| Game         | Actions                                                                                                                                                                                                |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Color Clash  | `play {cardId, color?, targetId?, callLast?}`, `draw`, `pass`, `callLast`, `catch {targetId}`                                                                                                          |
+| Fuse Frenzy  | `draw`, `play {cardId, targetId?}`, `combo {cardIds, targetId, namedKind?}`, `arrange {cardIds}` (Rewire), `pick {cardId}` (Salvage), `blindplay` (Blindfold: play a random card), `defuse {position}` |
+| Mask & Bluff | `play {cardIds, theme?}` (theme only when leading), `pass`, `challenge`                                                                                                                                |
+| Lucky Dig    | `draw` (dig one card), `bank`                                                                                                                                                                          |
+| Night Thief  | `choose {itemId}`, `clue {attr}`, `smoke`, `disguise {itemId}`, `investigate {targetId}`, `watch {targetId}`, `vote {targetId \| null}`                                                                |
 
 ## Server → client
 

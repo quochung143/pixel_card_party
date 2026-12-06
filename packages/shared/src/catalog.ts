@@ -115,7 +115,7 @@ export const GAME_CATALOG: Record<GameId, GameMeta> = {
       { title: 'Winning', body: 'The last player not blown up wins. Eliminated players are ranked by elimination order.' },
       {
         title: 'Expansions',
-        body: 'The host can switch on expansion packs in the table rules. Powder Keg adds Aimed Potato (pick who takes 2 turns) and Swap Ends (swap the top and bottom cards of the deck). Toolbox adds Pickpocket (steal a random card from a player) and Scanner (secretly count the bombs in the top 5 cards). Short Circuit adds Full Stop (end your turn and every extra turn you owe), Turnaround (reverse the turn order and end your turn) and Floodlight (show everyone the top 3 cards).',
+        body: "The host can switch on expansion packs in the table rules. Powder Keg adds Aimed Potato (pick who takes 2 turns) and Swap Ends (swap the top and bottom cards of the deck). Toolbox adds Pickpocket (steal a random card from a player) and Scanner (secretly count the bombs in the top 5 cards). Short Circuit adds Full Stop (end your turn and every extra turn you owe), Turnaround (reverse the turn order and end your turn) and Floodlight (show everyone the top 3 cards). Sabotage adds Blackout (a player cannot play cards on their next turn), Scatter (a player discards 2 random cards), Spotlight (show everyone a random card from a player's hand) and Roundup (every bomb goes on top of the deck, then end your turn). Salvage Yard adds Rewire (reorder the top 3 cards), Salvage (take a card from the top 5), Recycle (everyone shuffles a random card back into the deck), Junk (wild Scrap) and the Unstable Core (put it back face up when drawn face down; drawn face up it knocks you out). Countdown adds the Time Bomb (it ticks in front of you and goes off after your next 3 draws unless you hold a Wire Cutter), the Wire Cutter (disarms a Time Bomb or saves you from a Pixel Bomb), Mimic (copy the last action card played) and Jam (a random card of a player cannot be played or used to defuse until the end of their next turn). Daredevil adds the Blast Vest (keep a drawn bomb in front of you; lose the vest and it goes off), Blindfold (a player cannot see their hand until they draw a safe card and can only play random cards), Pile-Up (the next player takes your remaining turns + 3) and Overtime (take 2 more turns, the fuse cools by 2).",
       },
     ],
     settings: [
@@ -124,6 +124,10 @@ export const GAME_CATALOG: Record<GameId, GameMeta> = {
       { key: 'expKeg', label: 'Expansion: Powder Keg', type: 'boolean', default: false },
       { key: 'expToolbox', label: 'Expansion: Toolbox', type: 'boolean', default: false },
       { key: 'expCircuit', label: 'Expansion: Short Circuit', type: 'boolean', default: false },
+      { key: 'expSabotage', label: 'Expansion: Sabotage', type: 'boolean', default: false },
+      { key: 'expYard', label: 'Expansion: Salvage Yard', type: 'boolean', default: false },
+      { key: 'expTimer', label: 'Expansion: Countdown', type: 'boolean', default: false },
+      { key: 'expDaredevil', label: 'Expansion: Daredevil', type: 'boolean', default: false },
     ],
   },
   'mask-and-bluff': {

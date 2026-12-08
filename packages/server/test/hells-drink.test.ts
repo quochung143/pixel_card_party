@@ -509,6 +509,18 @@ describe("Hell's Drink winning and leaving", () => {
     expect(m.checkGameOver(s)).toBe(false);
   });
 
+  it('without time limits only the reveal keeps a timer', () => {
+    let s = start(2, [], { timeLimits: false });
+    expect(s.phase).toBe('brew');
+    expect(m.getTimer(s)).toBeNull();
+    s = passBrew(s);
+    expect(m.getTimer(s)).toBeNull();
+    s = act(m, s, s.activeId!, { type: 'drink', glassId: s.glasses[0].id });
+    expect(m.getTimer(s)).not.toBeNull();
+    const fresh = m.initialize(P(2), { ...NO_EVENTS, timeLimits: false } as never, seededRng(1));
+    expect(m.getTimer(fresh)).toBeNull();
+  });
+
   it('rejects malformed and out-of-turn actions', () => {
     const s = start(2);
     expect(m.parseAction({ type: 'play' })).toBeNull();

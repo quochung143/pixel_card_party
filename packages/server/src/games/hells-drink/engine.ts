@@ -143,6 +143,8 @@ export interface HDState {
   mode: HDMode;
   teamBonus: 'hp' | 'card' | 'none';
   eventsOn: boolean;
+  /** false: no turn timers, the game waits for the players (the reveal still moves on) */
+  timeLimits: boolean;
   players: HDPlayer[];
   order: string[];
   dir: 1 | -1;
@@ -1183,6 +1185,7 @@ export function createHellsDrink(base: HDConfig = HD_DEFAULT_CONFIG): GameModule
         mode,
         teamBonus: bonus === 'card' || bonus === 'none' ? bonus : 'hp',
         eventsOn: settings.events !== false,
+        timeLimits: settings.timeLimits !== false,
         players: players.map((p) => newPlayer(p.id, p.name, cfg)),
         order: players.map((p) => p.id),
         dir: 1,
@@ -1486,6 +1489,8 @@ export function createHellsDrink(base: HDConfig = HD_DEFAULT_CONFIG): GameModule
     getTimer(s) {
       const t = s.cfg.timers;
       const spec = (secs: number, key: string) => ({ delayMs: secs * 1000, actor: SYSTEM, action: { type: 'timeout' }, key });
+      // without time limits only the automatic reveal step keeps a timer
+      if (s.timeLimits === false && s.phase !== 'reveal') return null;
       switch (s.phase) {
         case 'pick':
           return spec(t.pickSeconds, 'pick');

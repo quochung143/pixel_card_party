@@ -251,6 +251,8 @@ export const HD_VI: Record<string, string> = {
 
   /* ------------------------------------------------- settings, misc */
   'Game mode': 'Chế độ chơi',
+  'Time limits': 'Giới hạn thời gian',
+  'Off: nobody is rushed, the game waits for every move.': 'Tắt: không ai bị hối, ván chờ từng người hành động.',
   'Solo Survival': 'Sinh tồn cá nhân',
   'Team Battle': 'Đấu đội',
   'Starting HP': 'HP khởi đầu',

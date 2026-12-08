@@ -397,6 +397,13 @@ export const GAME_CATALOG: Record<GameId, GameMeta> = {
         ],
       },
       { key: 'startHp', label: 'Starting HP', type: 'number', default: 30, min: 15, max: 60, step: 5 },
+      {
+        key: 'timeLimits',
+        label: 'Time limits',
+        type: 'boolean',
+        default: true,
+        help: 'Off: nobody is rushed, the game waits for every move.',
+      },
       { key: 'turnSeconds', label: 'Turn timer (s)', type: 'number', default: 45, min: 15, max: 120, step: 5 },
       { key: 'brewSeconds', label: 'Brewing timer (s)', type: 'number', default: 15, min: 5, max: 60, step: 5 },
       { key: 'drawChance', label: 'Turn card draw chance (%)', type: 'number', default: 50, min: 0, max: 100, step: 10 },

@@ -54,9 +54,14 @@ export const ACHIEVEMENTS: AchievementDef[] = [
     description: 'Win a game of Punchline.',
   },
   {
+    key: 'win-hells-drink',
+    name: 'Iron Stomach',
+    description: "Win a game of Hell's Drink.",
+  },
+  {
     key: 'collector',
     name: 'Party Animal',
-    description: 'Play all six games.',
+    description: 'Play all seven games.',
     reward: { kind: 'cardBack', itemId: 'leaf' },
   },
   {

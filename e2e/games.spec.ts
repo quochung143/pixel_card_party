@@ -187,3 +187,27 @@ test('Punchline: everyone answers, votes anonymously (never for themselves) and 
   await expect(pages[0].getByTestId('game-log')).toContainText('Round 2/8');
   expect(players.flatMap((p) => p.errors)).toEqual([]);
 });
+
+test("Hell's Drink: roles are picked, the other player passes the brewing and the active player drinks", async ({ browser }) => {
+  const a = await newPlayer(browser);
+  const b = await newPlayer(browser);
+  const pages = [a.page, b.page];
+  await startMatch('hells-drink', a.page, [b.page]);
+  for (const p of pages) {
+    await p.getByRole('button', { name: 'Gambler', exact: true }).click();
+    await p.getByRole('button', { name: 'Play as Gambler' }).click();
+  }
+  await expect(a.page.getByTestId('game-log')).toContainText('The match begins!');
+  await expect(a.page.getByTestId('game-log')).toContainText(/Turn of .+: [3-6] glasses are poured/);
+
+  const other = await whoseTurn(pages, /Make your move!/);
+  await click(other, /^Pass$/);
+  const active = await whoseTurn(pages, /Your turn: drink!/);
+  await expect(active.getByRole('button', { name: 'Click a glass to drink' })).toBeDisabled();
+  await pressHidden(active, /^Glass #1/);
+  await active.getByRole('button', { name: 'Drink glass #1' }).click();
+  await expect(active.getByTestId('game-log')).toContainText(/drinks glass 1: intensity (1|5|9|10), \d+ damage/);
+  // after the reveal the turn passes: the drinker now brews for the other player
+  await whoseTurn([active], /Make your move!/, 15_000);
+  expect([...a.errors, ...b.errors]).toEqual([]);
+});

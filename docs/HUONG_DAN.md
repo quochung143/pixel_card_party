@@ -82,10 +82,11 @@ Số người chơi cần có:
 | Lucky Dig    | 2-5        |
 | Night Thief  | 4-8        |
 | Punchline    | 3-10       |
+| Hell's Drink | 2-5        |
 
 Luật chi tiết của từng trò nằm trong mục **Trò chơi** → **Luật** ngay trong game.
 
-**Gói mở rộng:** Fuse Frenzy có 7 gói mở rộng, Color Clash và Lucky Dig có 3 gói, Mask & Bluff và Night Thief có 2 gói (Punchline không có gói, thay vào đó chủ phòng chọn chủ đề câu hỏi), mỗi gói thêm lá bài mới. Khi tạo phòng, chủ phòng bật chúng trong phần luật bàn (các ô "Mở rộng: ...").
+**Gói mở rộng:** Fuse Frenzy có 7 gói mở rộng, Color Clash và Lucky Dig có 3 gói, Mask & Bluff và Night Thief có 2 gói (Punchline không có gói, thay vào đó chủ phòng chọn chủ đề câu hỏi; Hell's Drink có 10 vai trò, 12 sự kiện vòng và chế độ Đấu đội), mỗi gói thêm lá bài mới. Khi tạo phòng, chủ phòng bật chúng trong phần luật bàn (các ô "Mở rộng: ...").
 
 | Trò chơi     | Gói mở rộng                                                                                                                                                                                                                                                                                                                                           |
 | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

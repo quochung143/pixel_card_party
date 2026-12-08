@@ -330,6 +330,90 @@ export const GAME_CATALOG: Record<GameId, GameMeta> = {
       },
     ],
   },
+  'hells-drink': {
+    id: 'hells-drink',
+    name: "Hell's Drink",
+    tagline: 'Pick a glass. Pray it is a 1.',
+    description:
+      'An original party survival game in an underground tavern. Every turn you are poured 3-6 glasses with hidden intensities and must drink one: its intensity is your damage. Pick a role, inspect, swap, fake and poison the glasses with action cards, survive the round events, and be the last one (or team) standing. All drinks are fictional game stats.',
+    minPlayers: 2,
+    maxPlayers: 5,
+    minutes: '15-30',
+    accent: '#d2463c',
+    rules: [
+      {
+        title: 'Roles',
+        body: 'Everyone starts with 30 HP and secretly picks one of 10 roles (duplicates allowed). Every role has a passive and one or two active abilities with cooldowns counted in your own turns. Roles are revealed when the match starts.',
+      },
+      {
+        title: 'Glasses',
+        body: 'On your turn 3-6 glasses are poured for you. Each has a hidden intensity: 1 (40%), 5 (30%), 9 (20%) or 10 (10%). Drinking a glass deals damage equal to its intensity. At 0 HP you are knocked out.',
+      },
+      {
+        title: 'Brewing',
+        body: "While your glasses brew, every other player gets one move: an action card, a role ability, or pass. Changes they make leave a visible mark on the glass, unless they are secret (Toxic Formula, the Illusionist's first change each round).",
+      },
+      {
+        title: 'Your turn',
+        body: 'When the brewing is over you can play any number of cards and abilities, then drink one glass. Its damage is applied, then every glass of the pour is revealed. A turn timer drinks a random glass for you.',
+      },
+      {
+        title: 'Action cards',
+        body: 'Everyone starts with 1 card, draws 1 at the start of each round, and has a 50% chance to draw 1 at the start of their turn. You hold at most 4 (Card Shark: 5); the Oracle never gets cards. 24 cards in four rarities: information, glass changes, player control and defense.',
+      },
+      {
+        title: 'Ban, traps and duels',
+        body: 'When a hostile card is aimed at you or your glasses and you hold a Ban, you get a few seconds to cancel it (a Ban cannot be Banned). Reflection, Counter Attack and Last Breath are secret traps. A Solo Challenge makes two players drink one of 3 secret glasses each; whoever takes more damage loses 3 more HP.',
+      },
+      {
+        title: 'Rounds and events',
+        body: "A round ends when every living player has had a turn. If events are on, each round starts with one of 12 events: Hell's Fog, Double Hell, Blessed Table, Card Shortage, Chaos Round, Cursed Table, Mercy, Silent Round, Card Festival, Mystery Glass, Glass Storm or Unstable Mixture.",
+      },
+      {
+        title: 'Winning',
+        body: 'Solo Survival: the last player standing wins. Team Battle: teams of 1v1, 1v2, 2v2 or 2v3; the smaller team gets a bonus (5 HP or a Shield card). Teammates can shield, heal and give cards to each other. The last team with a player standing wins.',
+      },
+    ],
+    tutorial: [
+      { title: 'Pick a role', body: 'Choose one of the 10 roles at the start. Hover a role to read its passive and abilities.' },
+      {
+        title: 'Brewing',
+        body: "On another player's turn you get one move while their glasses brew: play a card, use your ability on their glasses, or pass.",
+      },
+      {
+        title: 'Drink',
+        body: 'On your turn, click a card or ability, pick its targets on the table, then click DRINK on a glass. Numbers you have seen are shown on the glasses.',
+      },
+    ],
+    settings: [
+      {
+        key: 'mode',
+        label: 'Game mode',
+        type: 'select',
+        default: 'solo',
+        options: [
+          { value: 'solo', label: 'Solo Survival' },
+          { value: 'team', label: 'Team Battle' },
+        ],
+      },
+      { key: 'startHp', label: 'Starting HP', type: 'number', default: 30, min: 15, max: 60, step: 5 },
+      { key: 'turnSeconds', label: 'Turn timer (s)', type: 'number', default: 45, min: 15, max: 120, step: 5 },
+      { key: 'brewSeconds', label: 'Brewing timer (s)', type: 'number', default: 15, min: 5, max: 60, step: 5 },
+      { key: 'drawChance', label: 'Turn card draw chance (%)', type: 'number', default: 50, min: 0, max: 100, step: 10 },
+      { key: 'events', label: 'Random round events', type: 'boolean', default: true },
+      {
+        key: 'teamBonus',
+        label: 'Smaller team bonus',
+        type: 'select',
+        default: 'hp',
+        options: [
+          { value: 'hp', label: '+5 HP' },
+          { value: 'card', label: 'A Shield card' },
+          { value: 'none', label: 'No bonus' },
+        ],
+      },
+    ],
+  },
 };
 
 export function defaultSettings(gameId: GameId): Record<string, SettingValue> {

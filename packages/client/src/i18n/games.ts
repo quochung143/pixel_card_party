@@ -228,6 +228,56 @@ const VI_GAMES: Record<GameId, GameText> = {
       { title: 'Bỏ phiếu', body: 'Bấm vào câu trả lời hài nhất ở giữa bàn. Câu của bạn được đánh dấu và không bấm được.' },
     ],
   },
+  'hells-drink': {
+    tagline: 'Chọn một ly. Cầu cho nó là số 1.',
+    description:
+      'Trò chơi sinh tồn party nguyên bản trong một quán rượu dưới lòng đất. Mỗi lượt bạn được rót 3-6 ly với độ mạnh ẩn và phải uống một ly: độ mạnh chính là sát thương bạn nhận. Chọn vai trò, dùng lá hành động để soi, đổi, tráo, làm giả và đầu độc các ly, vượt qua sự kiện mỗi vòng, và là người (hoặc đội) trụ lại cuối cùng. Mọi chỉ số đồ uống đều là giả tưởng trong game.',
+    rules: [
+      {
+        title: 'Vai trò',
+        body: 'Mọi người bắt đầu với 30 HP và bí mật chọn một trong 10 vai trò (được trùng nhau). Mỗi vai có một nội tại và một hoặc hai kỹ năng kích hoạt, hồi chiêu tính theo lượt của chính bạn. Vai trò được công bố khi trận đấu bắt đầu.',
+      },
+      {
+        title: 'Các ly',
+        body: 'Đến lượt bạn, 3-6 ly được rót ra. Mỗi ly có độ mạnh ẩn: 1 (40%), 5 (30%), 9 (20%) hoặc 10 (10%). Uống một ly gây sát thương bằng độ mạnh của nó. Về 0 HP là bị hạ gục.',
+      },
+      {
+        title: 'Lúc pha',
+        body: 'Trong lúc ly của bạn đang pha, mỗi người chơi khác được một lượt hành động: một lá bài, một kỹ năng vai trò, hoặc bỏ lượt. Thay đổi họ làm để lại dấu trên ly, trừ khi là bí mật (Công Thức Độc, lần đổi đầu tiên mỗi vòng của Ảo Thuật Gia).',
+      },
+      {
+        title: 'Lượt của bạn',
+        body: 'Hết lúc pha, bạn được dùng bao nhiêu bài và kỹ năng tùy thích, rồi uống một ly. Sát thương được tính, sau đó mọi ly của lượt rót được lật ra. Hết giờ thì một ly ngẫu nhiên được uống thay bạn.',
+      },
+      {
+        title: 'Lá hành động',
+        body: 'Mỗi người bắt đầu với 1 lá, rút 1 lá đầu mỗi vòng, và có 50% cơ hội rút 1 lá đầu lượt của mình. Bạn giữ tối đa 4 lá (Cao Thủ Bài: 5); Nhà Tiên Tri không bao giờ nhận bài. 24 lá với bốn độ hiếm: thông tin, đổi ly, khống chế người chơi và phòng thủ.',
+      },
+      {
+        title: 'Cấm, bẫy và thách đấu',
+        body: 'Khi một lá gây hại nhắm vào bạn hoặc ly của bạn và bạn đang cầm lá Cấm, bạn có vài giây để hủy nó (không thể Cấm một lá Cấm). Phản Chiếu, Phản Đòn và Hơi Thở Cuối là bẫy bí mật. Thách Đấu bắt hai người mỗi người uống một trong 3 ly bí mật; ai chịu nhiều sát thương hơn mất thêm 3 HP.',
+      },
+      {
+        title: 'Vòng và sự kiện',
+        body: 'Một vòng kết thúc khi mọi người còn sống đều đã có lượt. Nếu bật sự kiện, mỗi vòng bắt đầu bằng một trong 12 sự kiện: Sương Mù Địa Ngục, Địa Ngục Nhân Đôi, Bàn Được Ban Phước, Khan Hiếm Bài, Vòng Hỗn Loạn, Bàn Bị Nguyền, Lòng Thương Xót, Vòng Im Lặng, Lễ Hội Bài, Ly Bí Ẩn, Bão Ly hoặc Hỗn Hợp Bất Ổn.',
+      },
+      {
+        title: 'Chiến thắng',
+        body: 'Sinh tồn cá nhân: người trụ lại cuối cùng thắng. Đấu đội: chia 1v1, 1v2, 2v2 hoặc 2v3; đội ít người được thưởng (5 HP hoặc một lá Khiên). Đồng đội có thể che chắn, hồi máu và đưa bài cho nhau. Đội cuối cùng còn người đứng vững sẽ thắng.',
+      },
+    ],
+    tutorial: [
+      { title: 'Chọn vai', body: 'Chọn một trong 10 vai trò khi bắt đầu. Bấm vào từng vai để đọc nội tại và kỹ năng.' },
+      {
+        title: 'Lúc pha',
+        body: 'Ở lượt người khác, bạn có một lượt hành động trong lúc ly của họ đang pha: đánh bài, dùng kỹ năng lên ly của họ, hoặc bỏ lượt.',
+      },
+      {
+        title: 'Uống',
+        body: 'Đến lượt bạn, bấm một lá bài hoặc kỹ năng, chọn mục tiêu trên bàn, rồi chọn một ly và bấm UỐNG. Những số bạn đã soi được hiện trên ly.',
+      },
+    ],
+  },
 };
 
 export function gameText(id: GameId): GameText {

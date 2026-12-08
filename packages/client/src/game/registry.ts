@@ -6,6 +6,7 @@ import { maskAndBluffClient } from './controls/maskAndBluff';
 import { luckyDigClient } from './controls/luckyDig';
 import { nightThiefClient } from './controls/nightThief';
 import { punchlineClient } from './controls/punchline';
+import { hellsDrinkClient } from './controls/hellsDrink';
 
 /** Client-side view modules, one per game. Adding a game = add a scene + controls and register here. */
 export const CLIENT_GAMES: Record<GameId, ClientGame> = {
@@ -15,4 +16,5 @@ export const CLIENT_GAMES: Record<GameId, ClientGame> = {
   'lucky-dig': luckyDigClient,
   'night-thief': nightThiefClient,
   punchline: punchlineClient,
+  'hells-drink': hellsDrinkClient,
 };

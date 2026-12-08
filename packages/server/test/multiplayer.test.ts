@@ -393,7 +393,7 @@ describe('online match', () => {
   });
 
   it('every game module can start a match online', async () => {
-    for (const gameId of ['fuse-frenzy', 'mask-and-bluff', 'lucky-dig', 'night-thief', 'punchline'] as const) {
+    for (const gameId of ['fuse-frenzy', 'mask-and-bluff', 'lucky-dig', 'night-thief', 'punchline', 'hells-drink'] as const) {
       const n = Math.max(3, GAME_CATALOG[gameId].minPlayers);
       const users = await Promise.all(Array.from({ length: n }, () => register()));
       const socks = await Promise.all(users.map((u) => client(u.token)));

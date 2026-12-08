@@ -43,6 +43,14 @@ const ART: Record<GameId, { bg: string; cards: { color: string; icon?: keyof typ
       { color: '#4f86b8', icon: 'eye' },
     ],
   },
+  'hells-drink': {
+    bg: '#2a1d33',
+    cards: [
+      { color: '#7a4a8a', icon: 'hdGoblet' },
+      { color: '#d2463c', icon: 'hdSkull' },
+      { color: '#b8862e', icon: 'hdDice' },
+    ],
+  },
   punchline: {
     bg: '#5a3a3a',
     cards: [

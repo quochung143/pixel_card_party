@@ -8,6 +8,7 @@ import { FF_CARD_INFO, type FFKind } from './games/fuse-frenzy';
 import { MB_NAMES, type MBMask } from './games/mask-and-bluff';
 import { LD_INFO, type LDKind } from './games/lucky-dig';
 import { NT_KIND_ATTRS, NT_KIND_NAMES, type NTColor, type NTKind, type NTRole } from './games/night-thief';
+import { HD_CARDS, HD_CARD_KINDS, HD_DEFAULT_CONFIG, type HDCardKind } from './games/hells-drink';
 import type { GameId, SettingValue } from './types';
 
 export interface ExpansionPack {
@@ -24,7 +25,8 @@ export type CardFace =
   | { game: 'mask-and-bluff'; mask: MBMask }
   | { game: 'lucky-dig'; kind: LDKind; value: number }
   | { game: 'night-thief'; kind: NTRole | NTKind | 'smoke' | 'disguise'; color?: NTColor }
-  | { game: 'punchline'; kind: 'prompt' | 'answer' };
+  | { game: 'punchline'; kind: 'prompt' | 'answer' }
+  | { game: 'hells-drink'; kind: HDCardKind };
 
 export interface LibraryCard {
   id: string;
@@ -151,6 +153,7 @@ export const EXPANSIONS: Record<GameId, ExpansionPack[]> = {
     },
   ],
   punchline: [],
+  'hells-drink': [],
 };
 
 /** true when the pack is switched on in the given room settings */
@@ -397,4 +400,12 @@ export const CARD_LIBRARY: Record<GameId, LibraryCard[]> = {
       face: { game: 'punchline', kind: 'answer' },
     },
   ],
+  'hells-drink': HD_CARD_KINDS.map((kind) => ({
+    id: kind,
+    pack: 'base',
+    name: HD_CARDS[kind].name,
+    text: HD_CARDS[kind].text,
+    count: `x${HD_DEFAULT_CONFIG.rarityCopies[HD_CARDS[kind].rarity]}`,
+    face: { game: 'hells-drink', kind },
+  })),
 };

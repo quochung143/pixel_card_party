@@ -2,7 +2,10 @@
  * Vietnamese dictionary. Keys are the English source strings used with t('...'),
  * plus fixed strings the server sends (errors, achievements) which go through tx().
  */
+import { HD_VI } from './hellsDrink';
+
 export const VI: Record<string, string> = {
+  ...HD_VI,
   /* ------------------------------------------------------------ navigation */
   Lobby: 'Sảnh',
   Games: 'Trò chơi',

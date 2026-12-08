@@ -2,8 +2,8 @@
  * Procedural pixel-art card faces and backs (pure canvas drawing, shared by
  * Phaser textures and React previews). All artwork is original.
  */
-import type { CardBack, CCCard, FFKind, LDKind, MBMask, NTColor, NTKind } from '@pixel/shared';
-import { NT_KIND_ATTRS } from '@pixel/shared';
+import type { CardBack, CCCard, FFKind, HDCardKind, HDIntensity, HDRoleId, LDKind, MBMask, NTColor, NTKind } from '@pixel/shared';
+import { HD_CARDS, HD_ROLES, NT_KIND_ATTRS } from '@pixel/shared';
 import { AVATARS, ICONS, drawSprite, shade, type Sprite } from './sprites';
 import { drawTinyText, tinyTextWidth } from './tinyfont';
 import { currentLang } from '../i18n';
@@ -403,6 +403,119 @@ export function drawPunch(ctx: CanvasRenderingContext2D, kind: 'prompt' | 'answe
   panel(ctx, '#b8734a');
   centered(ctx, ICONS.bubble, CREAM, 3, 22);
   shadowText(ctx, cardLabel('REPLY'), CW / 2, CH - 12, 1);
+}
+
+/* ---------------------------------------------------------- hell's drink */
+const HD_CATEGORY_HEX = { info: '#3f6f9c', glass: '#7a4a8a', control: '#b8862e', defense: '#4f7a45' } as const;
+const HD_RARITY_HEX = { common: '#a89a8c', rare: '#7fb2d9', epic: '#c9a2d6', legendary: '#ecc864' } as const;
+/** liquid color by intensity (null: unknown) */
+export const HD_LIQUID: Record<string, string> = { unknown: '#6a3a7a', 1: '#8fb573', 5: '#e6c86e', 9: '#e8743c', 10: '#d2463c' };
+
+const HD_LABEL: Record<HDCardKind, [string, string]> = {
+  inspector: ['INSPECT', 'SOI LY'],
+  'double-vision': ['DOUBLE\nVISION', 'NHIN\nKEP'],
+  'mind-reader': ['MIND\nREADER', 'DOC\nY NGHI'],
+  'fake-info': ['FAKE\nINFO', 'TIN\nGIA'],
+  purify: ['PURIFY', 'THANH\nLOC'],
+  injection: ['HELL\nSHOT', 'TIEM\nDOC'],
+  exchange: ['EXCHANGE', 'DOI LY'],
+  chaos: ['CHAOS', 'HON\nLOAN'],
+  'holy-water': ['HOLY\nWATER', 'NUOC\nTHANH'],
+  devil: ['DEVIL', 'KHE UOC\nQUY'],
+  contamination: ['CONTAM-\nINATE', 'LAY\nNHIEM'],
+  dilution: ['DILUTE', 'PHA\nLOANG'],
+  challenge: ['DUEL', 'THACH\nDAU'],
+  forced: ['FORCED', 'EP\nCHON'],
+  skip: ['SKIP', 'BO LUOT'],
+  reverse: ['REVERSE', 'DAO\nCHIEU'],
+  'swap-fate': ['SWAP\nFATE', 'DOI\nSO'],
+  lock: ['LOCK', 'KHOA'],
+  ban: ['BAN', 'CAM'],
+  shield: ['SHIELD', 'KHIEN'],
+  reflection: ['REFLECT', 'PHAN\nCHIEU'],
+  'second-chance': ['2ND\nCHANCE', 'CO HOI\n2'],
+  'last-breath': ['LAST\nBREATH', 'HOI THO\nCUOI'],
+  counter: ['COUNTER', 'PHAN\nDON'],
+};
+
+/** an icon key from the shared definitions: Hell's Drink icons are stored as hdName */
+export function hdIcon(key: string): Sprite {
+  if (key === 'lock') return ICONS.padlock;
+  return ICONS[`hd${key[0].toUpperCase()}${key.slice(1)}`] ?? ICONS[key] ?? ICONS.hdQuestion;
+}
+
+/** an action card face: category color, rarity stripe, icon and a short label */
+export function drawHellCard(ctx: CanvasRenderingContext2D, kind: HDCardKind) {
+  const def = HD_CARDS[kind];
+  frame(ctx, '#2b1d2e');
+  panel(ctx, HD_CATEGORY_HEX[def.category]);
+  ctx.fillStyle = HD_RARITY_HEX[def.rarity];
+  ctx.fillRect(3, 3, CW - 6, 3);
+  ctx.fillStyle = CREAM;
+  ctx.fillRect(8, 10, CW - 16, 22);
+  centered(ctx, hdIcon(def.icon), HD_CATEGORY_HEX[def.category], 2, 21);
+  const label = HD_LABEL[kind][currentLang() === 'vi' ? 1 : 0].split('\n');
+  label.forEach((line, i) => shadowText(ctx, line, CW / 2, CH - 17 + i * 7 - (label.length === 1 ? -3 : 0), 1));
+}
+
+/** a role tile for the pick screen and the seat badges */
+export function drawHellRole(ctx: CanvasRenderingContext2D, role: HDRoleId) {
+  const def = HD_ROLES[role];
+  frame(ctx, '#2b1d2e');
+  panel(ctx, def.color);
+  centered(ctx, hdIcon(def.icon), CREAM, 3, 24);
+}
+
+/**
+ * A goblet on a CW x CH canvas. value: the intensity you know (null = unknown liquid).
+ * empty: already drunk. dim: cannot be picked (forced pair).
+ */
+export function drawGlass(ctx: CanvasRenderingContext2D, value: HDIntensity | null, empty = false, dim = false) {
+  ctx.clearRect(0, 0, CW, CH);
+  const liquid = empty ? null : HD_LIQUID[value === null ? 'unknown' : String(value)];
+  const ink = INK;
+  const glass = dim ? '#5a4d5e' : '#c9bfd6';
+  // bowl
+  const bowl = [
+    [6, 8, 28],
+    [6, 10, 28],
+    [7, 12, 26],
+    [7, 14, 26],
+    [8, 16, 24],
+    [9, 18, 22],
+    [10, 20, 20],
+    [12, 22, 16],
+    [14, 24, 12],
+  ];
+  ctx.fillStyle = ink;
+  ctx.fillRect(5, 6, 30, 2);
+  for (const [x, y, w] of bowl) {
+    ctx.fillStyle = ink;
+    ctx.fillRect(x - 1, y, w + 2, 2);
+    ctx.fillStyle = glass;
+    ctx.fillRect(x, y, w, 2);
+  }
+  if (liquid) {
+    for (const [x, y, w] of bowl.slice(2)) {
+      ctx.fillStyle = dim ? shade(liquid, -0.45) : liquid;
+      ctx.fillRect(x + 1, y, w - 2, 2);
+    }
+    ctx.fillStyle = 'rgba(255,255,255,0.35)';
+    ctx.fillRect(10, 13, 3, 6);
+  }
+  // stem and foot
+  ctx.fillStyle = ink;
+  ctx.fillRect(18, 26, 4, 14);
+  ctx.fillRect(10, 40, 20, 4);
+  ctx.fillStyle = glass;
+  ctx.fillRect(19, 26, 2, 14);
+  ctx.fillRect(11, 41, 18, 2);
+  if (value !== null && !empty) {
+    const txt = String(value);
+    drawTinyText(ctx, txt, CW / 2 + 1, 15, INK, 2, 'center');
+    drawTinyText(ctx, txt, CW / 2, 14, CREAM, 2, 'center');
+  }
+  if (empty) shadowText(ctx, currentLang() === 'vi' ? 'CAN' : 'EMPTY', CW / 2, 50, 1);
 }
 
 /* ---------------------------------------------------------- avatars */

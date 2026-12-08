@@ -128,6 +128,8 @@ export function ldCard(s: string) {
   return s.replace(/^(\w+)/, (k) => LD_NAME(k));
 }
 
+import { hdName } from './hellsDrink';
+
 /* -------------------------------------------------------------- patterns */
 type Rule = [RegExp, (m: RegExpExecArray) => string];
 const r = (src: string, fn: (m: RegExpExecArray) => string): Rule => [new RegExp(`^${src}$`, 'i'), fn];
@@ -136,7 +138,12 @@ const N = '(.+?)'; // a player name
 /** "A, B and C" -> "A, B và C" */
 const plAnd = (s: string) => s.replace(/ and ([^,]+)$/, ' và $1');
 
+const HD_TEAM = words({ crimson: 'Đỏ Thẫm', gold: 'Vàng Kim' });
+
 export const SERVER_PATTERNS: Rule[] = [
+  /* ---- Hell's Drink (before the generic "X wins!") */
+  r(`Team (Crimson|Gold) wins!?`, (m) => `Đội ${HD_TEAM(m[1])} thắng!`),
+  r(`Team (Crimson|Gold) wins\\. MVP: ${N}`, (m) => `Đội ${HD_TEAM(m[1])} thắng. MVP: ${m[2]}`),
   /* ---- room / chat */
   r(`Match started with (\\d+) players?`, (m) => `Ván đấu bắt đầu với ${m[1]} người chơi`),
   r(`${N} joined`, (m) => `${m[1]} đã vào phòng`),
@@ -338,4 +345,53 @@ export const SERVER_PATTERNS: Rule[] = [
     `(Villager|Thief|Accomplice|Watchman)( \\((arrested|left)\\))?`,
     (m) => `${NT_ROLE(m[1])}${m[3] ? (m[3] === 'left' ? ' (đã rời)' : ' (bị bắt)') : ''}`,
   ),
+  /* ---- Hell's Drink */
+  r(`${N} is the last one standing\\. MVP: ${N}`, (m) => `${m[1]} là người trụ lại cuối cùng. MVP: ${m[2]}`),
+  r(`${N} go down together\\. MVP: ${N}`, (m) => `${plAnd(m[1])} cùng gục ngã. MVP: ${m[2]}`),
+  r(`Nobody survives(?:\\.\\.\\.)?(?:\\. MVP: ${N})?`, (m) => `Không ai sống sót...${m[1] ? ` MVP: ${m[1]}` : ''}`),
+  r(`${N} is the last one standing`, (m) => `${m[1]} là người trụ lại cuối cùng`),
+  r(`(\\d+) HP left`, (m) => `Còn ${m[1]} HP`),
+  r(`Knocked out #(\\d+)`, (m) => `Bị hạ gục thứ ${m[1]}`),
+  r(`Left the game`, () => 'Đã rời ván'),
+  r(`The match begins!`, () => 'Trận đấu bắt đầu!'),
+  r(`${N} is the (.+)`, (m) => `${m[1]} là ${hdName(m[2])}`),
+  r(`Round (\\d+) begins`, (m) => `Vòng ${m[1]} bắt đầu`),
+  r(`Round (\\d+): (.+)`, (m) => `Vòng ${m[1]}: ${hdName(m[2])}`),
+  r(`Turn of ${N}: (\\d+) glasses are poured`, (m) => `Lượt của ${m[1]}: rót ${m[2]} ly`),
+  r(`${N} draws a card`, (m) => `${m[1]} rút một lá bài`),
+  r(`${N} must drink glass (\\d+) or (\\d+)`, (m) => `${m[1]} phải uống ly ${m[2]} hoặc ${m[3]}`),
+  r(`${N} drinks glass (\\d+): intensity (\\d+), (\\d+) damage`, (m) => `${m[1]} uống ly ${m[2]}: độ mạnh ${m[3]}, ${m[4]} sát thương`),
+  r(`Time is up: ${N} drinks a random glass`, (m) => `Hết giờ: ${m[1]} uống một ly ngẫu nhiên`),
+  r(`${N}'s Lucky Charm softens the 10`, (m) => `Bùa May của ${m[1]} làm dịu ly 10`),
+  r(`Double or Nothing: nothing!`, () => 'Gấp Đôi Hoặc Không: không mất gì!'),
+  r(`Double or Nothing: double!`, () => 'Gấp Đôi Hoặc Không: gấp đôi!'),
+  r(`${N} is knocked out!`, (m) => `${m[1]} bị hạ gục!`),
+  r(`${N} is saved by Last Breath!`, (m) => `${m[1]} được Hơi Thở Cuối cứu!`),
+  r(`${N} restores (\\d+) HP`, (m) => `${m[1]} hồi ${m[2]} HP`),
+  r(`${N} loses the duel and (\\d+) more HP`, (m) => `${m[1]} thua trận thách đấu và mất thêm ${m[2]} HP`),
+  r(`${N} loses (\\d+) HP`, (m) => `${m[1]} mất ${m[2]} HP`),
+  r(`The turn order is shuffled`, () => 'Thứ tự lượt bị xáo trộn'),
+  r(`The turn order is reversed`, () => 'Thứ tự lượt bị đảo ngược'),
+  r(`${N} and ${N} swap places in the turn order`, (m) => `${m[1]} và ${m[2]} đổi chỗ trong thứ tự lượt`),
+  r(`The mixture bubbles\\.\\.\\.`, () => 'Hỗn hợp sủi bọt...'),
+  r(`The brewing is over`, () => 'Hết thời gian pha'),
+  r(`${N}'s Reflection bounces (.+) back at ${N}!`, (m) => `Phản Chiếu của ${m[1]} bật ${hdName(m[2])} ngược về ${m[3]}!`),
+  r(`${N}'s Counter Attack hits ${N}!`, (m) => `Phản Đòn của ${m[1]} đánh trúng ${m[2]}!`),
+  r(`${N} Bans ${N}'s (.+)!`, (m) => `${m[1]} Cấm ${hdName(m[3])} của ${m[2]}!`),
+  r(`${N} steals a card from ${N}`, (m) => `${m[1]} trộm một lá bài của ${m[2]}`),
+  r(`${N} gives a card to ${N}`, (m) => `${m[1]} đưa một lá bài cho ${m[2]}`),
+  r(`Solo Challenge: ${N} takes (\\d+), ${N} takes (\\d+)`, (m) => `Thách Đấu: ${m[1]} nhận ${m[2]}, ${m[3]} nhận ${m[4]}`),
+  r(`The duel is a tie`, () => 'Trận thách đấu hòa'),
+  r(`${N}'s prediction is right!`, (m) => `${m[1]} đoán đúng!`),
+  r(`${N}'s prediction is wrong`, (m) => `${m[1]} đoán sai`),
+  r(`${N} skips the drink`, (m) => `${m[1]} bỏ qua lượt uống`),
+  r(`${N} plays a secret card`, (m) => `${m[1]} đánh một lá bài bí mật`),
+  r(`${N} made a secret move`, (m) => `${m[1]} đã hành động bí mật`),
+  r(`${N} plays (.+) on ${N}`, (m) => `${m[1]} dùng ${hdName(m[2])} lên ${m[3]}`),
+  r(`${N} plays (.+)`, (m) => `${m[1]} dùng ${hdName(m[2])}`),
+  r(`${N} uses (.+) on ${N}`, (m) => `${m[1]} dùng ${hdName(m[2])} lên ${m[3]}`),
+  r(`${N} uses (.+)`, (m) => `${m[1]} dùng ${hdName(m[2])}`),
+  r(`(.+) fizzles`, (m) => `${hdName(m[1])} tan biến`),
+  r(`${N} left the game`, (m) => `${m[1]} đã rời ván`),
+  r(`Nobody survives`, () => 'Không ai sống sót'),
 ];

@@ -9,10 +9,12 @@ import {
   type CCCard,
   type FFKind,
   type GameId,
+  type HDCardKind,
   type LDKind,
   type MBMask,
   type NTColor,
   NT_COLOR_NAMES,
+  HD_CARDS,
 } from '@pixel/shared';
 import { t } from '../i18n';
 
@@ -55,6 +57,14 @@ export function ntInfo(kind: string, color?: NTColor | null): CardInfo {
   return color ? { ...base, name: t('{color} {kind}', { color: t(NT_COLOR_NAMES[color]), kind: base.name }) } : base;
 }
 
+const HD_RARITY_NAMES = { common: 'Common', rare: 'Rare', epic: 'Epic', legendary: 'Legendary' } as const;
+
+/** a Hell's Drink action card; the rarity is shown where other games show the pack */
+export function hdInfo(kind: HDCardKind): CardInfo {
+  const def = HD_CARDS[kind];
+  return { name: t(def.name), text: t(def.text), pack: t(HD_RARITY_NAMES[def.rarity]) };
+}
+
 /** hover text for a card id in the current game snapshot (hand, discard, peek...) */
 export function describeCardFor(gameId: GameId, card: unknown): CardInfo | null {
   if (!card || typeof card !== 'object') return null;
@@ -65,6 +75,7 @@ export function describeCardFor(gameId: GameId, card: unknown): CardInfo | null 
     const c = card as { kind: string; color?: NTColor };
     return ntInfo(c.kind, c.color);
   }
+  if (gameId === 'hells-drink' && 'kind' in card) return hdInfo((card as { kind: HDCardKind }).kind);
   if (gameId === 'lucky-dig' && 'kind' in card) {
     const c = card as { kind: LDKind; value: number };
     const i = ldInfo(c.kind);

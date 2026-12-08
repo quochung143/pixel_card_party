@@ -43,6 +43,14 @@ const ART: Record<GameId, { bg: string; cards: { color: string; icon?: keyof typ
       { color: '#4f86b8', icon: 'eye' },
     ],
   },
+  punchline: {
+    bg: '#5a3a3a',
+    cards: [
+      { color: '#3b332f', icon: 'blank' },
+      { color: '#e8a87c', icon: 'laugh' },
+      { color: '#6f9a58', icon: 'bubble' },
+    ],
+  },
 };
 
 export function GameArt({ gameId, height = 120, scale = 1 }: { gameId: GameId; height?: number; scale?: number }) {

@@ -133,6 +133,9 @@ type Rule = [RegExp, (m: RegExpExecArray) => string];
 const r = (src: string, fn: (m: RegExpExecArray) => string): Rule => [new RegExp(`^${src}$`, 'i'), fn];
 const N = '(.+?)'; // a player name
 
+/** "A, B and C" -> "A, B và C" */
+const plAnd = (s: string) => s.replace(/ and ([^,]+)$/, ' và $1');
+
 export const SERVER_PATTERNS: Rule[] = [
   /* ---- room / chat */
   r(`Match started with (\\d+) players?`, (m) => `Ván đấu bắt đầu với ${m[1]} người chơi`),
@@ -249,6 +252,22 @@ export const SERVER_PATTERNS: Rule[] = [
   r(`Blown up #(\\d+)`, (m) => `Nổ tung thứ ${m[1]}`),
   r(`Everyone blew up`, () => 'Tất cả đều nổ tung'),
   r(`(.+) cannot be played on its own`, (m) => `Không thể chơi riêng lá ${FF_NAME(m[1])}`),
+
+  /* ---- Punchline */
+  r(`Round (\\d+)/(\\d+): a new prompt`, (m) => `Vòng ${m[1]}/${m[2]}: thẻ chủ đề mới`),
+  r(`Not enough answers: the round is cancelled and scores nothing`, () => 'Không đủ câu trả lời: vòng này bị hủy và không tính điểm'),
+  r(`Time is up! Vote for the funniest answer`, () => 'Hết giờ! Hãy bầu cho câu trả lời hài nhất'),
+  r(`Everyone has answered! Vote for the funniest answer`, () => 'Mọi người đã trả lời! Hãy bầu cho câu trả lời hài nhất'),
+  r(`Nobody got a vote this round`, () => 'Vòng này không ai được phiếu nào'),
+  r(`${N} takes the round with (\\d+) votes?!`, (m) => `${m[1]} thắng vòng này với ${m[2]} phiếu!`),
+  r(`(.+) tie with (\\d+) votes? each`, (m) => `${plAnd(m[1])} hòa nhau, mỗi người ${m[2]} phiếu`),
+  r(`(.+) share the win with (\\d+) points?!`, (m) => `${plAnd(m[1])} đồng hạng nhất với ${m[2]} điểm!`),
+  r(`${N} wins with (\\d+) points?!`, (m) => `${m[1]} thắng với ${m[2]} điểm!`),
+  r(`Not enough players left: the game ends`, () => 'Không còn đủ người chơi: ván đấu kết thúc'),
+  r(`(.+) share the crown`, (m) => `${plAnd(m[1])} cùng chia vương miện`),
+  r(`${N} was the funniest at the table`, (m) => `${m[1]} là người hài hước nhất bàn`),
+  r(`(\\d+) points?( \\(left\\))?`, (m) => `${m[1]} điểm${m[2] ? ' (đã rời)' : ''}`),
+  r(`Pick exactly (\\d+) answer cards`, (m) => `Hãy chọn đúng ${m[1]} thẻ trả lời`),
 
   /* ---- Mask & Bluff */
   r(

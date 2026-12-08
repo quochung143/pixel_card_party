@@ -85,6 +85,8 @@ const VI_CARD_LABEL: Record<string, string> = {
   'BLIND-\nFOLD': 'BIT MAT',
   'PILE-UP': 'DON DAP',
   'OVER-\nTIME': 'TANG CA',
+  PROMPT: 'CHU DE',
+  REPLY: 'TRA LOI',
   CHEST: 'RUONG',
   GLOVE: 'GANG',
   FLUTE: 'SAO',
@@ -386,6 +388,21 @@ export function drawNight(ctx: CanvasRenderingContext2D, kind: string, color?: N
   shadowText(ctx, cardLabel(attrs.material.toUpperCase()), 5, 5, 1, 'left');
   shadowText(ctx, cardLabel(attrs.size === 'small' ? 'SM' : 'LG'), CW - 5, 5, 1, 'right');
   shadowText(ctx, cardLabel(kind.toUpperCase()), CW / 2, CH - 11, 1);
+}
+
+/* ---------------------------------------------------------- punchline */
+/** library face of a Punchline card type: a dark prompt card or a cream answer card */
+export function drawPunch(ctx: CanvasRenderingContext2D, kind: 'prompt' | 'answer') {
+  frame(ctx);
+  if (kind === 'prompt') {
+    panel(ctx, '#3b332f');
+    centered(ctx, ICONS.blank, '#ecc864', 3, 22);
+    shadowText(ctx, cardLabel('PROMPT'), CW / 2, CH - 12, 1);
+    return;
+  }
+  panel(ctx, '#b8734a');
+  centered(ctx, ICONS.bubble, CREAM, 3, 22);
+  shadowText(ctx, cardLabel('REPLY'), CW / 2, CH - 12, 1);
 }
 
 /* ---------------------------------------------------------- avatars */

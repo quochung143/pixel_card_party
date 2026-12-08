@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { newPlayer, startMatch } from './helpers';
+import { newPlayer, pressHidden, startMatch } from './helpers';
 
 const status = async (p: Page) => (await p.getByTestId('turn-status').textContent()) ?? '';
 const gameOver = (p: Page) => p.getByRole('dialog').filter({ hasText: /Victory|Game over/ });
@@ -149,5 +149,41 @@ test('Night Thief: a night of clues, investigations and a vote, with one player 
   for (const p of pages) await p.getByRole('button', { name: 'Nobody', exact: true }).click();
   await expect(pages[0].getByTestId('game-log')).toContainText('nobody is arrested');
   await expect(pages[0].getByTestId('game-log')).toContainText('Night 2 falls');
+  expect(players.flatMap((p) => p.errors)).toEqual([]);
+});
+
+test('Punchline: everyone answers, votes anonymously (never for themselves) and the next round starts', async ({ browser }) => {
+  const players = [await newPlayer(browser), await newPlayer(browser), await newPlayer(browser)];
+  const pages = players.map((p) => p.page);
+  await startMatch('punchline', pages[0], pages.slice(1));
+
+  for (const p of pages) {
+    const submit = p.getByRole('button', { name: /^Submit \(/ });
+    await expect(submit).toBeVisible();
+    const need = Number(/\/(\d)\)/.exec((await submit.textContent()) ?? '')![1]);
+    for (let i = 0; i < need; i++)
+      await p
+        .getByRole('button', { name: /^Select / })
+        .nth(i)
+        .dispatchEvent('click');
+    await expect(submit).toBeEnabled();
+    await submit.click();
+    // the last answer opens the vote right away
+    await expect(p.getByText('Answer sent. Waiting for the others...').or(p.getByText(/^Click the funniest answer/))).toBeVisible({
+      timeout: 5000,
+    });
+  }
+  await expect(pages[0].getByTestId('game-log')).toContainText('Everyone has answered!');
+
+  for (const p of pages) {
+    // two answers to pick from: my own is not offered
+    await expect(p.getByRole('button', { name: /^Vote for: / })).toHaveCount(2);
+    await pressHidden(p, /^Vote for: /);
+    await expect(p.getByText('Vote cast. Waiting for the others...').or(p.getByText(/^Best answer/))).toBeVisible({ timeout: 5000 });
+  }
+  await expect(pages[0].getByTestId('game-log')).toContainText(/takes the round|tie with/);
+  await expect(pages[0].getByText(/^Scores: /)).toContainText(/\d/);
+  for (const p of pages) await p.getByRole('button', { name: 'Next round' }).click();
+  await expect(pages[0].getByTestId('game-log')).toContainText('Round 2/8');
   expect(players.flatMap((p) => p.errors)).toEqual([]);
 });

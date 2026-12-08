@@ -87,9 +87,28 @@ A social deduction game. Every player holds three items, each a mix of **color**
 | Leaving      | A player who leaves is out, like an arrested player; if no thief is left the village wins.                                     |
 | Ranking      | The winning side shares first place; the others share second.                                                                  |
 
+## Punchline (3–10) — original
+
+A fill-in-the-blank party game with a Vietnamese content pack: 200 prompt cards in 20 topics and 800 answer cards ([`packages/shared/src/data/punchline/`](../packages/shared/src/data/punchline/)). The pack is validated when it loads (unique ids, known topics, `blank_count` matching the `____` in the text) by [`punchline-cards.ts`](../packages/shared/src/games/punchline-cards.ts). It is a separate entry point (`@pixel/shared/punchline-cards`), so the client downloads the card texts only on the Card library page; at the table the server sends the cards in play.
+
+- Everyone holds 7 answer cards. Each round reveals a prompt; everyone submits one answer card face down (two, in order, for the 4 prompts with two blanks).
+- When everyone has answered, or the answer timer runs out, the answers are shuffled and shown without authors. Everyone votes once for an answer that is not their own.
+- Every vote is 1 point for its author. Authors, votes and scores are revealed when the vote closes. After the results (15 s, or when everyone presses Next) everyone draws back up to 7.
+- After the last round the highest score wins.
+
+| Question    | Decision                                                                                                                                                                 |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Vote checks | All on the server: voter in the game, phase is VOTE, the answer belongs to this round, not the voter's own, at most one vote per voter per round (a map voter → answer). |
+| Anonymity   | While voting, answers carry ids `r<round>-<n>` given after shuffling; authors and vote counts are only in the public state from the results on.                          |
+| Timeout     | Answer: lock the answers that are in (players who did not answer skip the round but still vote). Vote: count the votes cast. Results: next round.                        |
+| Too few     | A round with fewer than 2 answers is cancelled, scores nothing, and the lone answer goes back to its owner.                                                              |
+| Ties        | Tied answers keep their real votes; no bonus. Equal final scores share a place.                                                                                          |
+| Leaving     | An answer already submitted stays in the round; the rest of the hand is discarded. Under 3 players the match ends. Players who left rank last.                           |
+| Settings    | `rounds` (3–15), `submitSeconds`, `voteSeconds`, `topic` (`all` or one of the 20 topics; prompts come around again when a topic runs out).                               |
+
 ## Expansion packs
 
-Every game has optional packs (seven for Fuse Frenzy, three for Color Clash and Lucky Dig, two for the others), switched on by boolean room settings (`expStorm`, `expSwap`, `expChaos`, `expKeg`, `expToolbox`, `expCircuit`, `expSabotage`, `expYard`, `expTimer`, `expDaredevil`, `expMasquerade`, `expShop`, `expDeep`, `expCharms`, `expRivals`, `expWatch`, `expTricks`). All packs are original designs. Pack data and the rules text of every card live in [`packages/shared/src/library.ts`](../packages/shared/src/library.ts), which drives the engines, the Card library page and the hover tooltips.
+Every game has optional packs (seven for Fuse Frenzy, three for Color Clash and Lucky Dig, two for Mask & Bluff and Night Thief; Punchline has none), switched on by boolean room settings (`expStorm`, `expSwap`, `expChaos`, `expKeg`, `expToolbox`, `expCircuit`, `expSabotage`, `expYard`, `expTimer`, `expDaredevil`, `expMasquerade`, `expShop`, `expDeep`, `expCharms`, `expRivals`, `expWatch`, `expTricks`). All packs are original designs. Pack data and the rules text of every card live in [`packages/shared/src/library.ts`](../packages/shared/src/library.ts), which drives the engines, the Card library page and the hover tooltips.
 
 | Game         | Pack          | Cards                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | ------------ | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

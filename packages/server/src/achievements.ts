@@ -49,9 +49,14 @@ export const ACHIEVEMENTS: AchievementDef[] = [
     reward: { kind: 'cardBack', itemId: 'moon' },
   },
   {
+    key: 'win-punchline',
+    name: 'Crowd Favorite',
+    description: 'Win a game of Punchline.',
+  },
+  {
     key: 'collector',
     name: 'Party Animal',
-    description: 'Play all five games.',
+    description: 'Play all six games.',
     reward: { kind: 'cardBack', itemId: 'leaf' },
   },
   {

@@ -7,3 +7,4 @@ export * from './games/fuse-frenzy';
 export * from './games/mask-and-bluff';
 export * from './games/lucky-dig';
 export * from './games/night-thief';
+export * from './games/punchline';

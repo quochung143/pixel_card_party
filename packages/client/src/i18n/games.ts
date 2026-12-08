@@ -198,6 +198,36 @@ const VI_GAMES: Record<GameId, GameText> = {
       { title: 'Điều tra và bỏ phiếu', body: 'Bấm vào một người để điều tra, rồi bàn bạc trong khung chat và bỏ phiếu bắt kẻ trộm.' },
     ],
   },
+  punchline: {
+    tagline: 'Điền vào chỗ trống. Làm cả bàn bật cười.',
+    description:
+      'Trò chơi party điền vào chỗ trống nguyên bản. Mọi người cùng trả lời một thẻ chủ đề bằng thẻ trả lời trên tay, các câu trả lời được hiện ẩn danh và cả bàn bỏ phiếu cho câu hài nhất. Mỗi phiếu là một điểm cho tác giả. Thẻ bài bằng tiếng Việt.',
+    rules: [
+      {
+        title: 'Trả lời chủ đề',
+        body: 'Mỗi người cầm 7 thẻ trả lời. Mỗi vòng lật một thẻ chủ đề có chỗ trống (____). Chọn thẻ trả lời hợp nhất và nộp úp. Chủ đề có hai chỗ trống thì nộp hai thẻ, theo thứ tự. Hết mỗi vòng bạn được rút lại cho đủ 7 thẻ.',
+      },
+      {
+        title: 'Bỏ phiếu',
+        body: 'Khi mọi người đã trả lời (hoặc hết giờ), các câu trả lời được xáo trộn và hiện ra không kèm tên. Mỗi người bỏ phiếu cho câu mình thích nhất. Bạn không được bầu cho câu của chính mình, và mỗi vòng chỉ được bầu một lần.',
+      },
+      {
+        title: 'Tính điểm',
+        body: 'Mỗi phiếu là 1 điểm cho tác giả câu trả lời đó. Khi đóng phiếu, tác giả, số phiếu và bảng điểm mới được công bố. Các câu hòa phiếu giữ nguyên số phiếu thật, không cộng thưởng. Vòng có ít hơn hai câu trả lời sẽ bị hủy và không tính điểm.',
+      },
+      {
+        title: 'Chiến thắng',
+        body: 'Sau vòng cuối, người nhiều điểm nhất thắng. Những người bằng điểm thì đồng hạng.',
+      },
+    ],
+    tutorial: [
+      {
+        title: 'Bài trên tay',
+        body: 'Thẻ trả lời của bạn nằm ở dưới cùng. Bấm một thẻ (hoặc hai thẻ nếu chủ đề có hai chỗ trống), rồi nhấn Nộp.',
+      },
+      { title: 'Bỏ phiếu', body: 'Bấm vào câu trả lời hài nhất ở giữa bàn. Câu của bạn được đánh dấu và không bấm được.' },
+    ],
+  },
 };
 
 export function gameText(id: GameId): GameText {

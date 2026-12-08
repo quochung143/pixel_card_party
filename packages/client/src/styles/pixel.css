@@ -1177,3 +1177,35 @@ html[lang='vi'] .card-tip-name {
     transition: none;
   }
 }
+
+/* Punchline collection */
+.pl-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 10px;
+}
+.pl-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 96px;
+  padding: 10px 12px;
+  border: 3px solid var(--ink, #2b2522);
+  box-shadow: 3px 4px 0 rgba(0, 0, 0, 0.25);
+  font-size: 14px;
+  line-height: 1.35;
+}
+.pl-card.prompt {
+  background: #3b332f;
+  color: #f6ecd9;
+}
+.pl-card.answer {
+  background: #f6ecd9;
+  color: #2b2522;
+}
+.pl-card-topic {
+  font-size: 11px;
+  font-weight: 700;
+  color: #ecc864;
+  text-transform: uppercase;
+}

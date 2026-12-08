@@ -3,9 +3,10 @@ import { Link, Navigate, useParams } from 'react-router-dom';
 import { CARD_LIBRARY, EXPANSIONS, GAME_CATALOG, GAME_IDS, isGameId, type CardFace, type GameId, type LibraryCard } from '@pixel/shared';
 import { PixelPanel } from '../components/pixel';
 import { CardTip } from '../components/CardTip';
-import { CH, CW, drawColorClash, drawDig, drawFuse, drawMask, drawNight } from '../pixel/cards';
+import { CH, CW, drawColorClash, drawDig, drawFuse, drawMask, drawNight, drawPunch } from '../pixel/cards';
 import { ccInfo, ffInfo, ldInfo, mbInfo, ntInfo, type CardInfo } from '../game/cardInfo';
 import { useLang, useT } from '../i18n';
+import { PunchlineCollection } from './PunchlineCollection';
 
 const SCALE = 2.5;
 const TIP_W = 248;
@@ -15,6 +16,7 @@ function drawFace(ctx: CanvasRenderingContext2D, face: CardFace) {
   else if (face.game === 'fuse-frenzy') drawFuse(ctx, face.kind);
   else if (face.game === 'lucky-dig') drawDig(ctx, face.kind, face.value);
   else if (face.game === 'night-thief') drawNight(ctx, face.kind, face.color);
+  else if (face.game === 'punchline') drawPunch(ctx, face.kind);
   else drawMask(ctx, face.mask);
 }
 
@@ -37,6 +39,7 @@ function entryInfo(card: LibraryCard, t: (k: string) => string): CardInfo {
   if (f.game === 'fuse-frenzy') return ffInfo(f.kind);
   if (f.game === 'lucky-dig') return ldInfo(f.kind);
   if (f.game === 'night-thief') return ntInfo(f.kind);
+  if (f.game === 'punchline') return { name: t(card.name), text: t(card.text), pack: null };
   return mbInfo(f.mask);
 }
 
@@ -154,6 +157,7 @@ export function LibraryPage() {
           </div>
         </PixelPanel>
       ))}
+      {id === 'punchline' && <PunchlineCollection />}
       {hovered && <FloatingTip hovered={hovered} />}
     </div>
   );

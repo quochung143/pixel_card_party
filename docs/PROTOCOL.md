@@ -64,6 +64,7 @@ type AckResult<T> = { ok: true; data: T } | { ok: false; error: string; code?: E
 | Mask & Bluff | `play {cardIds, theme?}` (theme only when leading), `pass`, `challenge`                                                                                                                                |
 | Lucky Dig    | `draw` (dig one card), `bank`                                                                                                                                                                          |
 | Night Thief  | `choose {itemId}`, `clue {attr}`, `smoke`, `disguise {itemId}`, `investigate {targetId}`, `watch {targetId}`, `vote {targetId \| null}`                                                                |
+| Punchline    | `submit {cardIds}` (one id per blank, in order), `vote {submissionId}`, `next`                                                                                                                         |
 
 ## Server → client
 

@@ -81,10 +81,11 @@ Số người chơi cần có:
 | Mask & Bluff | 3-6        |
 | Lucky Dig    | 2-5        |
 | Night Thief  | 4-8        |
+| Punchline    | 3-10       |
 
 Luật chi tiết của từng trò nằm trong mục **Trò chơi** → **Luật** ngay trong game.
 
-**Gói mở rộng:** Fuse Frenzy có 7 gói mở rộng, Color Clash và Lucky Dig có 3 gói, các trò còn lại có 2 gói, mỗi gói thêm lá bài mới. Khi tạo phòng, chủ phòng bật chúng trong phần luật bàn (các ô "Mở rộng: ...").
+**Gói mở rộng:** Fuse Frenzy có 7 gói mở rộng, Color Clash và Lucky Dig có 3 gói, Mask & Bluff và Night Thief có 2 gói (Punchline không có gói, thay vào đó chủ phòng chọn chủ đề câu hỏi), mỗi gói thêm lá bài mới. Khi tạo phòng, chủ phòng bật chúng trong phần luật bàn (các ô "Mở rộng: ...").
 
 | Trò chơi     | Gói mở rộng                                                                                                                                                                                                                                                                                                                                           |
 | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -129,7 +130,7 @@ Mỗi người chơi chọn ngôn ngữ riêng, nên một bàn có thể vừa 
 
 Vài điều cần biết:
 
-- Tên 5 trò chơi (Color Clash, Fuse Frenzy...) giữ nguyên tiếng Anh vì đó là tên riêng.
+- Tên 6 trò chơi (Color Clash, Fuse Frenzy...) giữ nguyên tiếng Anh vì đó là tên riêng.
 - Chữ in trên mặt lá bài Fuse Frenzy, Mask & Bluff, Lucky Dig và Night Thief là tiếng Việt **không dấu** (ví dụ `KHOAI NONG`, `GAU`), vì phông chữ pixel trên lá bài quá nhỏ để có dấu. Tên đầy đủ có dấu vẫn hiện ở thanh điều khiển và nhật ký ván.
 - Tên người chơi và tin nhắn trò chuyện được giữ nguyên như người gõ.
 

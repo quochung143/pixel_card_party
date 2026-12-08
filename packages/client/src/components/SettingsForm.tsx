@@ -45,7 +45,7 @@ export function SettingsForm({
               >
                 {s.options!.map((o) => (
                   <option key={o.value} value={o.value}>
-                    {o.label}
+                    {t(o.label)}
                   </option>
                 ))}
               </select>

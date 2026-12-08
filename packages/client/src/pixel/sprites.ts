@@ -249,6 +249,10 @@ export const ICONS: Record<string, Sprite> = {
   blindfold: ['.ccccc.', 'c.....c', 'kkkkkkk', 'kkkkkkk', 'c.....c', 'c..c..c', '.ccccc.'],
   pileup: ['c..c..c', '.c.c.c.', '..ccc..', 'c..c..c', '.c.c.c.', '..ccc..', '...c...'],
   hourglass: ['ccccccc', '.c...c.', '..ccc..', '...c...', '..c.c..', '.ccccc.', 'ccccccc'],
+  // Punchline
+  bubble: ['.ccccc.', 'ccccccc', 'cc.c.cc', 'ccccccc', '.ccccc.', '.cc....', 'c......'],
+  laugh: ['.ccccc.', 'c.....c', 'c.c.c.c', 'c.....c', 'cwwwwwc', 'c.www.c', '.ccccc.'],
+  blank: ['.......', '.......', '.......', '.......', '.......', 'ccccccc', 'ccccccc'],
   flush: ['c.c.c.c', '.c.c.c.', 'ccccccc', 'c.....c', '.c...c.', '..c.c..', '...c...'],
   roulette: ['..ccc..', '.c.c.c.', 'c..c..c', 'ccccccc', 'c..c..c', '.c.c.c.', '..ccc..'],
   stop: ['..ccc..', '.ccccc.', 'ccccccc', 'cwwwwwc', 'ccccccc', '.ccccc.', '..ccc..'],

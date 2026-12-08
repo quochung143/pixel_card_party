@@ -90,6 +90,21 @@ export const CANVAS_EXACT: Record<string, string> = {
   'OVERTIME!': 'TĂNG CA!',
   'MIMIC!': 'BẮT CHƯỚC!',
   'FIZZLE...': 'XỊT...',
+  // Punchline
+  ANSWERED: 'ĐÃ NỘP',
+  VOTED: 'ĐÃ BẦU',
+  'ANSWER SENT - WAITING FOR THE OTHERS': 'ĐÃ NỘP - CHỜ MỌI NGƯỜI',
+  'NOT ENOUGH ANSWERS - ROUND CANCELLED': 'KHÔNG ĐỦ CÂU TRẢ LỜI - HỦY VÒNG',
+  YOURS: 'CỦA BẠN',
+  'YOUR VOTE': 'BẠN BẦU',
+  PICK: 'CHỌN',
+  'FINAL SCORES': 'BẢNG ĐIỂM CUỐI',
+  'NEW PROMPT!': 'CHỦ ĐỀ MỚI!',
+  'SENT!': 'ĐÃ NỘP!',
+  'VOTE!': 'BỎ PHIẾU!',
+  'VOTED!': 'ĐÃ BẦU!',
+  'LOL!': 'HAHA!',
+  CANCELLED: 'HỦY VÒNG',
   // Night Thief
   DAWN: 'BÌNH MINH',
   COLOR: 'MÀU',
@@ -163,6 +178,11 @@ const CANVAS_PATTERNS: Rule[] = [
   r('CORE (\\d+)', (m) => `LÕI ${m[1]}`),
   r('TIME (\\d+)', (m) => `HẸN GIỜ ${m[1]}`),
   r('HELD BOMB (\\d+)', (m) => `GIỮ BOM ${m[1]}`),
+  r(
+    'ROUND (\\d+)/(\\d+) - (ANSWER|VOTE|RESULTS)',
+    (m) =>
+      `VÒNG ${m[1]}/${m[2]} - ${({ ANSWER: 'TRẢ LỜI', VOTE: 'BỎ PHIẾU', RESULTS: 'KẾT QUẢ' } as Record<string, string>)[m[3].toUpperCase()]}`,
+  ),
   r('NIGHT (\\d+)', (m) => `ĐÊM ${m[1]}`),
   r('NIGHT (\\d+)/(\\d+) - (.+)', (m) => `ĐÊM ${m[1]}/${m[2]} - ${NT_PHASE[m[3].toUpperCase()] ?? m[3]}`),
   r('LAST NIGHT: (.+) ARRESTED', (m) => `ĐÊM QUA: ${m[1] === 'YOU' ? 'BẠN' : m[1]} BỊ BẮT`),

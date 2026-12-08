@@ -117,6 +117,11 @@ export abstract class TableScene extends Phaser.Scene {
     return this.bridge.room.players.find((p) => p.userId === id);
   }
 
+  /** draws the table again from the current snapshot (e.g. once a web font has loaded) */
+  protected redraw() {
+    this.renderAll();
+  }
+
   private renderAll() {
     if (!this.bridge || !this.sys.isActive()) return;
     this.W = this.scale.width;

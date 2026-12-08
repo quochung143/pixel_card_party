@@ -23,7 +23,8 @@ export type CardFace =
   | { game: 'fuse-frenzy'; kind: FFKind }
   | { game: 'mask-and-bluff'; mask: MBMask }
   | { game: 'lucky-dig'; kind: LDKind; value: number }
-  | { game: 'night-thief'; kind: NTRole | NTKind | 'smoke' | 'disguise'; color?: NTColor };
+  | { game: 'night-thief'; kind: NTRole | NTKind | 'smoke' | 'disguise'; color?: NTColor }
+  | { game: 'punchline'; kind: 'prompt' | 'answer' };
 
 export interface LibraryCard {
   id: string;
@@ -149,6 +150,7 @@ export const EXPANSIONS: Record<GameId, ExpansionPack[]> = {
       description: 'Gives the Thief a Smoke Bomb and a Disguise to throw the village off the trail.',
     },
   ],
+  punchline: [],
 };
 
 /** true when the pack is switched on in the given room settings */
@@ -376,5 +378,23 @@ export const CARD_LIBRARY: Record<GameId, LibraryCard[]> = {
       'once per game',
       'The Thief switches the stolen item to another of their items that matches every clue so far. Earlier findings may now be wrong.',
     ),
+  ],
+  punchline: [
+    {
+      id: 'prompt',
+      pack: 'base',
+      name: 'Prompt card',
+      text: 'A sentence with a blank (____). Everyone answers it with cards from their hand. 20 topics.',
+      count: 'x200',
+      face: { game: 'punchline', kind: 'prompt' },
+    },
+    {
+      id: 'answer',
+      pack: 'base',
+      name: 'Answer card',
+      text: 'Fills a blank. You hold 7 and draw back up after every round.',
+      count: 'x800',
+      face: { game: 'punchline', kind: 'answer' },
+    },
   ],
 };

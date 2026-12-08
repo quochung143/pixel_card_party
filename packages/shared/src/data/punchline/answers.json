@@ -1,0 +1,5607 @@
+{
+  "schema_version": "1.0",
+  "description": "800 answer cards in Vietnamese",
+  "count": 800,
+  "cards": [
+    {
+      "id": "A001",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A002",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A003",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A004",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A005",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A006",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A007",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A008",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A009",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A010",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A011",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A012",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A013",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A014",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A015",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A016",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A017",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A018",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A019",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A020",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con mèo được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A021",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A022",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A023",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A024",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A025",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A026",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A027",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A028",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A029",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A030",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A031",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A032",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A033",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A034",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A035",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A036",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A037",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A038",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A039",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A040",
+      "category": "Tổ hợp nhân vật",
+      "text": "một ông chú được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A041",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A042",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A043",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A044",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A045",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A046",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A047",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A048",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A049",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A050",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A051",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A052",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A053",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A054",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A055",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A056",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A057",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A058",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A059",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A060",
+      "category": "Tổ hợp nhân vật",
+      "text": "một robot hút bụi được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A061",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A062",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A063",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A064",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A065",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A066",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A067",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A068",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A069",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A070",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A071",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A072",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A073",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A074",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A075",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A076",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A077",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A078",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A079",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A080",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con vịt được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A081",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A082",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A083",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A084",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A085",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A086",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A087",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A088",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A089",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A090",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A091",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A092",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A093",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A094",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A095",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A096",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A097",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A098",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A099",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A100",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc dép được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A101",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A102",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A103",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A104",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A105",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A106",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A107",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A108",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A109",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A110",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A111",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A112",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A113",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A114",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A115",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A116",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A117",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A118",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A119",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A120",
+      "category": "Tổ hợp nhân vật",
+      "text": "một pháp sư được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A121",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A122",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A123",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A124",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A125",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A126",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A127",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A128",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A129",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A130",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A131",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A132",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A133",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A134",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A135",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A136",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A137",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A138",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A139",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A140",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con cá vàng được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A141",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A142",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A143",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A144",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A145",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A146",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A147",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A148",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A149",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A150",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A151",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A152",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A153",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A154",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A155",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A156",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A157",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A158",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A159",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A160",
+      "category": "Tổ hợp nhân vật",
+      "text": "một máy in được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A161",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A162",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A163",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A164",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A165",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A166",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A167",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A168",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A169",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A170",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A171",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A172",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A173",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A174",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A175",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A176",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A177",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A178",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A179",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A180",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhà khoa học được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A181",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A182",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A183",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A184",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A185",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A186",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A187",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A188",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A189",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A190",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A191",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A192",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A193",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A194",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A195",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A196",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A197",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A198",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A199",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A200",
+      "category": "Tổ hợp nhân vật",
+      "text": "một streamer được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A201",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A202",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A203",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A204",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A205",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A206",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A207",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A208",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A209",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A210",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A211",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A212",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A213",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A214",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A215",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A216",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A217",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A218",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A219",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A220",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rồng được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A221",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A222",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A223",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A224",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A225",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A226",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A227",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A228",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A229",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A230",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A231",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A232",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A233",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A234",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A235",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A236",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A237",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A238",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A239",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A240",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc USB được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A241",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A242",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A243",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A244",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A245",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A246",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A247",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A248",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A249",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A250",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A251",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A252",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A253",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A254",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A255",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A256",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A257",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A258",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A259",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A260",
+      "category": "Tổ hợp nhân vật",
+      "text": "một giáo sư được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A261",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A262",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A263",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A264",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A265",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A266",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A267",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A268",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A269",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A270",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A271",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A272",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A273",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A274",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A275",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A276",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A277",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A278",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A279",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A280",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây xương rồng được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A281",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A282",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A283",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A284",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A285",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A286",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A287",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A288",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A289",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A290",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A291",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A292",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A293",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A294",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A295",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A296",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A297",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A298",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A299",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A300",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con zombie được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A301",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A302",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A303",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A304",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A305",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A306",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A307",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A308",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A309",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A310",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A311",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A312",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A313",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A314",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A315",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A316",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A317",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A318",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A319",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A320",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc ghế được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A321",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A322",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A323",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A324",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A325",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A326",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A327",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A328",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A329",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A330",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A331",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A332",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A333",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A334",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A335",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A336",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A337",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A338",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A339",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A340",
+      "category": "Tổ hợp nhân vật",
+      "text": "một người ngoài hành tinh được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A341",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A342",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A343",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A344",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A345",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A346",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A347",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A348",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A349",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A350",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A351",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A352",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A353",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A354",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A355",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A356",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A357",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A358",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A359",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A360",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên giao hàng được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A361",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A362",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A363",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A364",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A365",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A366",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A367",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A368",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A369",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A370",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A371",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A372",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A373",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A374",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A375",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A376",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A377",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A378",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A379",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A380",
+      "category": "Tổ hợp nhân vật",
+      "text": "một thám tử được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A381",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A382",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A383",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A384",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A385",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A386",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A387",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A388",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A389",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A390",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A391",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A392",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A393",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A394",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A395",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A396",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A397",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A398",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A399",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A400",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nồi cơm điện được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A401",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A402",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A403",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A404",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A405",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A406",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A407",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A408",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A409",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A410",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A411",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A412",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A413",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A414",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A415",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A416",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A417",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A418",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A419",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A420",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con hamster được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A421",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A422",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A423",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A424",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A425",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A426",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A427",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A428",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A429",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A430",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A431",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A432",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A433",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A434",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A435",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A436",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A437",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A438",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A439",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A440",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chú bảo vệ được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A441",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A442",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A443",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A444",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A445",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A446",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A447",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A448",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A449",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A450",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A451",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A452",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A453",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A454",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A455",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A456",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A457",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A458",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A459",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A460",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc xe buýt được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A461",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A462",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A463",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A464",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A465",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A466",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A467",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A468",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A469",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A470",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A471",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A472",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A473",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A474",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A475",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A476",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A477",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A478",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A479",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A480",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cây bút chì được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A481",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A482",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A483",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A484",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A485",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A486",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A487",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A488",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A489",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A490",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A491",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A492",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A493",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A494",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A495",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A496",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A497",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A498",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A499",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A500",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con muỗi được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A501",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A502",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A503",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A504",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A505",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A506",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A507",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A508",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A509",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A510",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A511",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A512",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A513",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A514",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A515",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A516",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A517",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A518",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A519",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A520",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc máy lạnh được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A521",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A522",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A523",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A524",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A525",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A526",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A527",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A528",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A529",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A530",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A531",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A532",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A533",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A534",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A535",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A536",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A537",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A538",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A539",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A540",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con tôm được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A541",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A542",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A543",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A544",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A545",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A546",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A547",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A548",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A549",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A550",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A551",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A552",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A553",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A554",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A555",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A556",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A557",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A558",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A559",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A560",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc bánh mì được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A561",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A562",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A563",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A564",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A565",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A566",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A567",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A568",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A569",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A570",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A571",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A572",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A573",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A574",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A575",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A576",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A577",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A578",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A579",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A580",
+      "category": "Tổ hợp nhân vật",
+      "text": "một vị thần được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A581",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A582",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A583",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A584",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A585",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A586",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A587",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A588",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A589",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A590",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A591",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A592",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A593",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A594",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A595",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A596",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A597",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A598",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A599",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A600",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con khỉ được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A601",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A602",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A603",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A604",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A605",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A606",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A607",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A608",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A609",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A610",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A611",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A612",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A613",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A614",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A615",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A616",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A617",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A618",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A619",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A620",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc đồng hồ được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A621",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A622",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A623",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A624",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A625",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A626",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A627",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A628",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A629",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A630",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A631",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A632",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A633",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A634",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A635",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A636",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A637",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A638",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A639",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A640",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con slime được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A641",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A642",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A643",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A644",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A645",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A646",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A647",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A648",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A649",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A650",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A651",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A652",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A653",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A654",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A655",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A656",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A657",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A658",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A659",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A660",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cô tiên được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A661",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A662",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A663",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A664",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A665",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A666",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A667",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A668",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A669",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A670",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A671",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A672",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A673",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A674",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A675",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A676",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A677",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A678",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A679",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A680",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc quạt máy được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A681",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A682",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A683",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A684",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A685",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A686",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A687",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A688",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A689",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A690",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A691",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A692",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A693",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A694",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A695",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A696",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A697",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A698",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A699",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A700",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con rùa được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A701",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A702",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A703",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A704",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A705",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A706",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A707",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A708",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A709",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A710",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A711",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A712",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A713",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A714",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A715",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A716",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A717",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A718",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A719",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A720",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc vali được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A721",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A722",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A723",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A724",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A725",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A726",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A727",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A728",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A729",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A730",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A731",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A732",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A733",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A734",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A735",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A736",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A737",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A738",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A739",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A740",
+      "category": "Tổ hợp nhân vật",
+      "text": "một con gà được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A741",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A742",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A743",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A744",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A745",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A746",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A747",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A748",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A749",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A750",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A751",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A752",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A753",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A754",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A755",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A756",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A757",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A758",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A759",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A760",
+      "category": "Tổ hợp nhân vật",
+      "text": "một cái nồi được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A761",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A762",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A763",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A764",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A765",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A766",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A767",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A768",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A769",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A770",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A771",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A772",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A773",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A774",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A775",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A776",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A777",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A778",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A779",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A780",
+      "category": "Tổ hợp nhân vật",
+      "text": "một nhân viên văn phòng được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A781",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera đang khởi kiện vì bị seen",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A782",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera được bổ nhiệm làm trưởng phòng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A783",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera đang livestream xin lỗi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A784",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera có bằng tiến sĩ về chuyện ngủ nướng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A785",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera đang tìm chủ nhân của chiếc tất",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A786",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera vừa phát hiện ra mình là NPC",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A787",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera đang tổ chức họp báo khẩn cấp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A788",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera bị mắc kẹt trong vòng lặp thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A789",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera đang học cách dùng đũa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A790",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera được thuê để bảo vệ một củ khoai",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A791",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera đang viết hồi ký bằng emoji",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A792",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera có tài khoản ngân hàng ở Sao Hỏa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A793",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera đang tham gia cuộc thi sắc đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A794",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera đã nghỉ hưu nhưng vẫn thích drama",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A795",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera đang điều tra tiếng động trong tủ lạnh",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A796",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera được triệu hồi chỉ để giao một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A797",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera đang tranh cử chức lớp trưởng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A798",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera đã đánh cắp mặt trăng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A799",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera đang xin lỗi vì làm hỏng timeline",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A800",
+      "category": "Tổ hợp nhân vật",
+      "text": "một chiếc camera được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    }
+  ]
+}

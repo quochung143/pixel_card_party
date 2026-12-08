@@ -5,6 +5,7 @@ import { fuseFrenzyClient } from './controls/fuseFrenzy';
 import { maskAndBluffClient } from './controls/maskAndBluff';
 import { luckyDigClient } from './controls/luckyDig';
 import { nightThiefClient } from './controls/nightThief';
+import { punchlineClient } from './controls/punchline';
 
 /** Client-side view modules, one per game. Adding a game = add a scene + controls and register here. */
 export const CLIENT_GAMES: Record<GameId, ClientGame> = {
@@ -13,4 +14,5 @@ export const CLIENT_GAMES: Record<GameId, ClientGame> = {
   'mask-and-bluff': maskAndBluffClient,
   'lucky-dig': luckyDigClient,
   'night-thief': nightThiefClient,
+  punchline: punchlineClient,
 };

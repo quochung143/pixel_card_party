@@ -1,3 +1,4 @@
+import { PL_CATEGORIES } from './games/punchline';
 import type { GameId, SettingValue } from './types';
 
 export interface SettingDef {
@@ -282,6 +283,51 @@ export const GAME_CATALOG: Record<GameId, GameMeta> = {
       { key: 'voteSeconds', label: 'Discussion and vote timer (s)', type: 'number', default: 90, min: 30, max: 300, step: 10 },
       { key: 'expWatch', label: 'Expansion: Night Watch', type: 'boolean', default: false },
       { key: 'expTricks', label: 'Expansion: Dirty Tricks', type: 'boolean', default: false },
+    ],
+  },
+  punchline: {
+    id: 'punchline',
+    name: 'Punchline',
+    tagline: 'Fill in the blank. Make the table laugh.',
+    description:
+      'An original fill-in-the-blank party game. Everyone answers the same prompt card with an answer card from their hand, the answers are shown anonymously, and the table votes for the funniest one. Every vote is a point for its author. Cards are in Vietnamese.',
+    minPlayers: 3,
+    maxPlayers: 10,
+    minutes: '15-30',
+    accent: '#e8a87c',
+    rules: [
+      {
+        title: 'Answer the prompt',
+        body: 'Everyone holds 7 answer cards. Each round reveals a prompt card with a blank (____). Pick the answer card that fills it best and submit it face down. A prompt with two blanks takes two answer cards, in order. You draw back up to 7 after each round.',
+      },
+      {
+        title: 'Vote',
+        body: 'When everyone has answered (or the timer runs out) the answers are shuffled and shown without names. Everyone votes for the one they like best. You cannot vote for your own answer, and you vote only once per round.',
+      },
+      {
+        title: 'Points',
+        body: 'Every vote is 1 point for the author of that answer. When the vote closes the authors, votes and scores are revealed. Answers that tie keep the votes they got: no bonus. A round with fewer than two answers is cancelled and scores nothing.',
+      },
+      {
+        title: 'Winning',
+        body: 'After the last round the player with the most points wins. Players with the same score share the place.',
+      },
+    ],
+    tutorial: [
+      { title: 'Your hand', body: 'Your answer cards are at the bottom. Click one (or two, for a double prompt), then press Submit.' },
+      { title: 'Vote', body: 'Click the funniest answer in the middle. Your own answer is marked and cannot be picked.' },
+    ],
+    settings: [
+      { key: 'rounds', label: 'Rounds', type: 'number', default: 8, min: 3, max: 15, step: 1 },
+      { key: 'submitSeconds', label: 'Answer timer (s)', type: 'number', default: 60, min: 20, max: 180, step: 5 },
+      { key: 'voteSeconds', label: 'Vote timer (s)', type: 'number', default: 40, min: 15, max: 120, step: 5 },
+      {
+        key: 'topic',
+        label: 'Prompt topic',
+        type: 'select',
+        default: 'all',
+        options: [{ value: 'all', label: 'All topics' }, ...PL_CATEGORIES.map((c) => ({ value: c.id, label: c.name }))],
+      },
     ],
   },
 };

@@ -1,0 +1,1407 @@
+{
+  "schema_version": "1.0",
+  "description": "200 prompt/topic cards in Vietnamese",
+  "count": 200,
+  "cards": [
+    {
+      "id": "T001",
+      "category": "Đời sống sinh viên",
+      "text": "Điều tệ nhất có thể xuất hiện trong bài thuyết trình nhóm là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T002",
+      "category": "Đời sống sinh viên",
+      "text": "Giảng viên vừa nói: “Bài này rất dễ”, và rồi ____ xảy ra.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T003",
+      "category": "Đời sống sinh viên",
+      "text": "Thứ khiến cả lớp im lặng trong 3 giây là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T004",
+      "category": "Đời sống sinh viên",
+      "text": "Lý do thật sự khiến tôi trễ deadline: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T005",
+      "category": "Đời sống sinh viên",
+      "text": "Trong buổi bảo vệ đồ án, hội đồng bất ngờ hỏi về ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T006",
+      "category": "Đời sống sinh viên",
+      "text": "Đề thi hôm nay có một câu hỏi về ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T007",
+      "category": "Đời sống sinh viên",
+      "text": "Thứ duy nhất còn hoạt động trong phòng trọ là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T008",
+      "category": "Đời sống sinh viên",
+      "text": "Để qua môn, tôi sẵn sàng trao đổi ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T009",
+      "category": "Đời sống sinh viên",
+      "text": "Tin nhắn đáng sợ nhất trong nhóm lớp bắt đầu bằng: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T010",
+      "category": "Đời sống sinh viên",
+      "text": "Ngày tốt nghiệp, tôi nhận được bằng khen cho thành tích ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T011",
+      "category": "Văn phòng kỳ quặc",
+      "text": "Email toàn công ty sáng nay có tiêu đề: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T012",
+      "category": "Văn phòng kỳ quặc",
+      "text": "Buổi họp kéo dài 3 tiếng chỉ để quyết định ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T013",
+      "category": "Văn phòng kỳ quặc",
+      "text": "Đồng nghiệp mới được tuyển vì có kinh nghiệm ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T014",
+      "category": "Văn phòng kỳ quặc",
+      "text": "Phòng nhân sự vừa ban hành chính sách cấm ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T015",
+      "category": "Văn phòng kỳ quặc",
+      "text": "Cuối năm, sếp thưởng cho nhân viên xuất sắc nhất một ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T016",
+      "category": "Văn phòng kỳ quặc",
+      "text": "Trong CV, kỹ năng nổi bật nhất của tôi là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T017",
+      "category": "Văn phòng kỳ quặc",
+      "text": "Máy chấm công từ chối nhận diện vì tôi mang theo ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T018",
+      "category": "Văn phòng kỳ quặc",
+      "text": "Ngày đầu đi làm, tôi vô tình gửi ____ cho toàn công ty.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T019",
+      "category": "Văn phòng kỳ quặc",
+      "text": "Chỉ tiêu KPI tháng này: hoàn thành ____ trước thứ Sáu.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T020",
+      "category": "Văn phòng kỳ quặc",
+      "text": "Lý do công ty tổ chức team building tại nghĩa địa: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T021",
+      "category": "Gia đình và họ hàng",
+      "text": "Trong bữa cơm gia đình, câu chuyện đột ngột chuyển sang ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T022",
+      "category": "Gia đình và họ hàng",
+      "text": "Mẹ nói sẽ không giận nếu tôi giải thích ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T023",
+      "category": "Gia đình và họ hàng",
+      "text": "Ông nội tiết lộ bí mật gia đình: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T024",
+      "category": "Gia đình và họ hàng",
+      "text": "Thứ khiến họ hàng ngừng hỏi bao giờ lấy vợ/chồng là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T025",
+      "category": "Gia đình và họ hàng",
+      "text": "Đám giỗ năm nay có khách mời đặc biệt: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T026",
+      "category": "Gia đình và họ hàng",
+      "text": "Bố gọi tôi về nhà chỉ để xử lý ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T027",
+      "category": "Gia đình và họ hàng",
+      "text": "Gia đình quyết định đặt tên tôi theo ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T028",
+      "category": "Gia đình và họ hàng",
+      "text": "Cuộc họp gia đình khẩn cấp được triệu tập vì ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T029",
+      "category": "Gia đình và họ hàng",
+      "text": "Quà Tết khiến cả nhà không biết nên cười hay khóc: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T030",
+      "category": "Gia đình và họ hàng",
+      "text": "Di chúc của cụ để lại toàn bộ tài sản cho ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T031",
+      "category": "Mạng xã hội và meme",
+      "text": "Trend mới nhất trên mạng là quay video cùng ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T032",
+      "category": "Mạng xã hội và meme",
+      "text": "Tôi bị hủy follow hàng loạt vì đăng ảnh ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T033",
+      "category": "Mạng xã hội và meme",
+      "text": "Livestream đang rất bình thường thì ____ xuất hiện.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T034",
+      "category": "Mạng xã hội và meme",
+      "text": "Hashtag khiến Internet bùng nổ hôm nay: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T035",
+      "category": "Mạng xã hội và meme",
+      "text": "Influencer này nổi tiếng chỉ nhờ ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T036",
+      "category": "Mạng xã hội và meme",
+      "text": "Thuật toán đề xuất cho tôi 8 tiếng liên tục về ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T037",
+      "category": "Mạng xã hội và meme",
+      "text": "Comment được thả tim nhiều nhất: “Tôi cũng từng ____.”",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T038",
+      "category": "Mạng xã hội và meme",
+      "text": "Drama lớn nhất tuần này bắt nguồn từ ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T039",
+      "category": "Mạng xã hội và meme",
+      "text": "Video 5 giây đạt 10 triệu lượt xem nhờ ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T040",
+      "category": "Mạng xã hội và meme",
+      "text": "Bio mạng xã hội của tôi chỉ có đúng một câu: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T041",
+      "category": "Ẩm thực không tưởng",
+      "text": "Nhà hàng Michelin mới mở chuyên phục vụ ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T042",
+      "category": "Ẩm thực không tưởng",
+      "text": "Món ăn bí truyền của gia đình được làm từ ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T043",
+      "category": "Ẩm thực không tưởng",
+      "text": "Đầu bếp nổi tiếng bị tước sao vì cho ____ vào phở.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T044",
+      "category": "Ẩm thực không tưởng",
+      "text": "Thực đơn hôm nay có món đặc biệt: ____ sốt ____.",
+      "blank_count": 2,
+      "type": "prompt"
+    },
+    {
+      "id": "T045",
+      "category": "Ẩm thực không tưởng",
+      "text": "Để tiết kiệm chi phí, căng tin thay thịt bằng ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T046",
+      "category": "Ẩm thực không tưởng",
+      "text": "Cuộc thi nấu ăn kết thúc khi thí sinh mang ra ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T047",
+      "category": "Ẩm thực không tưởng",
+      "text": "Nguyên liệu bí mật giúp món ăn ngon hơn 300% là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T048",
+      "category": "Ẩm thực không tưởng",
+      "text": "Review một sao: “Tôi gọi phở nhưng nhận được ____.”",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T049",
+      "category": "Ẩm thực không tưởng",
+      "text": "Đồ uống mới có topping làm từ ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T050",
+      "category": "Ẩm thực không tưởng",
+      "text": "Người ngoài hành tinh lần đầu đến Trái Đất và đòi ăn ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T051",
+      "category": "Fantasy và phép thuật",
+      "text": "Pháp sư tối cao bị đuổi khỏi hội đồng vì triệu hồi ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T052",
+      "category": "Fantasy và phép thuật",
+      "text": "Thanh kiếm huyền thoại chỉ phát sáng khi ở gần ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T053",
+      "category": "Fantasy và phép thuật",
+      "text": "Rồng cổ đại bảo vệ kho báu gồm toàn ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T054",
+      "category": "Fantasy và phép thuật",
+      "text": "Lời nguyền khiến hoàng tử biến thành ____ mỗi khi trời mưa.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T055",
+      "category": "Fantasy và phép thuật",
+      "text": "Phép thuật bị cấm sử dụng vì có thể tạo ra ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T056",
+      "category": "Fantasy và phép thuật",
+      "text": "Muốn mở cổng địa ngục, cần hiến tế một ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T057",
+      "category": "Fantasy và phép thuật",
+      "text": "Hiệp sĩ cứu công chúa nhưng lại mang theo ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T058",
+      "category": "Fantasy và phép thuật",
+      "text": "Vật phẩm cấp S có nội tại: mỗi lần dùng sẽ gọi ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T059",
+      "category": "Fantasy và phép thuật",
+      "text": "Nhà tiên tri nhìn vào quả cầu và hét lên: “____!”",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T060",
+      "category": "Fantasy và phép thuật",
+      "text": "Trùm cuối thực ra sợ nhất ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T061",
+      "category": "Khoa học viễn tưởng",
+      "text": "Phi thuyền liên hành tinh bị kẹt vì thiếu ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T062",
+      "category": "Khoa học viễn tưởng",
+      "text": "AI thống trị thế giới nhưng lại yêu cầu nhân loại cung cấp ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T063",
+      "category": "Khoa học viễn tưởng",
+      "text": "Tín hiệu đầu tiên từ nền văn minh ngoài hành tinh là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T064",
+      "category": "Khoa học viễn tưởng",
+      "text": "Robot phục vụ nổi loạn sau khi bị bắt làm ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T065",
+      "category": "Khoa học viễn tưởng",
+      "text": "Du hành thời gian thất bại và đưa tôi đến năm ____ cùng ____.",
+      "blank_count": 2,
+      "type": "prompt"
+    },
+    {
+      "id": "T066",
+      "category": "Khoa học viễn tưởng",
+      "text": "NASA xác nhận vật thể lạ ngoài không gian thực chất là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T067",
+      "category": "Khoa học viễn tưởng",
+      "text": "Thuốc bất tử có tác dụng phụ là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T068",
+      "category": "Khoa học viễn tưởng",
+      "text": "Phiên bản nâng cấp của con người có thêm ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T069",
+      "category": "Khoa học viễn tưởng",
+      "text": "Máy dịch ngôn ngữ ngoài hành tinh chỉ dịch được thành ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T070",
+      "category": "Khoa học viễn tưởng",
+      "text": "Trái Đất được người ngoài hành tinh đánh giá là hành tinh của ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T071",
+      "category": "Kinh dị hài",
+      "text": "Tiếng động trong nhà lúc 3 giờ sáng hóa ra là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T072",
+      "category": "Kinh dị hài",
+      "text": "Con ma chỉ xuất hiện khi có người đang ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T073",
+      "category": "Kinh dị hài",
+      "text": "Camera an ninh ghi lại cảnh ____ tự mở cửa.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T074",
+      "category": "Kinh dị hài",
+      "text": "Ngôi nhà bị ma ám nhưng hồn ma chỉ muốn ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T075",
+      "category": "Kinh dị hài",
+      "text": "Thầy trừ tà bỏ chạy sau khi nhìn thấy ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T076",
+      "category": "Kinh dị hài",
+      "text": "Quyển sách bị nguyền rủa có chương cuối viết về ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T077",
+      "category": "Kinh dị hài",
+      "text": "Tiếng thì thầm dưới gầm giường nói: “Đưa tao ____.”",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T078",
+      "category": "Kinh dị hài",
+      "text": "Quái vật trong tủ quần áo sợ ____ hơn sợ con người.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T079",
+      "category": "Kinh dị hài",
+      "text": "Buổi gọi hồn kết thúc bằng việc triệu hồi ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T080",
+      "category": "Kinh dị hài",
+      "text": "Điều đáng sợ nhất trong bệnh viện bỏ hoang là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T081",
+      "category": "Động vật và thú cưng",
+      "text": "Chó nhà tôi được bầu làm trưởng khu phố nhờ ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T082",
+      "category": "Động vật và thú cưng",
+      "text": "Mèo chỉ chịu nghe lời nếu được hứa cho ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T083",
+      "category": "Động vật và thú cưng",
+      "text": "Thú cưng bí mật điều hành một đường dây ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T084",
+      "category": "Động vật và thú cưng",
+      "text": "Trong cuộc họp của muông thú, chủ đề chính là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T085",
+      "category": "Động vật và thú cưng",
+      "text": "Con vịt này có bằng tiến sĩ về ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T086",
+      "category": "Động vật và thú cưng",
+      "text": "Chim bồ câu thành phố đang vận chuyển ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T087",
+      "category": "Động vật và thú cưng",
+      "text": "Thú cưng của người ngoài hành tinh trông giống ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T088",
+      "category": "Động vật và thú cưng",
+      "text": "Con cá vàng nhớ lại kiếp trước và đòi ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T089",
+      "category": "Động vật và thú cưng",
+      "text": "Vườn thú phải đóng cửa sau khi khỉ học được ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T090",
+      "category": "Động vật và thú cưng",
+      "text": "Phát hiện mới: loài muỗi thực ra đang nghiên cứu ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T091",
+      "category": "Du lịch và địa điểm",
+      "text": "Điểm check-in nổi tiếng nhất thành phố là bãi đỗ xe của ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T092",
+      "category": "Du lịch và địa điểm",
+      "text": "Chuyến du lịch đáng nhớ vì hướng dẫn viên mang theo ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T093",
+      "category": "Du lịch và địa điểm",
+      "text": "Khách sạn 5 sao cung cấp dịch vụ đặc biệt: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T094",
+      "category": "Du lịch và địa điểm",
+      "text": "Tôi lạc đường và vô tình bước vào hội nghị của ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T095",
+      "category": "Du lịch và địa điểm",
+      "text": "Đặc sản địa phương khiến du khách phải thử ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T096",
+      "category": "Du lịch và địa điểm",
+      "text": "Tour khám phá rừng kết thúc khi cả đoàn gặp ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T097",
+      "category": "Du lịch và địa điểm",
+      "text": "Vật dụng quan trọng nhất khi đi du lịch là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T098",
+      "category": "Du lịch và địa điểm",
+      "text": "Chuyến bay bị hoãn vì phi công đang xử lý ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T099",
+      "category": "Du lịch và địa điểm",
+      "text": "Biển báo ở khu du lịch ghi: “Cẩn thận ____.”",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T100",
+      "category": "Du lịch và địa điểm",
+      "text": "Tôi đặt phòng nghỉ dưỡng nhưng nhận được một căn phòng đầy ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T101",
+      "category": "Tình yêu và hẹn hò",
+      "text": "Buổi hẹn đầu tiên kết thúc ngay khi đối phương tiết lộ ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T102",
+      "category": "Tình yêu và hẹn hò",
+      "text": "Red flag lớn nhất trong một mối quan hệ là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T103",
+      "category": "Tình yêu và hẹn hò",
+      "text": "Tôi biết mình đã yêu khi người ấy chia sẻ ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T104",
+      "category": "Tình yêu và hẹn hò",
+      "text": "Tin nhắn chia tay ngắn gọn nhất: “Anh/em và ____.”",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T105",
+      "category": "Tình yêu và hẹn hò",
+      "text": "Ứng dụng hẹn hò ghép đôi tôi với ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T106",
+      "category": "Tình yêu và hẹn hò",
+      "text": "Để gây ấn tượng, tôi mang đến buổi hẹn ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T107",
+      "category": "Tình yêu và hẹn hò",
+      "text": "Buổi cầu hôn bị gián đoạn bởi ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T108",
+      "category": "Tình yêu và hẹn hò",
+      "text": "Ngôn ngữ tình yêu của tôi là tặng người ấy ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T109",
+      "category": "Tình yêu và hẹn hò",
+      "text": "Người yêu cũ gửi lại đúng một món: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T110",
+      "category": "Tình yêu và hẹn hò",
+      "text": "Chuyên gia tình cảm khuyên các cặp đôi nên cùng nhau ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T111",
+      "category": "Thể thao và thi đấu",
+      "text": "Vận động viên bị truất quyền thi đấu vì sử dụng ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T112",
+      "category": "Thể thao và thi đấu",
+      "text": "Môn thể thao mới tại Olympic: ném ____ vào ____.",
+      "blank_count": 2,
+      "type": "prompt"
+    },
+    {
+      "id": "T113",
+      "category": "Thể thao và thi đấu",
+      "text": "Đội tuyển thắng trận nhờ chiến thuật ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T114",
+      "category": "Thể thao và thi đấu",
+      "text": "Trọng tài dừng trận đấu để kiểm tra ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T115",
+      "category": "Thể thao và thi đấu",
+      "text": "Linh vật của giải đấu năm nay là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T116",
+      "category": "Thể thao và thi đấu",
+      "text": "Phần thưởng cho người về cuối là một chiếc ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T117",
+      "category": "Thể thao và thi đấu",
+      "text": "Bình luận viên hét lên khi chứng kiến ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T118",
+      "category": "Thể thao và thi đấu",
+      "text": "Huấn luyện viên cấm toàn đội sử dụng ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T119",
+      "category": "Thể thao và thi đấu",
+      "text": "VAR mất 20 phút để xác định ____ có hợp lệ không.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T120",
+      "category": "Thể thao và thi đấu",
+      "text": "Kỷ lục thế giới mới được lập ở bộ môn ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T121",
+      "category": "Lịch sử giả tưởng",
+      "text": "Sách giáo khoa phiên bản mới ghi rằng phát minh quan trọng nhất là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T122",
+      "category": "Lịch sử giả tưởng",
+      "text": "Vị vua đầu tiên của vương quốc được nhớ đến vì ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T123",
+      "category": "Lịch sử giả tưởng",
+      "text": "Hiệp ước hòa bình được ký sau khi hai bên tranh cãi về ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T124",
+      "category": "Lịch sử giả tưởng",
+      "text": "Nhà khảo cổ tìm thấy trong kim tự tháp một chiếc ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T125",
+      "category": "Lịch sử giả tưởng",
+      "text": "Trận chiến lịch sử kết thúc nhờ sự xuất hiện của ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T126",
+      "category": "Lịch sử giả tưởng",
+      "text": "Nhân vật nổi tiếng trong lịch sử thực ra rất mê ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T127",
+      "category": "Lịch sử giả tưởng",
+      "text": "Phát minh khiến thời kỳ đồ đá kết thúc sớm là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T128",
+      "category": "Lịch sử giả tưởng",
+      "text": "Bảo tàng quốc gia vừa khai trương khu trưng bày ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T129",
+      "category": "Lịch sử giả tưởng",
+      "text": "Nguyên nhân bí mật khiến đế chế sụp đổ: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T130",
+      "category": "Lịch sử giả tưởng",
+      "text": "Ngày lễ quốc gia mới được lập để kỷ niệm ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T131",
+      "category": "Siêu anh hùng và phản diện",
+      "text": "Siêu năng lực vô dụng nhất thế giới: biến mọi thứ thành ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T132",
+      "category": "Siêu anh hùng và phản diện",
+      "text": "Phản diện tuyên bố kế hoạch thống trị thế giới bằng ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T133",
+      "category": "Siêu anh hùng và phản diện",
+      "text": "Siêu anh hùng mất danh hiệu sau khi bị bắt gặp ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T134",
+      "category": "Siêu anh hùng và phản diện",
+      "text": "Điểm yếu bí mật của tôi là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T135",
+      "category": "Siêu anh hùng và phản diện",
+      "text": "Biệt đội siêu anh hùng chỉ tuyển người có khả năng ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T136",
+      "category": "Siêu anh hùng và phản diện",
+      "text": "Vũ khí tối thượng của phản diện là một chiếc ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T137",
+      "category": "Siêu anh hùng và phản diện",
+      "text": "Người dân không cần siêu anh hùng nữa vì đã có ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T138",
+      "category": "Siêu anh hùng và phản diện",
+      "text": "Trận chiến cuối cùng bị hoãn do ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T139",
+      "category": "Siêu anh hùng và phản diện",
+      "text": "Trang phục siêu anh hùng mới có tích hợp ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T140",
+      "category": "Siêu anh hùng và phản diện",
+      "text": "Siêu năng lực của tôi chỉ hoạt động khi có ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T141",
+      "category": "Game và công nghệ",
+      "text": "Boss trong game dễ bị đánh bại nhất bằng ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T142",
+      "category": "Game và công nghệ",
+      "text": "Bản cập nhật mới thêm tính năng ____ và xóa mất ____.",
+      "blank_count": 2,
+      "type": "prompt"
+    },
+    {
+      "id": "T143",
+      "category": "Game và công nghệ",
+      "text": "Game thủ bị cấm chat vì liên tục nhắc đến ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T144",
+      "category": "Game và công nghệ",
+      "text": "NPC đứng yên 20 năm chỉ để chờ người chơi đưa ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T145",
+      "category": "Game và công nghệ",
+      "text": "Thông báo lỗi đáng sợ nhất: “Không thể tải ____.”",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T146",
+      "category": "Game và công nghệ",
+      "text": "Máy tính của tôi nóng lên vì đang chạy ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T147",
+      "category": "Game và công nghệ",
+      "text": "Streamer mất kết nối đúng lúc ____ xuất hiện.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T148",
+      "category": "Game và công nghệ",
+      "text": "Vật phẩm hiếm nhất trong game là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T149",
+      "category": "Game và công nghệ",
+      "text": "AI tạo ra một trò chơi chỉ xoay quanh ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T150",
+      "category": "Game và công nghệ",
+      "text": "Achievement bí mật mở khóa khi người chơi ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T151",
+      "category": "Pháp luật và điều tra",
+      "text": "Thẩm phán tuyên bố phiên tòa tạm nghỉ để xử lý ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T152",
+      "category": "Pháp luật và điều tra",
+      "text": "Vật chứng quan trọng nhất trong vụ án là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T153",
+      "category": "Pháp luật và điều tra",
+      "text": "Thám tử phá án nhờ phát hiện ____ dưới ghế sofa.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T154",
+      "category": "Pháp luật và điều tra",
+      "text": "Điều luật mới nghiêm cấm công dân mang theo ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T155",
+      "category": "Pháp luật và điều tra",
+      "text": "Nhân chứng khẳng định đã nhìn thấy ____ vào đêm đó.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T156",
+      "category": "Pháp luật và điều tra",
+      "text": "Luật sư bào chữa bằng lập luận: “Thân chủ tôi chỉ ____.”",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T157",
+      "category": "Pháp luật và điều tra",
+      "text": "Cuộc điều tra kéo dài 10 năm vì thiếu ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T158",
+      "category": "Pháp luật và điều tra",
+      "text": "Cảnh sát tìm thấy trong cốp xe một lượng lớn ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T159",
+      "category": "Pháp luật và điều tra",
+      "text": "Biên bản vi phạm ghi lỗi: sử dụng ____ nơi công cộng.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T160",
+      "category": "Pháp luật và điều tra",
+      "text": "Tội phạm để lại hiện trường một tấm danh thiếp của ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T161",
+      "category": "Ngày tận thế",
+      "text": "Ngày tận thế bắt đầu khi toàn bộ thế giới nhận được ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T162",
+      "category": "Ngày tận thế",
+      "text": "Vật phẩm duy nhất còn giá trị sau tận thế là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T163",
+      "category": "Ngày tận thế",
+      "text": "Nhóm sinh tồn tan rã vì tranh giành ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T164",
+      "category": "Ngày tận thế",
+      "text": "Zombies bỏ qua con người vì chúng đang bận ăn ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T165",
+      "category": "Ngày tận thế",
+      "text": "Thông điệp cuối cùng trên radio: “Đừng tin ____.”",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T166",
+      "category": "Ngày tận thế",
+      "text": "Thủ lĩnh khu trú ẩn yêu cầu mọi người đóng góp ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T167",
+      "category": "Ngày tận thế",
+      "text": "Thảm họa toàn cầu được ngăn chặn nhờ ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T168",
+      "category": "Ngày tận thế",
+      "text": "Ngày đầu tiên sau tận thế, tôi quyết định đi tìm ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T169",
+      "category": "Ngày tận thế",
+      "text": "Nhân loại tái thiết xã hội dựa trên nguyên tắc ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T170",
+      "category": "Ngày tận thế",
+      "text": "Thứ khiến quái vật tận thế phải bỏ chạy là ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T171",
+      "category": "Văn hóa Việt Nam",
+      "text": "Trong mâm cỗ Tết năm nay xuất hiện món ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T172",
+      "category": "Văn hóa Việt Nam",
+      "text": "Táo quân báo cáo với Ngọc Hoàng về tình trạng ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T173",
+      "category": "Văn hóa Việt Nam",
+      "text": "Điều ước đầu năm của tôi là có thật nhiều ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T174",
+      "category": "Văn hóa Việt Nam",
+      "text": "Chú hàng xóm nổi tiếng vì sở hữu ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T175",
+      "category": "Văn hóa Việt Nam",
+      "text": "Phiên bản truyền thuyết mới kể rằng Sơn Tinh dùng ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T176",
+      "category": "Văn hóa Việt Nam",
+      "text": "Đi chợ Tết mà quên mua ____ thì coi như chưa có Tết.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T177",
+      "category": "Văn hóa Việt Nam",
+      "text": "Tiếng rao lúc nửa đêm bán ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T178",
+      "category": "Văn hóa Việt Nam",
+      "text": "Đám cưới ở quê gây bão mạng vì màn trình diễn ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T179",
+      "category": "Văn hóa Việt Nam",
+      "text": "Thần tài ban lộc bằng cách gửi đến nhà ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T180",
+      "category": "Văn hóa Việt Nam",
+      "text": "Truyền thống mới vào ngày rằm là cùng nhau ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T181",
+      "category": "Vũ trụ văn phòng phẩm",
+      "text": "Cây bút bi này có khả năng đặc biệt: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T182",
+      "category": "Vũ trụ văn phòng phẩm",
+      "text": "Chiếc ghim giấy bị thất lạc đã được tìm thấy trong ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T183",
+      "category": "Vũ trụ văn phòng phẩm",
+      "text": "Máy photocopy chỉ chịu hoạt động khi được cho ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T184",
+      "category": "Vũ trụ văn phòng phẩm",
+      "text": "Cuốn sổ tay ghi lại toàn bộ bí mật về ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T185",
+      "category": "Vũ trụ văn phòng phẩm",
+      "text": "Chiếc ghế xoay được phong làm giám đốc vì ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T186",
+      "category": "Vũ trụ văn phòng phẩm",
+      "text": "Máy in phát ra tiếng nói và yêu cầu ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T187",
+      "category": "Vũ trụ văn phòng phẩm",
+      "text": "Cuộc chiến giữa bút chì và bút mực nổ ra vì ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T188",
+      "category": "Vũ trụ văn phòng phẩm",
+      "text": "Chiếc USB bí ẩn chứa duy nhất một file tên ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T189",
+      "category": "Vũ trụ văn phòng phẩm",
+      "text": "Thước kẻ bị thu hồi vì có liên quan đến ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T190",
+      "category": "Vũ trụ văn phòng phẩm",
+      "text": "Stapler trở thành vũ khí huyền thoại nhờ ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T191",
+      "category": "Những phát minh vô dụng",
+      "text": "Phát minh mới giúp con người tiết kiệm thời gian bằng cách ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T192",
+      "category": "Những phát minh vô dụng",
+      "text": "Chiếc ô thông minh chỉ mở khi phát hiện ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T193",
+      "category": "Những phát minh vô dụng",
+      "text": "Máy pha cà phê có thêm chế độ ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T194",
+      "category": "Những phát minh vô dụng",
+      "text": "Ứng dụng mới cảnh báo khi bạn sắp ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T195",
+      "category": "Những phát minh vô dụng",
+      "text": "Robot hút bụi từ chối làm việc vì ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T196",
+      "category": "Những phát minh vô dụng",
+      "text": "Chiếc gối có thể phát lại âm thanh của ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T197",
+      "category": "Những phát minh vô dụng",
+      "text": "Thiết bị dịch suy nghĩ vô tình tiết lộ ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T198",
+      "category": "Những phát minh vô dụng",
+      "text": "Đồng hồ báo thức chỉ tắt khi chủ nhân ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T199",
+      "category": "Những phát minh vô dụng",
+      "text": "Máy bán hàng tự động hôm nay chỉ bán ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    },
+    {
+      "id": "T200",
+      "category": "Những phát minh vô dụng",
+      "text": "Phát minh đoạt giải Nobel năm nay: ____.",
+      "blank_count": 1,
+      "type": "prompt"
+    }
+  ]
+}

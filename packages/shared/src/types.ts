@@ -1,4 +1,4 @@
-export const GAME_IDS = ['color-clash', 'fuse-frenzy', 'mask-and-bluff', 'lucky-dig', 'night-thief'] as const;
+export const GAME_IDS = ['color-clash', 'fuse-frenzy', 'mask-and-bluff', 'lucky-dig', 'night-thief', 'punchline'] as const;
 export type GameId = (typeof GAME_IDS)[number];
 
 export function isGameId(v: unknown): v is GameId {

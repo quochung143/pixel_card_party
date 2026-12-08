@@ -89,7 +89,7 @@ A social deduction game. Every player holds three items, each a mix of **color**
 
 ## Punchline (3–10) — original
 
-A fill-in-the-blank party game with a Vietnamese content pack: 200 prompt cards in 20 topics and 800 answer cards ([`packages/shared/src/data/punchline/`](../packages/shared/src/data/punchline/)). The pack is validated when it loads (unique ids, known topics, `blank_count` matching the `____` in the text) by [`punchline-cards.ts`](../packages/shared/src/games/punchline-cards.ts). It is a separate entry point (`@pixel/shared/punchline-cards`), so the client downloads the card texts only on the Card library page; at the table the server sends the cards in play.
+A fill-in-the-blank party game with a Vietnamese content pack: 200 prompt cards in 20 topics and 1049 answer cards (classic combos plus strange definitions from medicine, linguistics, religion, history, WWII, the environment, memes and famous quotes) ([`packages/shared/src/data/punchline/`](../packages/shared/src/data/punchline/)). The pack is validated when it loads (unique ids, known topics, `blank_count` matching the `____` in the text) by [`punchline-cards.ts`](../packages/shared/src/games/punchline-cards.ts). It is a separate entry point (`@pixel/shared/punchline-cards`), so the client downloads the card texts only on the Card library page; at the table the server sends the cards in play.
 
 - Everyone holds 7 answer cards. Each round reveals a prompt; everyone submits one answer card face down (two, in order, for the 4 prompts with two blanks).
 - When everyone has answered, or the answer timer runs out, the answers are shuffled and shown without authors. Everyone votes once for an answer that is not their own.

@@ -941,7 +941,7 @@ export const VI: Record<string, string> = {
   x200: 'x200',
   'Answer card': 'Thẻ trả lời',
   'Fills a blank. You hold 7 and draw back up after every round.': 'Điền vào chỗ trống. Bạn cầm 7 thẻ và rút lại cho đủ sau mỗi vòng.',
-  x800: 'x800',
+  x1049: 'x1049',
   Rounds: 'Số vòng',
   'Answer timer (s)': 'Thời gian trả lời (giây)',
   'Vote timer (s)': 'Thời gian bỏ phiếu (giây)',

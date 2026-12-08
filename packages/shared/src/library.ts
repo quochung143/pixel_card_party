@@ -396,7 +396,7 @@ export const CARD_LIBRARY: Record<GameId, LibraryCard[]> = {
       pack: 'base',
       name: 'Answer card',
       text: 'Fills a blank. You hold 7 and draw back up after every round.',
-      count: 'x800',
+      count: 'x1049',
       face: { game: 'punchline', kind: 'answer' },
     },
   ],

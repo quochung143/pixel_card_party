@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "description": "800 answer cards in Vietnamese",
-  "count": 800,
+  "description": "1049 answer cards in Vietnamese",
+  "count": 1049,
   "cards": [
     {
       "id": "A001",
@@ -5600,6 +5600,1749 @@
       "id": "A800",
       "category": "Tổ hợp nhân vật",
       "text": "một chiếc camera được huấn luyện để đánh bại deadline",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A801",
+      "category": "Y học kỳ lạ",
+      "text": "hội chứng Paris: du khách sốc nặng vì Paris không lãng mạn như trên phim",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A802",
+      "category": "Y học kỳ lạ",
+      "text": "hội chứng Stendhal: chóng mặt vì ngắm tranh quá đẹp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A803",
+      "category": "Y học kỳ lạ",
+      "text": "hội chứng Cotard: tin chắc rằng mình đã chết từ thứ Hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A804",
+      "category": "Y học kỳ lạ",
+      "text": "hội chứng tay ngoại lai: bàn tay tự làm theo ý riêng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A805",
+      "category": "Y học kỳ lạ",
+      "text": "hội chứng giọng nước ngoài: tỉnh dậy nói tiếng Việt giọng Pháp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A806",
+      "category": "Y học kỳ lạ",
+      "text": "hội chứng tự sản bia: dạ dày tự lên men, say mà không cần uống",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A807",
+      "category": "Y học kỳ lạ",
+      "text": "hội chứng đầu bùng nổ: nghe tiếng nổ trong đầu lúc sắp ngủ",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A808",
+      "category": "Y học kỳ lạ",
+      "text": "hội chứng Capgras: tin rằng người nhà đã bị thay bằng bản sao",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A809",
+      "category": "Y học kỳ lạ",
+      "text": "hội chứng Jerusalem: đi du lịch về tưởng mình là nhà tiên tri",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A810",
+      "category": "Y học kỳ lạ",
+      "text": "phản xạ hắt hơi khi nhìn ra nắng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A811",
+      "category": "Y học kỳ lạ",
+      "text": "cơn nấc kéo dài 68 năm",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A812",
+      "category": "Y học kỳ lạ",
+      "text": "borborygmi: tên khoa học của tiếng bụng sôi ùng ục giữa phòng họp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A813",
+      "category": "Y học kỳ lạ",
+      "text": "đau đầu vì ăn kem quá nhanh, tên y khoa dài 30 chữ cái",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A814",
+      "category": "Y học kỳ lạ",
+      "text": "chứng sợ từ dài, có tên là hippopotomonstrosesquippedaliophobia",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A815",
+      "category": "Y học kỳ lạ",
+      "text": "chứng sợ con số 666",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A816",
+      "category": "Y học kỳ lạ",
+      "text": "nomophobia: chứng hoảng loạn khi xa điện thoại",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A817",
+      "category": "Y học kỳ lạ",
+      "text": "pica: chứng thèm ăn phấn, đất và giấy",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A818",
+      "category": "Y học kỳ lạ",
+      "text": "hiệu ứng giả dược: khỏi bệnh nhờ viên kẹo đường",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A819",
+      "category": "Y học kỳ lạ",
+      "text": "hiệu ứng nocebo: đọc tờ hướng dẫn xong thấy đủ tác dụng phụ",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A820",
+      "category": "Y học kỳ lạ",
+      "text": "ruột thừa: bộ phận không ai cần nhưng vẫn đòi đi mổ",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A821",
+      "category": "Y học kỳ lạ",
+      "text": "xương cùng: dấu vết cái đuôi mà tổ tiên để lại",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A822",
+      "category": "Y học kỳ lạ",
+      "text": "nổi da gà: cơ chế dựng lông của một con người không còn lông",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A823",
+      "category": "Y học kỳ lạ",
+      "text": "giấc ngủ REM: lúc não chiếu phim không có phụ đề",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A824",
+      "category": "Y học kỳ lạ",
+      "text": "tê chân sau khi ngồi xổm ăn bún riêu",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A825",
+      "category": "Y học kỳ lạ",
+      "text": "chuột rút lúc 3 giờ sáng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A826",
+      "category": "Y học kỳ lạ",
+      "text": "tiền sử bệnh án ghi: \"dị ứng với thứ Hai\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A827",
+      "category": "Y học kỳ lạ",
+      "text": "đơn thuốc với nét chữ chỉ dược sĩ đọc được",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A828",
+      "category": "Y học kỳ lạ",
+      "text": "cảm giác déjà vu: não lưu file hai lần",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A829",
+      "category": "Y học kỳ lạ",
+      "text": "tiếng răng rắc khi bẻ khớp ngón tay",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A830",
+      "category": "Y học kỳ lạ",
+      "text": "chứng sợ bị con vịt nhìn chằm chằm, dù không có trong sách y khoa",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A831",
+      "category": "Y học kỳ lạ",
+      "text": "hội chứng tử vong vì buồn: tim vỡ theo nghĩa đen",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A832",
+      "category": "Y học kỳ lạ",
+      "text": "ca cấy ghép đầu được bàn tán nhưng chưa ai dám làm",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A833",
+      "category": "Y học kỳ lạ",
+      "text": "bác sĩ thời Trung cổ chữa mọi bệnh bằng trích máu",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A834",
+      "category": "Y học kỳ lạ",
+      "text": "thuốc bổ thời Victoria có ghi thành phần \"thủy ngân\"",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A835",
+      "category": "Y học kỳ lạ",
+      "text": "đỉa y tế được cấp phép như một thiết bị y khoa",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A836",
+      "category": "Ngôn ngữ học lạ",
+      "text": "petrichor: mùi đất ngay sau cơn mưa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A837",
+      "category": "Ngôn ngữ học lạ",
+      "text": "tsundoku: mua sách về chất đống mà không đọc",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A838",
+      "category": "Ngôn ngữ học lạ",
+      "text": "kummerspeck: mỡ bụng tích lại vì ăn lúc buồn, theo tiếng Đức",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A839",
+      "category": "Ngôn ngữ học lạ",
+      "text": "mamihlapinatapai: hai người nhìn nhau chờ người kia mở lời",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A840",
+      "category": "Ngôn ngữ học lạ",
+      "text": "schadenfreude: niềm vui thầm kín khi người khác gặp xui",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A841",
+      "category": "Ngôn ngữ học lạ",
+      "text": "hygge: sự ấm cúng kiểu Đan Mạch, đọc sai là mất vui",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A842",
+      "category": "Ngôn ngữ học lạ",
+      "text": "bão hòa ngữ nghĩa: lặp một từ cho đến khi nó vô nghĩa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A843",
+      "category": "Ngôn ngữ học lạ",
+      "text": "mondegreen: nghe nhầm lời bài hát suốt 10 năm",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A844",
+      "category": "Ngôn ngữ học lạ",
+      "text": "câu \"Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo\" đúng ngữ pháp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A845",
+      "category": "Ngôn ngữ học lạ",
+      "text": "chữ \"ghoti\" đọc giống \"fish\" theo một trò đùa chính tả",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A846",
+      "category": "Ngôn ngữ học lạ",
+      "text": "từ \"set\" trong tiếng Anh có hơn 400 nghĩa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A847",
+      "category": "Ngôn ngữ học lạ",
+      "text": "dấu ‽, sinh ra để vừa hỏi vừa hét",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A848",
+      "category": "Ngôn ngữ học lạ",
+      "text": "dấu phẩy Oxford gây ra cả một vụ kiện",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A849",
+      "category": "Ngôn ngữ học lạ",
+      "text": "nói lái: nghệ thuật biến câu bình thường thành câu không được nói",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A850",
+      "category": "Ngôn ngữ học lạ",
+      "text": "câu \"Bà ba béo bán bánh bèo bên bờ biển\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A851",
+      "category": "Ngôn ngữ học lạ",
+      "text": "sáu thanh điệu khiến \"ma, má, mà, mả, mã, mạ\" là sáu thứ khác nhau",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A852",
+      "category": "Ngôn ngữ học lạ",
+      "text": "nói ngọng l và n trong một cuộc phỏng vấn xin việc",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A853",
+      "category": "Ngôn ngữ học lạ",
+      "text": "chữ \"ngh\" ba con chữ cho một âm",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A854",
+      "category": "Ngôn ngữ học lạ",
+      "text": "từ láy \"sạch sành sanh\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A855",
+      "category": "Ngôn ngữ học lạ",
+      "text": "tiếng lóng Gen Z mà phụ huynh cần phiên dịch",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A856",
+      "category": "Ngôn ngữ học lạ",
+      "text": "teencode thời 2008: \"j` z?\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A857",
+      "category": "Ngôn ngữ học lạ",
+      "text": "câu lối vườn: câu đọc đến cuối mới biết mình hiểu sai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A858",
+      "category": "Ngôn ngữ học lạ",
+      "text": "từ đồng âm khác nghĩa trong một bức thư tình",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A859",
+      "category": "Ngôn ngữ học lạ",
+      "text": "ngôn ngữ huýt sáo ở đảo La Gomera",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A860",
+      "category": "Ngôn ngữ học lạ",
+      "text": "tiếng Pirahã: ngôn ngữ được cho là không có từ chỉ số đếm",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A861",
+      "category": "Ngôn ngữ học lạ",
+      "text": "quy tắc chính tả i ngắn hay y dài, vẫn chưa ai thống nhất",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A862",
+      "category": "Ngôn ngữ học lạ",
+      "text": "từ dài nhất tiếng Việt: \"nghiêng\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A863",
+      "category": "Ngôn ngữ học lạ",
+      "text": "chữ Nôm: viết tiếng Việt bằng chữ Hán sáng tạo",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A864",
+      "category": "Ngôn ngữ học lạ",
+      "text": "eggcorn: viết sai nhưng nghe lại hợp lý đến lạ",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A865",
+      "category": "Ngôn ngữ học lạ",
+      "text": "ngôn ngữ Klingon có từ điển chính thức",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A866",
+      "category": "Ngôn ngữ học lạ",
+      "text": "Esperanto: ngôn ngữ chung của cả thế giới mà gần như không ai nói",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A867",
+      "category": "Ngôn ngữ học lạ",
+      "text": "từ \"OK\" sinh ra từ một trò đùa viết tắt sai chính tả năm 1839",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A868",
+      "category": "Ngôn ngữ học lạ",
+      "text": "cuốn từ điển ghi nhận \"rizz\" là từ của năm",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A869",
+      "category": "Tôn giáo và tâm linh",
+      "text": "đốt vàng mã hình iPhone đời mới nhất",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A870",
+      "category": "Tôn giáo và tâm linh",
+      "text": "xin xăm đầu năm được quẻ \"chờ thêm\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A871",
+      "category": "Tôn giáo và tâm linh",
+      "text": "cúng ông Công ông Táo kèm bản báo cáo cuối năm",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A872",
+      "category": "Tôn giáo và tâm linh",
+      "text": "Thần Tài được lau bụi đúng ngày vía",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A873",
+      "category": "Tôn giáo và tâm linh",
+      "text": "xem tuổi xông đất bằng ứng dụng điện thoại",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A874",
+      "category": "Tôn giáo và tâm linh",
+      "text": "tháng cô hồn không dám ký hợp đồng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A875",
+      "category": "Tôn giáo và tâm linh",
+      "text": "sao Thủy nghịch hành, lý do cho mọi tin nhắn gửi nhầm",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A876",
+      "category": "Tôn giáo và tâm linh",
+      "text": "nghiệp quật trong vòng 24 giờ",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A877",
+      "category": "Tôn giáo và tâm linh",
+      "text": "kiếp trước nợ nhau một ly trà sữa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A878",
+      "category": "Tôn giáo và tâm linh",
+      "text": "bùa yêu mua trên sàn thương mại điện tử",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A879",
+      "category": "Tôn giáo và tâm linh",
+      "text": "tôn giáo thờ Quái vật Mì Ống Bay",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A880",
+      "category": "Tôn giáo và tâm linh",
+      "text": "hàng trăm nghìn người khai là tín đồ Jedi trong điều tra dân số Anh",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A881",
+      "category": "Tôn giáo và tâm linh",
+      "text": "con dê thế tội: hình phạt đổ hết lỗi cho một con dê",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A882",
+      "category": "Tôn giáo và tâm linh",
+      "text": "giờ hoàng đạo để đăng ảnh lên Facebook",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A883",
+      "category": "Tôn giáo và tâm linh",
+      "text": "thầy phong thủy khuyên kê giường quay về phía cục wifi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A884",
+      "category": "Tôn giáo và tâm linh",
+      "text": "lá số tử vi ghi \"năm nay gặp quý nhân\" năm thứ 10 liên tiếp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A885",
+      "category": "Tôn giáo và tâm linh",
+      "text": "cung hoàng đạo dùng để giải thích vì sao trả lời tin nhắn chậm",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A886",
+      "category": "Tôn giáo và tâm linh",
+      "text": "một buổi thiền bị ngắt quãng bởi tiếng chuông báo zalo",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A887",
+      "category": "Tôn giáo và tâm linh",
+      "text": "chuông chùa đánh 108 tiếng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A888",
+      "category": "Tôn giáo và tâm linh",
+      "text": "ăn chay mùng một nhưng ăn bù mùng hai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A889",
+      "category": "Tôn giáo và tâm linh",
+      "text": "rằm tháng Bảy: mùa giật cô hồn",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A890",
+      "category": "Tôn giáo và tâm linh",
+      "text": "đi lễ chùa cầu tài, cầu lộc, cầu luôn wifi mạnh",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A891",
+      "category": "Tôn giáo và tâm linh",
+      "text": "Phép thử Turing cho một linh hồn",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A892",
+      "category": "Tôn giáo và tâm linh",
+      "text": "lá bùa hộ mệnh dán trên CPU",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A893",
+      "category": "Tôn giáo và tâm linh",
+      "text": "thuyết luân hồi giải thích vì sao con mèo nhìn tôi khinh bỉ",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A894",
+      "category": "Tôn giáo và tâm linh",
+      "text": "quyển sách giải mộng: mơ thấy rắn là trúng số",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A895",
+      "category": "Lịch sử khó tin",
+      "text": "Đại chiến chim Emu năm 1932, quân đội Úc thua",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A896",
+      "category": "Lịch sử khó tin",
+      "text": "cuộc chiến ngắn nhất lịch sử: Anh–Zanzibar kéo dài 38 phút",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A897",
+      "category": "Lịch sử khó tin",
+      "text": "dịch nhảy múa năm 1518: cả thị trấn nhảy không dừng được",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A898",
+      "category": "Lịch sử khó tin",
+      "text": "Chiến tranh Bóng đá năm 1969",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A899",
+      "category": "Lịch sử khó tin",
+      "text": "Chiến tranh cái xô năm 1325, tranh nhau một chiếc xô gỗ",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A900",
+      "category": "Lịch sử khó tin",
+      "text": "trận Karánsebes: quân Áo tự đánh nhau vì say",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A901",
+      "category": "Lịch sử khó tin",
+      "text": "Napoleon bị một đàn thỏ tấn công trong buổi đi săn",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A902",
+      "category": "Lịch sử khó tin",
+      "text": "Napoleon không lùn, chỉ bị tuyên truyền là lùn",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A903",
+      "category": "Lịch sử khó tin",
+      "text": "hoàng đế Caligula định phong con ngựa làm quan",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A904",
+      "category": "Lịch sử khó tin",
+      "text": "Cleopatra sống gần thời iPhone hơn thời xây kim tự tháp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A905",
+      "category": "Lịch sử khó tin",
+      "text": "Đại học Oxford có trước cả đế chế Aztec",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A906",
+      "category": "Lịch sử khó tin",
+      "text": "vua Pháp tắm mỗi năm vài lần",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A907",
+      "category": "Lịch sử khó tin",
+      "text": "người La Mã dùng nước tiểu làm nước súc miệng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A908",
+      "category": "Lịch sử khó tin",
+      "text": "con ngựa thành Troy: món quà tân gia tệ nhất lịch sử",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A909",
+      "category": "Lịch sử khó tin",
+      "text": "Mị Châu rắc lông ngỗng trên đường chạy trốn",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A910",
+      "category": "Lịch sử khó tin",
+      "text": "Thánh Gióng nhổ tre đánh giặc",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A911",
+      "category": "Lịch sử khó tin",
+      "text": "cọc gỗ dưới sông Bạch Đằng chờ thủy triều",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A912",
+      "category": "Lịch sử khó tin",
+      "text": "Lang Liêu thắng cuộc thi nấu ăn bằng bánh chưng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A913",
+      "category": "Lịch sử khó tin",
+      "text": "chiếc nỏ thần bị đánh tráo lẫy",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A914",
+      "category": "Lịch sử khó tin",
+      "text": "người Ai Cập cổ đại làm xác ướp cho cả con mèo",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A915",
+      "category": "Lịch sử khó tin",
+      "text": "Vạn Lý Trường Thành không nhìn thấy được từ vũ trụ",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A916",
+      "category": "Lịch sử khó tin",
+      "text": "kim tự tháp không phải do nô lệ xây mà do công nhân có lương",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A917",
+      "category": "Lịch sử khó tin",
+      "text": "cuộc đua vào vũ trụ của một con chó tên Laika",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A918",
+      "category": "Lịch sử khó tin",
+      "text": "chiếc đồng hồ cát dùng để đếm giờ phát biểu ở Athens",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A919",
+      "category": "Lịch sử khó tin",
+      "text": "người Viking không đội mũ có sừng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A920",
+      "category": "Lịch sử khó tin",
+      "text": "tờ báo năm 1920 khẳng định tên lửa không thể bay trong chân không",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A921",
+      "category": "Lịch sử khó tin",
+      "text": "ông chủ hãng thu âm từ chối The Beatles",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A922",
+      "category": "Lịch sử khó tin",
+      "text": "Abraham Lincoln có mặt trong Đại sảnh Danh vọng Đô vật",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A923",
+      "category": "Lịch sử khó tin",
+      "text": "quốc gia Sealand: một giàn pháo cũ tự tuyên bố độc lập",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A924",
+      "category": "Lịch sử khó tin",
+      "text": "đế chế La Mã thần thánh: không thần thánh, không La Mã, cũng chẳng phải đế chế",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A925",
+      "category": "Lịch sử khó tin",
+      "text": "Thế vận hội từng trao huy chương cho môn hội họa",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A926",
+      "category": "Phát xít và thế chiến",
+      "text": "Hitler trượt trường mỹ thuật Vienna hai lần",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A927",
+      "category": "Phát xít và thế chiến",
+      "text": "cuộc đảo chính ở quán bia Munich thất bại sau một ngày",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A928",
+      "category": "Phát xít và thế chiến",
+      "text": "Đế chế nghìn năm kéo dài đúng 12 năm",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A929",
+      "category": "Phát xít và thế chiến",
+      "text": "Hitler và Napoleon cùng thua mùa đông nước Nga",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A930",
+      "category": "Phát xít và thế chiến",
+      "text": "chiến dịch Barbarossa quên mang áo ấm",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A931",
+      "category": "Phát xít và thế chiến",
+      "text": "bộ ria mép mà Charlie Chaplin đã mang lên màn ảnh để chế giễu",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A932",
+      "category": "Phát xít và thế chiến",
+      "text": "bộ phim \"Kẻ độc tài vĩ đại\" của Charlie Chaplin",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A933",
+      "category": "Phát xít và thế chiến",
+      "text": "định luật Godwin: cãi nhau đủ lâu kiểu gì cũng có người nhắc tới Hitler",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A934",
+      "category": "Phát xít và thế chiến",
+      "text": "kế hoạch bom dơi của Mỹ: buộc bom vào dơi để thả xuống đối phương",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A935",
+      "category": "Phát xít và thế chiến",
+      "text": "quân Đồng minh từng tính chuyện trộn hormone vào bữa ăn của Hitler",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A936",
+      "category": "Phát xít và thế chiến",
+      "text": "Mussolini hứa tàu chạy đúng giờ, và tàu vẫn trễ",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A937",
+      "category": "Phát xít và thế chiến",
+      "text": "bước đi kiểu ngỗng trong một buổi duyệt binh hụt hơi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A938",
+      "category": "Phát xít và thế chiến",
+      "text": "chiến dịch đánh lừa bằng xe tăng bơm hơi của Đồng minh",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A939",
+      "category": "Phát xít và thế chiến",
+      "text": "Chiến dịch Mincemeat: lừa cả bộ chỉ huy phát xít bằng một cái xác mang thư giả",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A940",
+      "category": "Phát xít và thế chiến",
+      "text": "cỗ máy mật mã Enigma bị giải nhờ những câu chào \"Heil\" lặp lại",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A941",
+      "category": "Phát xít và thế chiến",
+      "text": "người lính Nhật trốn trong rừng 29 năm vì không ai báo chiến tranh đã hết",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A942",
+      "category": "Phát xít và thế chiến",
+      "text": "viên tướng phát xít mang theo cả đàn huân chương mà không thắng nổi trận nào",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A943",
+      "category": "Phát xít và thế chiến",
+      "text": "Hitler bị Time bầu là \"Nhân vật của năm\", điều mà tạp chí hối hận mãi",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A944",
+      "category": "Môi trường",
+      "text": "đảo rác Thái Bình Dương rộng gấp ba nước Pháp",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A945",
+      "category": "Môi trường",
+      "text": "ống hút giấy mềm nhũn sau năm phút",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A946",
+      "category": "Môi trường",
+      "text": "túi nilon mất 500 năm để phân hủy",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A947",
+      "category": "Môi trường",
+      "text": "những con bò thải khí metan làm nóng Trái Đất",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A948",
+      "category": "Môi trường",
+      "text": "tảng băng trôi to bằng cả một hòn đảo",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A949",
+      "category": "Môi trường",
+      "text": "chú gấu Bắc Cực trên tảng băng đang tan",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A950",
+      "category": "Môi trường",
+      "text": "vi nhựa trong nước đóng chai",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A951",
+      "category": "Môi trường",
+      "text": "vi nhựa được tìm thấy trong cả não người",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A952",
+      "category": "Môi trường",
+      "text": "lỗ thủng tầng ozone đang tự lành",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A953",
+      "category": "Môi trường",
+      "text": "chỉ số AQI 300 vào buổi sáng ở Hà Nội",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A954",
+      "category": "Môi trường",
+      "text": "giờ Trái Đất: tắt đèn một tiếng rồi bật điều hòa cả đêm",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A955",
+      "category": "Môi trường",
+      "text": "điều hòa 16 độ và chăn bông",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A956",
+      "category": "Môi trường",
+      "text": "xe điện sạc bằng điện chạy than",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A957",
+      "category": "Môi trường",
+      "text": "phong trào trồng cây chỉ trong nhóm Facebook",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A958",
+      "category": "Môi trường",
+      "text": "lời hứa \"từ mai mang bình nước riêng\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A959",
+      "category": "Môi trường",
+      "text": "phân loại rác thành ba thùng rồi đổ chung một xe",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A960",
+      "category": "Môi trường",
+      "text": "bọ hung lăn phân định hướng bằng dải Ngân Hà",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A961",
+      "category": "Môi trường",
+      "text": "rạn san hô bị tẩy trắng như áo sơ mi đi làm",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A962",
+      "category": "Môi trường",
+      "text": "rừng Amazon, lá phổi xanh đang lên cơn ho",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A963",
+      "category": "Môi trường",
+      "text": "túi vải thân thiện môi trường thứ 47 trong nhà",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A964",
+      "category": "Môi trường",
+      "text": "cánh đồng điện gió quay vì có người thổi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A965",
+      "category": "Môi trường",
+      "text": "câu \"How dare you!\" của Greta Thunberg",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A966",
+      "category": "Môi trường",
+      "text": "hạt giống trong kho lưu trữ ngày tận thế ở Svalbard",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A967",
+      "category": "Môi trường",
+      "text": "con cá chép ba mắt sống gần nhà máy",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A968",
+      "category": "Meme kinh điển",
+      "text": "Rick Roll: \"Never gonna give you up\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A969",
+      "category": "Meme kinh điển",
+      "text": "đường link Rick Roll được ngụy trang thành đáp án đề thi",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A970",
+      "category": "Meme kinh điển",
+      "text": "meme \"six seven\" (67) mà giáo viên không hiểu",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A971",
+      "category": "Meme kinh điển",
+      "text": "một học sinh hét \"67!\" giữa giờ kiểm tra",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A972",
+      "category": "Meme kinh điển",
+      "text": "chú chó ngồi trong căn phòng cháy nói \"This is fine\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A973",
+      "category": "Meme kinh điển",
+      "text": "meme Doge: \"such wow, much hài\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A974",
+      "category": "Meme kinh điển",
+      "text": "meme Stonks đi lên khi danh mục đi xuống",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A975",
+      "category": "Meme kinh điển",
+      "text": "meme anh bạn trai ngoái nhìn cô gái khác",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A976",
+      "category": "Meme kinh điển",
+      "text": "\"It's over 9000!\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A977",
+      "category": "Meme kinh điển",
+      "text": "\"One does not simply\" đi qua cầu Chương Dương giờ cao điểm",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A978",
+      "category": "Meme kinh điển",
+      "text": "Nyan Cat bay mãi trên cầu vồng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A979",
+      "category": "Meme kinh điển",
+      "text": "chú khỉ đột Harambe",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A980",
+      "category": "Meme kinh điển",
+      "text": "Big Chungus",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A981",
+      "category": "Meme kinh điển",
+      "text": "điệu nhảy Gangnam Style ở đám cưới",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A982",
+      "category": "Meme kinh điển",
+      "text": "Skibidi Toilet",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A983",
+      "category": "Meme kinh điển",
+      "text": "chữ \"sus\" trong Among Us",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A984",
+      "category": "Meme kinh điển",
+      "text": "một sigma đang mewing",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A985",
+      "category": "Meme kinh điển",
+      "text": "chỉ số rizz bằng không",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A986",
+      "category": "Meme kinh điển",
+      "text": "meme Ohio: chuyện gì cũng xảy ra ở Ohio",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A987",
+      "category": "Meme kinh điển",
+      "text": "chill guy: chàng trai chẳng quan tâm điều gì",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A988",
+      "category": "Meme kinh điển",
+      "text": "tung tung tung sahur",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A989",
+      "category": "Meme kinh điển",
+      "text": "bombardiro crocodilo",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A990",
+      "category": "Meme kinh điển",
+      "text": "brainrot: não thối vì lướt video ngắn",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A991",
+      "category": "Meme kinh điển",
+      "text": "mèo hét vào cái đĩa salad",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A992",
+      "category": "Meme kinh điển",
+      "text": "Pepe con ếch buồn",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A993",
+      "category": "Meme kinh điển",
+      "text": "Trollface",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A994",
+      "category": "Meme kinh điển",
+      "text": "Shrek nói \"Hành tây có nhiều lớp\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A995",
+      "category": "Meme kinh điển",
+      "text": "bài nhạc \"Never gonna let you down\" bật lên trong đám tang",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A996",
+      "category": "Meme kinh điển",
+      "text": "em bé nắm chặt tay ăn mừng: \"Success Kid\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A997",
+      "category": "Meme kinh điển",
+      "text": "chú chó Shiba với vẻ mặt phán xét",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A998",
+      "category": "Meme kinh điển",
+      "text": "Còn cái nịt",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A999",
+      "category": "Meme kinh điển",
+      "text": "Ét o ét",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1000",
+      "category": "Meme kinh điển",
+      "text": "Gét gô",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1001",
+      "category": "Meme kinh điển",
+      "text": "báo thủ",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1002",
+      "category": "Meme kinh điển",
+      "text": "trà xanh",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1003",
+      "category": "Meme kinh điển",
+      "text": "Ủa alo?",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1004",
+      "category": "Meme kinh điển",
+      "text": "hết cứu",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1005",
+      "category": "Meme kinh điển",
+      "text": "Ơ kìa",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1006",
+      "category": "Meme kinh điển",
+      "text": "\"Nhân phẩm\" khi mở hộp quà bí ẩn",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1007",
+      "category": "Meme kinh điển",
+      "text": "Thanh niên nghiêm túc",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1008",
+      "category": "Meme kinh điển",
+      "text": "Rickroll được chiếu trên màn hình quảng cáo Quảng trường Thời Đại",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A1009",
+      "category": "Meme kinh điển",
+      "text": "đứa trẻ nói \"67\" lần thứ 67 trong ngày",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A1010",
+      "category": "Meme kinh điển",
+      "text": "meme \"Distracted boyfriend\" được giảng trong lớp kinh tế học",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A1011",
+      "category": "Meme kinh điển",
+      "text": "một sigma bị rickroll",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A1012",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Tôi tư duy, nên tôi tồn tại\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1013",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Tồn tại hay không tồn tại, đó là câu hỏi\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1014",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Tôi đến, tôi thấy, tôi chinh phục\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1015",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Mùa đông đang tới\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1016",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"I'll be back\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1017",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Houston, chúng ta có vấn đề\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1018",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Cầu mong Thần Lực ở bên bạn\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1019",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Một bước nhỏ của một người, một bước nhảy vọt của nhân loại\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1020",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Tôi có một giấc mơ\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1021",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Biết người biết ta, trăm trận trăm thắng\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1022",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Eureka!\" hét lên từ bồn tắm",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1023",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Hãy cứ khát khao, hãy cứ dại khờ\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1024",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Kiến thức là sức mạnh\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1025",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Thứ duy nhất ta phải sợ là chính nỗi sợ\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1026",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Hãy để họ ăn bánh ngọt\", dù có lẽ bà ấy chưa từng nói",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1027",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Học, học nữa, học mãi\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1028",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Có công mài sắt, có ngày nên kim\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1029",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Ăn quả nhớ kẻ trồng cây\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1030",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Thương cho roi cho vọt\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1031",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Đi một ngày đàng, học một sàng khôn\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1032",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Tiên học lễ, hậu học văn\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1033",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Không thầy đố mày làm nên\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1034",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Một con ngựa đau, cả tàu bỏ cỏ\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1035",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Ăn cây nào rào cây ấy\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1036",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Gần mực thì đen, gần đèn thì rạng\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1037",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Cái khó ló cái khôn\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1038",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Tiền nào của nấy\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1039",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Nước chảy đá mòn\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1040",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Uống nước nhớ nguồn\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1041",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Con hơn cha là nhà có phúc\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1042",
+      "category": "Câu nói nổi tiếng",
+      "text": "câu \"để mai tính\" được nói lần thứ một nghìn",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1043",
+      "category": "Câu nói nổi tiếng",
+      "text": "câu \"anh ổn\" lúc 2 giờ sáng",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1044",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Con nhà người ta\"",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1045",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Ăn cơm chưa?\" thay cho lời xin chào",
+      "rarity": "common",
+      "type": "answer"
+    },
+    {
+      "id": "A1046",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Tôi chỉ biết một điều là tôi không biết gì cả\"",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A1047",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Hãy là sự thay đổi mà bạn muốn thấy trên thế giới\"",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A1048",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Trí tưởng tượng quan trọng hơn kiến thức\"",
+      "rarity": "uncommon",
+      "type": "answer"
+    },
+    {
+      "id": "A1049",
+      "category": "Câu nói nổi tiếng",
+      "text": "\"Sống là không chờ đợi\"",
       "rarity": "uncommon",
       "type": "answer"
     }

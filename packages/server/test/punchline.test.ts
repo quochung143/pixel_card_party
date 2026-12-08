@@ -20,10 +20,10 @@ function allAnswer(s: PLState, ids = s.order.filter((id) => !s.left[id])) {
 const subOf = (s: PLState, pid: string) => s.submissions.find((x) => x.ownerId === pid)!;
 
 describe('Punchline content pack', () => {
-  it('loads 200 prompts in 20 topics and 800 answers with unique ids', () => {
+  it('loads 200 prompts in 20 topics and 1049 answers with unique ids', () => {
     expect(PL_PROMPTS).toHaveLength(200);
-    expect(PL_ANSWERS).toHaveLength(800);
-    expect(new Set([...PL_PROMPTS, ...PL_ANSWERS].map((c) => c.id)).size).toBe(1000);
+    expect(PL_ANSWERS).toHaveLength(1049);
+    expect(new Set([...PL_PROMPTS, ...PL_ANSWERS].map((c) => c.id)).size).toBe(1249);
     for (const c of PL_CATEGORIES) expect(PL_PROMPTS.filter((p) => p.category === c.id)).toHaveLength(10);
     expect(PL_PROMPTS.every((p) => p.blanks === p.text.split('____').length - 1)).toBe(true);
   });
